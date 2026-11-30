@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/prometheus-exporter?repository_url=index.docker.io%2Fneuvector%2Fprometheus-exporter",
     "tracking": {
-      "current_release_date": "2026-11-27T15:31:22Z",
+      "current_release_date": "2026-11-30T12:01:37Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -33,10 +33,15 @@
           "date": "2026-11-27T15:31:22Z",
           "number": "3",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-11-30T12:01:37Z",
+          "number": "4",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -104,6 +109,17 @@
           "product_id": "pkg-rpm-suse-libpcre2-8-0",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/libpcre2-8-0"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libuuid1",
+        "product": {
+          "name": "pkg:rpm/suse/libuuid1",
+          "product_id": "pkg-rpm-suse-libuuid1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libuuid1"
           }
         }
       },
@@ -231,6 +247,15 @@
           "product_id": "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-prometheus-exporter-repository-url-index-docker-io-2Fneuvector-2Fprometheus-exporter"
         },
         "product_reference": "pkg-rpm-suse-libpcre2-8-0",
+        "relates_to_product_reference": "pkg-oci-prometheus-exporter-repository-url-index-docker-io-2Fneuvector-2Fprometheus-exporter"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libuuid1 as a component of pkg:oci/prometheus-exporter?repository_url=index.docker.io%2Fneuvector%2Fprometheus-exporter",
+          "product_id": "pkg-rpm-suse-libuuid1-in-pkg-oci-prometheus-exporter-repository-url-index-docker-io-2Fneuvector-2Fprometheus-exporter"
+        },
+        "product_reference": "pkg-rpm-suse-libuuid1",
         "relates_to_product_reference": "pkg-oci-prometheus-exporter-repository-url-index-docker-io-2Fneuvector-2Fprometheus-exporter"
       },
       {
@@ -439,6 +464,42 @@
           "details": "vulnerable_code_cannot_be_controlled_by_adversary",
           "product_ids": [
             "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-prometheus-exporter-repository-url-index-docker-io-2Fneuvector-2Fprometheus-exporter"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libuuid1-in-pkg-oci-prometheus-exporter-repository-url-index-docker-io-2Fneuvector-2Fprometheus-exporter"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:24936-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No /etc/fstab user entries. This statement concerns SUSE-SU-2026:24936-1 in pkg:rpm/suse/libuuid1 as a subcomponent of pkg:oci/prometheus-exporter?repository_url=index.docker.io%2Fneuvector%2Fprometheus-exporter. It does not assert the status of pkg:rpm/suse/libuuid1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libuuid1-in-pkg-oci-prometheus-exporter-repository-url-index-docker-io-2Fneuvector-2Fprometheus-exporter"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libuuid1-in-pkg-oci-prometheus-exporter-repository-url-index-docker-io-2Fneuvector-2Fprometheus-exporter"
           ]
         }
       ]

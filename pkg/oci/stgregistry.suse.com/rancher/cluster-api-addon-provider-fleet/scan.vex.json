@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/cluster-api-addon-provider-fleet?repository_url=stgregistry.suse.com%2Francher%2Fcluster-api-addon-provider-fleet",
     "tracking": {
-      "current_release_date": "2026-11-23T23:27:18Z",
+      "current_release_date": "2026-11-30T12:01:37Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -23,10 +23,15 @@
           "date": "2026-11-23T23:27:18Z",
           "number": "1",
           "summary": "CSAF-VEX report made by SUSE Rancher for pkg:oci/cluster-api-addon-provider-fleet?repository_url=stgregistry.suse.com/rancher/cluster-api-addon-provider-fleet"
+        },
+        {
+          "date": "2026-11-30T12:01:37Z",
+          "number": "2",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "1"
+      "version": "2"
     }
   },
   "product_tree": {
@@ -165,6 +170,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/helm",
+        "product": {
+          "name": "pkg:rpm/suse/helm",
+          "product_id": "pkg-rpm-suse-helm",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/helm"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/openssl",
         "product": {
           "name": "pkg:rpm/suse/openssl",
@@ -297,6 +313,15 @@
           "product_id": "pkg-rpm-suse-coreutils-single-in-pkg-oci-cluster-api-addon-provider-fleet-repository-url-stgregistry-suse-com-2Francher-2Fcluster-api-addon-provider-fleet"
         },
         "product_reference": "pkg-rpm-suse-coreutils-single",
+        "relates_to_product_reference": "pkg-oci-cluster-api-addon-provider-fleet-repository-url-stgregistry-suse-com-2Francher-2Fcluster-api-addon-provider-fleet"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/helm as a component of pkg:oci/cluster-api-addon-provider-fleet?repository_url=stgregistry.suse.com%2Francher%2Fcluster-api-addon-provider-fleet",
+          "product_id": "pkg-rpm-suse-helm-in-pkg-oci-cluster-api-addon-provider-fleet-repository-url-stgregistry-suse-com-2Francher-2Fcluster-api-addon-provider-fleet"
+        },
+        "product_reference": "pkg-rpm-suse-helm",
         "relates_to_product_reference": "pkg-oci-cluster-api-addon-provider-fleet-repository-url-stgregistry-suse-com-2Francher-2Fcluster-api-addon-provider-fleet"
       },
       {
@@ -766,6 +791,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-coreutils-single-in-pkg-oci-cluster-api-addon-provider-fleet-repository-url-stgregistry-suse-com-2Francher-2Fcluster-api-addon-provider-fleet"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-helm-in-pkg-oci-cluster-api-addon-provider-fleet-repository-url-stgregistry-suse-com-2Francher-2Fcluster-api-addon-provider-fleet"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:24911-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "helm is only an HTTP/2 client to the trusted cluster API and serves no HTTP/2 endpoint to untrusted peers. This statement concerns SUSE-SU-2026:24911-1 in pkg:rpm/suse/helm as a subcomponent of pkg:oci/cluster-api-addon-provider-fleet?repository_url=stgregistry.suse.com%2Francher%2Fcluster-api-addon-provider-fleet. It does not assert the status of pkg:rpm/suse/helm when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-helm-in-pkg-oci-cluster-api-addon-provider-fleet-repository-url-stgregistry-suse-com-2Francher-2Fcluster-api-addon-provider-fleet"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-helm-in-pkg-oci-cluster-api-addon-provider-fleet-repository-url-stgregistry-suse-com-2Francher-2Fcluster-api-addon-provider-fleet"
           ]
         }
       ]
