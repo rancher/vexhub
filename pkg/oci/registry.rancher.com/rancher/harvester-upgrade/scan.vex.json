@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/harvester-upgrade?repository_url=registry.rancher.com%2Francher%2Fharvester-upgrade",
     "tracking": {
-      "current_release_date": "2026-11-05T12:34:16Z",
+      "current_release_date": "2026-11-30T12:01:37Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -38,10 +38,15 @@
           "date": "2026-11-05T12:34:16Z",
           "number": "4",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-11-30T12:01:37Z",
+          "number": "5",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -444,6 +449,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/helm",
+        "product": {
+          "name": "pkg:rpm/suse/helm",
+          "product_id": "pkg-rpm-suse-helm",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/helm"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/perl",
         "product": {
           "name": "pkg:rpm/suse/perl",
@@ -810,6 +826,15 @@
           "product_id": "pkg-rpm-suse-coreutils-in-pkg-oci-harvester-upgrade-repository-url-registry-rancher-com-2Francher-2Fharvester-upgrade"
         },
         "product_reference": "pkg-rpm-suse-coreutils",
+        "relates_to_product_reference": "pkg-oci-harvester-upgrade-repository-url-registry-rancher-com-2Francher-2Fharvester-upgrade"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/helm as a component of pkg:oci/harvester-upgrade?repository_url=registry.rancher.com%2Francher%2Fharvester-upgrade",
+          "product_id": "pkg-rpm-suse-helm-in-pkg-oci-harvester-upgrade-repository-url-registry-rancher-com-2Francher-2Fharvester-upgrade"
+        },
+        "product_reference": "pkg-rpm-suse-helm",
         "relates_to_product_reference": "pkg-oci-harvester-upgrade-repository-url-registry-rancher-com-2Francher-2Fharvester-upgrade"
       },
       {
@@ -2719,6 +2744,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libsmartcols1-in-pkg-oci-harvester-upgrade-repository-url-registry-rancher-com-rancher-harvester-upgrade"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-helm-in-pkg-oci-harvester-upgrade-repository-url-registry-rancher-com-2Francher-2Fharvester-upgrade"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:24911-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "helm is only an HTTP/2 client to the trusted cluster API and serves no HTTP/2 endpoint to untrusted peers. This statement concerns SUSE-SU-2026:24911-1 in pkg:rpm/suse/helm as a subcomponent of pkg:oci/harvester-upgrade?repository_url=registry.rancher.com%2Francher%2Fharvester-upgrade. It does not assert the status of pkg:rpm/suse/helm when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-helm-in-pkg-oci-harvester-upgrade-repository-url-registry-rancher-com-2Francher-2Fharvester-upgrade"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-helm-in-pkg-oci-harvester-upgrade-repository-url-registry-rancher-com-2Francher-2Fharvester-upgrade"
           ]
         }
       ]
