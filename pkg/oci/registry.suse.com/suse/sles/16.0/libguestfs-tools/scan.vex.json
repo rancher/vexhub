@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/libguestfs-tools?repository_url=registry.suse.com%2Fsuse%2Fsles%2F16.0%2Flibguestfs-tools",
     "tracking": {
-      "current_release_date": "2026-11-30T12:01:37Z",
+      "current_release_date": "2026-11-30T13:50:04Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -48,10 +48,15 @@
           "date": "2026-11-30T12:01:37Z",
           "number": "6",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-11-30T13:50:04Z",
+          "number": "7",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -64,6 +69,17 @@
           "product_id": "pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools",
           "product_identification_helper": {
             "purl": "pkg:oci/libguestfs-tools?repository_url=registry.suse.com%2Fsuse%2Fsles%2F16.0%2Flibguestfs-tools"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libvirt-libs",
+        "product": {
+          "name": "pkg:rpm/suse/libvirt-libs",
+          "product_id": "pkg-rpm-suse-libvirt-libs",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libvirt-libs"
           }
         }
       },
@@ -119,6 +135,17 @@
           "product_id": "pkg-rpm-suse-udev",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/udev"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libusb-1_0-0",
+        "product": {
+          "name": "pkg:rpm/suse/libusb-1_0-0",
+          "product_id": "pkg-rpm-suse-libusb-1-0-0",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libusb-1_0-0"
           }
         }
       },
@@ -622,6 +649,15 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:rpm/suse/libvirt-libs as a component of pkg:oci/libguestfs-tools?repository_url=registry.suse.com%2Fsuse%2Fsles%2F16.0%2Flibguestfs-tools",
+          "product_id": "pkg-rpm-suse-libvirt-libs-in-pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools"
+        },
+        "product_reference": "pkg-rpm-suse-libvirt-libs",
+        "relates_to_product_reference": "pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:rpm/suse/libopenssl3 as a component of pkg:oci/libguestfs-tools?repository_url=registry.suse.com%2Fsuse%2Fsles%2F16.0%2Flibguestfs-tools",
           "product_id": "pkg-rpm-suse-libopenssl3-in-pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools"
         },
@@ -662,6 +698,15 @@
           "product_id": "pkg-rpm-suse-udev-in-pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools"
         },
         "product_reference": "pkg-rpm-suse-udev",
+        "relates_to_product_reference": "pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libusb-1_0-0 as a component of pkg:oci/libguestfs-tools?repository_url=registry.suse.com%2Fsuse%2Fsles%2F16.0%2Flibguestfs-tools",
+          "product_id": "pkg-rpm-suse-libusb-1-0-0-in-pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools"
+        },
+        "product_reference": "pkg-rpm-suse-libusb-1-0-0",
         "relates_to_product_reference": "pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools"
       },
       {
@@ -1077,6 +1122,42 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-libvirt-libs-in-pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:23603-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Daemon-side libvirt flaws; image ships client libs only. This statement concerns SUSE-SU-2026:23603-1 in pkg:rpm/suse/libvirt-libs as a subcomponent of pkg:oci/libguestfs-tools?repository_url=registry.suse.com%2Fsuse%2Fsles%2F16.0%2Flibguestfs-tools. It does not assert the status of pkg:rpm/suse/libvirt-libs when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libvirt-libs-in-pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libvirt-libs-in-pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools"
           ]
         }
@@ -1194,6 +1275,78 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-udev-in-pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libusb-1-0-0-in-pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:23644-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libusb used only by gnupg scdaemon; no qemu hw-usb-host module. This statement concerns SUSE-SU-2026:23644-1 in pkg:rpm/suse/libusb-1_0-0 as a subcomponent of pkg:oci/libguestfs-tools?repository_url=registry.suse.com%2Fsuse%2Fsles%2F16.0%2Flibguestfs-tools. It does not assert the status of pkg:rpm/suse/libusb-1_0-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libusb-1-0-0-in-pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libusb-1-0-0-in-pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libusb-1-0-0-in-pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:23660-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libusb used only by gnupg scdaemon; no qemu hw-usb-host module. This statement concerns SUSE-SU-2026:23660-1 in pkg:rpm/suse/libusb-1_0-0 as a subcomponent of pkg:oci/libguestfs-tools?repository_url=registry.suse.com%2Fsuse%2Fsles%2F16.0%2Flibguestfs-tools. It does not assert the status of pkg:rpm/suse/libusb-1_0-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libusb-1-0-0-in-pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libusb-1-0-0-in-pkg-oci-libguestfs-tools-repository-url-registry-suse-com-2Fsuse-2Fsles-2F16-0-2Flibguestfs-tools"
           ]
         }
       ]
