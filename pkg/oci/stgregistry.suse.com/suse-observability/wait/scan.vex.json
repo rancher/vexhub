@@ -1,0 +1,107 @@
+{
+  "document": {
+    "category": "csaf_vex",
+    "csaf_version": "2.0",
+    "lang": "en",
+    "publisher": {
+      "category": "vendor",
+      "name": "Rancher Security team",
+      "namespace": "https://github.com/rancher"
+    },
+    "title": "Rancher VEX report for pkg:oci/wait?repository_url=stgregistry.suse.com%2Fsuse-observability%2Fwait",
+    "tracking": {
+      "current_release_date": "2026-12-01T01:28:24Z",
+      "generator": {
+        "engine": {
+          "name": "rancher/image-scanning"
+        }
+      },
+      "id": "pkg:oci/wait?repository_url=stgregistry.suse.com%2Fsuse-observability%2Fwait",
+      "initial_release_date": "2026-12-01T01:28:24Z",
+      "revision_history": [
+        {
+          "date": "2026-12-01T01:28:24Z",
+          "number": "1",
+          "summary": "CSAF-VEX report made by SUSE Rancher for pkg:oci/wait?repository_url=stgregistry.suse.com%2Fsuse-observability%2Fwait"
+        }
+      ],
+      "status": "final",
+      "version": "1"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "category": "product_name",
+        "name": "pkg:oci/wait?repository_url=stgregistry.suse.com%2Fsuse-observability%2Fwait",
+        "product": {
+          "name": "pkg:oci/wait?repository_url=stgregistry.suse.com%2Fsuse-observability%2Fwait",
+          "product_id": "pkg-oci-wait-repository-url-stgregistry-suse-com-2Fsuse-observability-2Fwait",
+          "product_identification_helper": {
+            "purl": "pkg:oci/wait?repository_url=stgregistry.suse.com%2Fsuse-observability%2Fwait"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libpcre2-8-0",
+        "product": {
+          "name": "pkg:rpm/suse/libpcre2-8-0",
+          "product_id": "pkg-rpm-suse-libpcre2-8-0",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libpcre2-8-0"
+          }
+        }
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libpcre2-8-0 as a component of pkg:oci/wait?repository_url=stgregistry.suse.com%2Fsuse-observability%2Fwait",
+          "product_id": "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-wait-repository-url-stgregistry-suse-com-2Fsuse-observability-2Fwait"
+        },
+        "product_reference": "pkg-rpm-suse-libpcre2-8-0",
+        "relates_to_product_reference": "pkg-oci-wait-repository-url-stgregistry-suse-com-2Fsuse-observability-2Fwait"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-wait-repository-url-stgregistry-suse-com-2Fsuse-observability-2Fwait"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5493-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "pcre2 only linked by grep/libselinux/glib; no attacker-controlled regex and no JIT API use. This statement concerns SUSE-SU-2026:5493-1 in pkg:rpm/suse/libpcre2-8-0 as a subcomponent of pkg:oci/wait?repository_url=stgregistry.suse.com%2Fsuse-observability%2Fwait. It does not assert the status of pkg:rpm/suse/libpcre2-8-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-wait-repository-url-stgregistry-suse-com-2Fsuse-observability-2Fwait"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-wait-repository-url-stgregistry-suse-com-2Fsuse-observability-2Fwait"
+          ]
+        }
+      ]
+    }
+  ]
+}
