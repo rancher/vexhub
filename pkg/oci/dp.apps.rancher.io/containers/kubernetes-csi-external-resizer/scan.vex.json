@@ -1,0 +1,107 @@
+{
+  "document": {
+    "category": "csaf_vex",
+    "csaf_version": "2.0",
+    "lang": "en",
+    "publisher": {
+      "category": "vendor",
+      "name": "Rancher Security team",
+      "namespace": "https://github.com/rancher"
+    },
+    "title": "Rancher VEX report for pkg:oci/kubernetes-csi-external-resizer?repository_url=dp.apps.rancher.io%2Fcontainers%2Fkubernetes-csi-external-resizer",
+    "tracking": {
+      "current_release_date": "2026-12-01T15:07:47Z",
+      "generator": {
+        "engine": {
+          "name": "rancher/image-scanning"
+        }
+      },
+      "id": "pkg:oci/kubernetes-csi-external-resizer?repository_url=dp.apps.rancher.io%2Fcontainers%2Fkubernetes-csi-external-resizer",
+      "initial_release_date": "2026-12-01T15:07:47Z",
+      "revision_history": [
+        {
+          "date": "2026-12-01T15:07:47Z",
+          "number": "1",
+          "summary": "CSAF-VEX report made by SUSE Rancher for pkg:oci/kubernetes-csi-external-resizer?repository_url=dp.apps.rancher.io%2Fcontainers%2Fkubernetes-csi-external-resizer"
+        }
+      ],
+      "status": "final",
+      "version": "1"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "category": "product_name",
+        "name": "pkg:oci/kubernetes-csi-external-resizer?repository_url=dp.apps.rancher.io%2Fcontainers%2Fkubernetes-csi-external-resizer",
+        "product": {
+          "name": "pkg:oci/kubernetes-csi-external-resizer?repository_url=dp.apps.rancher.io%2Fcontainers%2Fkubernetes-csi-external-resizer",
+          "product_id": "pkg-oci-kubernetes-csi-external-resizer-repository-url-dp-apps-rancher-io-2Fcontainers-2Fkubernetes-csi-external-resizer",
+          "product_identification_helper": {
+            "purl": "pkg:oci/kubernetes-csi-external-resizer?repository_url=dp.apps.rancher.io%2Fcontainers%2Fkubernetes-csi-external-resizer"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libpcre2-8-0",
+        "product": {
+          "name": "pkg:rpm/suse/libpcre2-8-0",
+          "product_id": "pkg-rpm-suse-libpcre2-8-0",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libpcre2-8-0"
+          }
+        }
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libpcre2-8-0 as a component of pkg:oci/kubernetes-csi-external-resizer?repository_url=dp.apps.rancher.io%2Fcontainers%2Fkubernetes-csi-external-resizer",
+          "product_id": "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-kubernetes-csi-external-resizer-repository-url-dp-apps-rancher-io-2Fcontainers-2Fkubernetes-csi-external-resizer"
+        },
+        "product_reference": "pkg-rpm-suse-libpcre2-8-0",
+        "relates_to_product_reference": "pkg-oci-kubernetes-csi-external-resizer-repository-url-dp-apps-rancher-io-2Fcontainers-2Fkubernetes-csi-external-resizer"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-kubernetes-csi-external-resizer-repository-url-dp-apps-rancher-io-2Fcontainers-2Fkubernetes-csi-external-resizer"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5493-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "PCRE2 is an unused transitive dependency of the Go binaries; JIT API is never called. This statement concerns SUSE-SU-2026:5493-1 in pkg:rpm/suse/libpcre2-8-0 as a subcomponent of pkg:oci/kubernetes-csi-external-resizer?repository_url=dp.apps.rancher.io%2Fcontainers%2Fkubernetes-csi-external-resizer. It does not assert the status of pkg:rpm/suse/libpcre2-8-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-kubernetes-csi-external-resizer-repository-url-dp-apps-rancher-io-2Fcontainers-2Fkubernetes-csi-external-resizer"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-kubernetes-csi-external-resizer-repository-url-dp-apps-rancher-io-2Fcontainers-2Fkubernetes-csi-external-resizer"
+          ]
+        }
+      ]
+    }
+  ]
+}

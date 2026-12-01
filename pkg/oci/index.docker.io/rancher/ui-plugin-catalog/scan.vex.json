@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/ui-plugin-catalog?repository_url=index.docker.io%2Francher%2Fui-plugin-catalog",
     "tracking": {
-      "current_release_date": "2026-11-05T12:34:16Z",
+      "current_release_date": "2026-12-01T15:07:47Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -38,10 +38,15 @@
           "date": "2026-11-05T12:34:16Z",
           "number": "4",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-01T15:07:47Z",
+          "number": "5",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -276,6 +281,17 @@
             "purl": "pkg:rpm/suse/libbrotlicommon1"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libpcre2-8-0",
+        "product": {
+          "name": "pkg:rpm/suse/libpcre2-8-0",
+          "product_id": "pkg-rpm-suse-libpcre2-8-0",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libpcre2-8-0"
+          }
+        }
       }
     ],
     "relationships": [
@@ -466,6 +482,15 @@
           "product_id": "pkg-rpm-suse-libcurl4-in-pkg-oci-ui-plugin-catalog-repository-url-index-docker-io-2Francher-2Fui-plugin-catalog"
         },
         "product_reference": "pkg-rpm-suse-libcurl4",
+        "relates_to_product_reference": "pkg-oci-ui-plugin-catalog-repository-url-index-docker-io-2Francher-2Fui-plugin-catalog"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libpcre2-8-0 as a component of pkg:oci/ui-plugin-catalog?repository_url=index.docker.io%2Francher%2Fui-plugin-catalog",
+          "product_id": "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-ui-plugin-catalog-repository-url-index-docker-io-2Francher-2Fui-plugin-catalog"
+        },
+        "product_reference": "pkg-rpm-suse-libpcre2-8-0",
         "relates_to_product_reference": "pkg-oci-ui-plugin-catalog-repository-url-index-docker-io-2Francher-2Fui-plugin-catalog"
       }
     ]
@@ -1637,6 +1662,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libcurl4-in-pkg-oci-ui-plugin-catalog-repository-url-index-docker-io-2Francher-2Fui-plugin-catalog"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-ui-plugin-catalog-repository-url-index-docker-io-2Francher-2Fui-plugin-catalog"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5493-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "PCRE2 JIT only compiles static nginx config regexes. This statement concerns SUSE-SU-2026:5493-1 in pkg:rpm/suse/libpcre2-8-0 as a subcomponent of pkg:oci/ui-plugin-catalog?repository_url=index.docker.io%2Francher%2Fui-plugin-catalog. It does not assert the status of pkg:rpm/suse/libpcre2-8-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-ui-plugin-catalog-repository-url-index-docker-io-2Francher-2Fui-plugin-catalog"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-ui-plugin-catalog-repository-url-index-docker-io-2Francher-2Fui-plugin-catalog"
           ]
         }
       ]

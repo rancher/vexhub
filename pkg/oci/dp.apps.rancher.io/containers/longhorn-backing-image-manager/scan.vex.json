@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/longhorn-backing-image-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-backing-image-manager",
     "tracking": {
-      "current_release_date": "2026-11-26T05:51:51Z",
+      "current_release_date": "2026-12-01T15:07:47Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -23,10 +23,15 @@
           "date": "2026-11-26T05:51:51Z",
           "number": "1",
           "summary": "CSAF-VEX report made by SUSE Rancher for pkg:oci/longhorn-backing-image-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-backing-image-manager"
+        },
+        {
+          "date": "2026-12-01T15:07:47Z",
+          "number": "2",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "1"
+      "version": "2"
     }
   },
   "product_tree": {
@@ -63,6 +68,17 @@
             "purl": "pkg:rpm/suse/python3-base"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libpcre2-8-0",
+        "product": {
+          "name": "pkg:rpm/suse/libpcre2-8-0",
+          "product_id": "pkg-rpm-suse-libpcre2-8-0",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libpcre2-8-0"
+          }
+        }
       }
     ],
     "relationships": [
@@ -82,6 +98,15 @@
           "product_id": "pkg-rpm-suse-python3-base-in-pkg-oci-longhorn-backing-image-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-backing-image-manager"
         },
         "product_reference": "pkg-rpm-suse-python3-base",
+        "relates_to_product_reference": "pkg-oci-longhorn-backing-image-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-backing-image-manager"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libpcre2-8-0 as a component of pkg:oci/longhorn-backing-image-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-backing-image-manager",
+          "product_id": "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-longhorn-backing-image-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-backing-image-manager"
+        },
+        "product_reference": "pkg-rpm-suse-libpcre2-8-0",
         "relates_to_product_reference": "pkg-oci-longhorn-backing-image-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-backing-image-manager"
       }
     ]
@@ -137,6 +162,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-python3-base-in-pkg-oci-longhorn-backing-image-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-backing-image-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-longhorn-backing-image-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-backing-image-manager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5493-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "PCRE2 is an unused transitive dependency of the Go binaries; JIT API is never called. This statement concerns SUSE-SU-2026:5493-1 in pkg:rpm/suse/libpcre2-8-0 as a subcomponent of pkg:oci/longhorn-backing-image-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-backing-image-manager. It does not assert the status of pkg:rpm/suse/libpcre2-8-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-longhorn-backing-image-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-backing-image-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-longhorn-backing-image-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-backing-image-manager"
           ]
         }
       ]
