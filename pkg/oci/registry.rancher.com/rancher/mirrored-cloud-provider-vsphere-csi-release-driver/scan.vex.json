@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/mirrored-cloud-provider-vsphere-csi-release-driver?repository_url=registry.rancher.com%2Francher%2Fmirrored-cloud-provider-vsphere-csi-release-driver",
     "tracking": {
-      "current_release_date": "2026-11-27T23:30:56Z",
+      "current_release_date": "2026-12-01T22:01:00Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -53,10 +53,15 @@
           "date": "2026-11-27T23:30:56Z",
           "number": "7",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-01T22:01:00Z",
+          "number": "8",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "7"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -487,6 +492,17 @@
           "product_id": "pkg-rpm-photon-util-linux-libs",
           "product_identification_helper": {
             "purl": "pkg:rpm/photon/util-linux-libs"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/photon/zlib",
+        "product": {
+          "name": "pkg:rpm/photon/zlib",
+          "product_id": "pkg-rpm-photon-zlib",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/photon/zlib"
           }
         }
       },
@@ -1055,6 +1071,15 @@
         },
         "product_reference": "pkg-rpm-photon-util-linux-libs",
         "relates_to_product_reference": "pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-registry-rancher-com-rancher-mirrored-cloud-provider-vsphere-csi-release-driver"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/photon/zlib as a component of pkg:oci/mirrored-cloud-provider-vsphere-csi-release-driver?repository_url=registry.rancher.com%2Francher%2Fmirrored-cloud-provider-vsphere-csi-release-driver",
+          "product_id": "pkg-rpm-photon-zlib-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-registry-rancher-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+        },
+        "product_reference": "pkg-rpm-photon-zlib",
+        "relates_to_product_reference": "pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-registry-rancher-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
       },
       {
         "category": "default_component_of",
@@ -14086,6 +14111,37 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-photon-openssl-libs-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-registry-rancher-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-85091",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-photon-zlib-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-registry-rancher-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Statically linked Go entrypoint never loads libz; gzwrite file API unreachable. This statement concerns CVE-2026-85091 in pkg:rpm/photon/zlib as a subcomponent of pkg:oci/mirrored-cloud-provider-vsphere-csi-release-driver?repository_url=registry.rancher.com%2Francher%2Fmirrored-cloud-provider-vsphere-csi-release-driver. It does not assert the status of pkg:rpm/photon/zlib when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-photon-zlib-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-registry-rancher-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-photon-zlib-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-registry-rancher-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
           ]
         }
       ]

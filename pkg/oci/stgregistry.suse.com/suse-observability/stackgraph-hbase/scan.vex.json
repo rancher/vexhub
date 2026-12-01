@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/stackgraph-hbase?repository_url=stgregistry.suse.com%2Fsuse-observability%2Fstackgraph-hbase",
     "tracking": {
-      "current_release_date": "2026-12-01T18:25:49Z",
+      "current_release_date": "2026-12-01T22:01:00Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -33,10 +33,15 @@
           "date": "2026-12-01T18:25:49Z",
           "number": "3",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-01T22:01:00Z",
+          "number": "4",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -274,6 +279,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/krb5",
+        "product": {
+          "name": "pkg:rpm/suse/krb5",
+          "product_id": "pkg-rpm-suse-krb5",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/krb5"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/libtirpc-netconfig",
         "product": {
           "name": "pkg:rpm/suse/libtirpc-netconfig",
@@ -492,6 +508,15 @@
           "product_id": "pkg-rpm-suse-libuuid1-in-pkg-oci-stackgraph-hbase-repository-url-stgregistry-suse-com-2Fsuse-observability-2Fstackgraph-hbase"
         },
         "product_reference": "pkg-rpm-suse-libuuid1",
+        "relates_to_product_reference": "pkg-oci-stackgraph-hbase-repository-url-stgregistry-suse-com-2Fsuse-observability-2Fstackgraph-hbase"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/krb5 as a component of pkg:oci/stackgraph-hbase?repository_url=stgregistry.suse.com%2Fsuse-observability%2Fstackgraph-hbase",
+          "product_id": "pkg-rpm-suse-krb5-in-pkg-oci-stackgraph-hbase-repository-url-stgregistry-suse-com-2Fsuse-observability-2Fstackgraph-hbase"
+        },
+        "product_reference": "pkg-rpm-suse-krb5",
         "relates_to_product_reference": "pkg-oci-stackgraph-hbase-repository-url-stgregistry-suse-com-2Fsuse-observability-2Fstackgraph-hbase"
       },
       {
@@ -1172,6 +1197,42 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libuuid1-in-pkg-oci-stackgraph-hbase-repository-url-stgregistry-suse-com-2Fsuse-observability-2Fstackgraph-hbase"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-stackgraph-hbase-repository-url-stgregistry-suse-com-2Fsuse-observability-2Fstackgraph-hbase"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5570-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No kadmind/KDC or krb5 client executable in image; flaws are server-side only. This statement concerns SUSE-SU-2026:5570-1 in pkg:rpm/suse/krb5 as a subcomponent of pkg:oci/stackgraph-hbase?repository_url=stgregistry.suse.com%2Fsuse-observability%2Fstackgraph-hbase. It does not assert the status of pkg:rpm/suse/krb5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-krb5-in-pkg-oci-stackgraph-hbase-repository-url-stgregistry-suse-com-2Fsuse-observability-2Fstackgraph-hbase"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-stackgraph-hbase-repository-url-stgregistry-suse-com-2Fsuse-observability-2Fstackgraph-hbase"
           ]
         }
       ]

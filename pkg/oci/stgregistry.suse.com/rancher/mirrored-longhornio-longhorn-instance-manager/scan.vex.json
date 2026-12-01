@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/mirrored-longhornio-longhorn-instance-manager?repository_url=stgregistry.suse.com%2Francher%2Fmirrored-longhornio-longhorn-instance-manager",
     "tracking": {
-      "current_release_date": "2026-12-01T18:25:49Z",
+      "current_release_date": "2026-12-01T22:01:00Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -38,10 +38,15 @@
           "date": "2026-12-01T18:25:49Z",
           "number": "4",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-01T22:01:00Z",
+          "number": "5",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -873,6 +878,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/util-linux-systemd",
+        "product": {
+          "name": "pkg:rpm/suse/util-linux-systemd",
+          "product_id": "pkg-rpm-suse-util-linux-systemd",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/util-linux-systemd"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/libtirpc-netconfig",
         "product": {
           "name": "pkg:rpm/suse/libtirpc-netconfig",
@@ -1629,6 +1645,15 @@
           "product_id": "pkg-rpm-suse-libuuid1-in-pkg-oci-mirrored-longhornio-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-longhornio-longhorn-instance-manager"
         },
         "product_reference": "pkg-rpm-suse-libuuid1",
+        "relates_to_product_reference": "pkg-oci-mirrored-longhornio-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-longhornio-longhorn-instance-manager"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/util-linux-systemd as a component of pkg:oci/mirrored-longhornio-longhorn-instance-manager?repository_url=stgregistry.suse.com%2Francher%2Fmirrored-longhornio-longhorn-instance-manager",
+          "product_id": "pkg-rpm-suse-util-linux-systemd-in-pkg-oci-mirrored-longhornio-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-longhornio-longhorn-instance-manager"
+        },
+        "product_reference": "pkg-rpm-suse-util-linux-systemd",
         "relates_to_product_reference": "pkg-oci-mirrored-longhornio-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-longhornio-longhorn-instance-manager"
       },
       {
@@ -6171,6 +6196,12 @@
           "product_ids": [
             "pkg-rpm-suse-libuuid1-in-pkg-oci-mirrored-longhornio-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-longhornio-longhorn-instance-manager"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-util-linux-systemd-in-pkg-oci-mirrored-longhornio-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-longhornio-longhorn-instance-manager"
+          ]
         }
       ],
       "ids": [
@@ -6191,13 +6222,18 @@
         {
           "category": "description",
           "text": "libuuid only generates UUIDs; it contains none of the libblkid partition or mount helper code fixed here.. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libuuid1 as a subcomponent of pkg:oci/mirrored-longhornio-longhorn-instance-manager?repository_url=stgregistry.suse.com%2Francher%2Fmirrored-longhornio-longhorn-instance-manager. It does not assert the status of pkg:rpm/suse/libuuid1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "util-linux-systemd ships only fstrim and systemd unit files; vulnerable code is in other subpackages. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/util-linux-systemd as a subcomponent of pkg:oci/mirrored-longhornio-longhorn-instance-manager?repository_url=stgregistry.suse.com%2Francher%2Fmirrored-longhornio-longhorn-instance-manager. It does not assert the status of pkg:rpm/suse/util-linux-systemd when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-rpm-suse-libfdisk1-in-pkg-oci-mirrored-longhornio-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-longhornio-longhorn-instance-manager",
           "pkg-rpm-suse-libsmartcols1-in-pkg-oci-mirrored-longhornio-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-longhornio-longhorn-instance-manager",
-          "pkg-rpm-suse-libuuid1-in-pkg-oci-mirrored-longhornio-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-longhornio-longhorn-instance-manager"
+          "pkg-rpm-suse-libuuid1-in-pkg-oci-mirrored-longhornio-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-longhornio-longhorn-instance-manager",
+          "pkg-rpm-suse-util-linux-systemd-in-pkg-oci-mirrored-longhornio-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-longhornio-longhorn-instance-manager"
         ]
       },
       "threats": [
@@ -6220,6 +6256,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libuuid1-in-pkg-oci-mirrored-longhornio-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-longhornio-longhorn-instance-manager"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-util-linux-systemd-in-pkg-oci-mirrored-longhornio-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-longhornio-longhorn-instance-manager"
           ]
         }
       ]
