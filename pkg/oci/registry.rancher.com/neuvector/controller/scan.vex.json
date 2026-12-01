@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/controller?repository_url=registry.rancher.com%2Fneuvector%2Fcontroller",
     "tracking": {
-      "current_release_date": "2026-12-01T01:28:24Z",
+      "current_release_date": "2026-12-01T16:50:33Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -38,10 +38,15 @@
           "date": "2026-12-01T01:28:24Z",
           "number": "4",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-01T16:50:33Z",
+          "number": "5",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -199,6 +204,28 @@
             "purl": "pkg:rpm/suse/libpcre2-8-0"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libtirpc-netconfig",
+        "product": {
+          "name": "pkg:rpm/suse/libtirpc-netconfig",
+          "product_id": "pkg-rpm-suse-libtirpc-netconfig",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libtirpc-netconfig"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libtirpc3",
+        "product": {
+          "name": "pkg:rpm/suse/libtirpc3",
+          "product_id": "pkg-rpm-suse-libtirpc3",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libtirpc3"
+          }
+        }
       }
     ],
     "relationships": [
@@ -317,6 +344,33 @@
           "product_id": "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-controller-repository-url-registry-rancher-com-2Fneuvector-2Fcontroller"
         },
         "product_reference": "pkg-rpm-suse-libpcre2-8-0",
+        "relates_to_product_reference": "pkg-oci-controller-repository-url-registry-rancher-com-2Fneuvector-2Fcontroller"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/krb5 as a component of pkg:oci/controller?repository_url=registry.rancher.com%2Fneuvector%2Fcontroller",
+          "product_id": "pkg-rpm-suse-krb5-in-pkg-oci-controller-repository-url-registry-rancher-com-2Fneuvector-2Fcontroller"
+        },
+        "product_reference": "pkg-rpm-suse-krb5",
+        "relates_to_product_reference": "pkg-oci-controller-repository-url-registry-rancher-com-2Fneuvector-2Fcontroller"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libtirpc-netconfig as a component of pkg:oci/controller?repository_url=registry.rancher.com%2Fneuvector%2Fcontroller",
+          "product_id": "pkg-rpm-suse-libtirpc-netconfig-in-pkg-oci-controller-repository-url-registry-rancher-com-2Fneuvector-2Fcontroller"
+        },
+        "product_reference": "pkg-rpm-suse-libtirpc-netconfig",
+        "relates_to_product_reference": "pkg-oci-controller-repository-url-registry-rancher-com-2Fneuvector-2Fcontroller"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libtirpc3 as a component of pkg:oci/controller?repository_url=registry.rancher.com%2Fneuvector%2Fcontroller",
+          "product_id": "pkg-rpm-suse-libtirpc3-in-pkg-oci-controller-repository-url-registry-rancher-com-2Fneuvector-2Fcontroller"
+        },
+        "product_reference": "pkg-rpm-suse-libtirpc3",
         "relates_to_product_reference": "pkg-oci-controller-repository-url-registry-rancher-com-2Fneuvector-2Fcontroller"
       }
     ]
@@ -858,6 +912,96 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-controller-repository-url-registry-rancher-com-2Fneuvector-2Fcontroller"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-controller-repository-url-registry-rancher-com-2Fneuvector-2Fcontroller"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5570-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No KDC/kadmind binaries in image; krb5 CVEs affect server daemons never started by the entrypoint. This statement concerns SUSE-SU-2026:5570-1 in pkg:rpm/suse/krb5 as a subcomponent of pkg:oci/controller?repository_url=registry.rancher.com%2Fneuvector%2Fcontroller. It does not assert the status of pkg:rpm/suse/krb5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-krb5-in-pkg-oci-controller-repository-url-registry-rancher-com-2Fneuvector-2Fcontroller"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-controller-repository-url-registry-rancher-com-2Fneuvector-2Fcontroller"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libtirpc-netconfig-in-pkg-oci-controller-repository-url-registry-rancher-com-2Fneuvector-2Fcontroller"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libtirpc3-in-pkg-oci-controller-repository-url-registry-rancher-com-2Fneuvector-2Fcontroller"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5574-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Package ships only the /etc/netconfig data file and headers; it contains no executable code. This statement concerns SUSE-SU-2026:5574-1 in pkg:rpm/suse/libtirpc-netconfig as a subcomponent of pkg:oci/controller?repository_url=registry.rancher.com%2Fneuvector%2Fcontroller. It does not assert the status of pkg:rpm/suse/libtirpc-netconfig when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "RPC/NFS daemons linking libtirpc are not started by the entrypoint; no RPCSEC_GSS or pmap decoding. This statement concerns SUSE-SU-2026:5574-1 in pkg:rpm/suse/libtirpc3 as a subcomponent of pkg:oci/controller?repository_url=registry.rancher.com%2Fneuvector%2Fcontroller. It does not assert the status of pkg:rpm/suse/libtirpc3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libtirpc-netconfig-in-pkg-oci-controller-repository-url-registry-rancher-com-2Fneuvector-2Fcontroller",
+          "pkg-rpm-suse-libtirpc3-in-pkg-oci-controller-repository-url-registry-rancher-com-2Fneuvector-2Fcontroller"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libtirpc-netconfig-in-pkg-oci-controller-repository-url-registry-rancher-com-2Fneuvector-2Fcontroller"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libtirpc3-in-pkg-oci-controller-repository-url-registry-rancher-com-2Fneuvector-2Fcontroller"
           ]
         }
       ]

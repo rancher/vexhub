@@ -1,0 +1,140 @@
+{
+  "document": {
+    "category": "csaf_vex",
+    "csaf_version": "2.0",
+    "lang": "en",
+    "publisher": {
+      "category": "vendor",
+      "name": "Rancher Security team",
+      "namespace": "https://github.com/rancher"
+    },
+    "title": "Rancher VEX report for pkg:oci/vpc-nat-gateway?repository_url=docker.io%2Fkubeovn%2Fvpc-nat-gateway",
+    "tracking": {
+      "current_release_date": "2026-12-01T16:50:33Z",
+      "generator": {
+        "engine": {
+          "name": "rancher/image-scanning"
+        }
+      },
+      "id": "pkg:oci/vpc-nat-gateway?repository_url=docker.io%2Fkubeovn%2Fvpc-nat-gateway",
+      "initial_release_date": "2026-12-01T16:50:33Z",
+      "revision_history": [
+        {
+          "date": "2026-12-01T16:50:33Z",
+          "number": "1",
+          "summary": "CSAF-VEX report made by SUSE Rancher for pkg:oci/vpc-nat-gateway?repository_url=docker.io%2Fkubeovn%2Fvpc-nat-gateway"
+        }
+      ],
+      "status": "final",
+      "version": "1"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "category": "product_name",
+        "name": "pkg:oci/vpc-nat-gateway?repository_url=docker.io%2Fkubeovn%2Fvpc-nat-gateway",
+        "product": {
+          "name": "pkg:oci/vpc-nat-gateway?repository_url=docker.io%2Fkubeovn%2Fvpc-nat-gateway",
+          "product_id": "pkg-oci-vpc-nat-gateway-repository-url-docker-io-2Fkubeovn-2Fvpc-nat-gateway",
+          "product_identification_helper": {
+            "purl": "pkg:oci/vpc-nat-gateway?repository_url=docker.io%2Fkubeovn%2Fvpc-nat-gateway"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:apk/alpine/libcrypto3",
+        "product": {
+          "name": "pkg:apk/alpine/libcrypto3",
+          "product_id": "pkg-apk-alpine-libcrypto3",
+          "product_identification_helper": {
+            "purl": "pkg:apk/alpine/libcrypto3"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:apk/alpine/libssl3",
+        "product": {
+          "name": "pkg:apk/alpine/libssl3",
+          "product_id": "pkg-apk-alpine-libssl3",
+          "product_identification_helper": {
+            "purl": "pkg:apk/alpine/libssl3"
+          }
+        }
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:apk/alpine/libcrypto3 as a component of pkg:oci/vpc-nat-gateway?repository_url=docker.io%2Fkubeovn%2Fvpc-nat-gateway",
+          "product_id": "pkg-apk-alpine-libcrypto3-in-pkg-oci-vpc-nat-gateway-repository-url-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+        },
+        "product_reference": "pkg-apk-alpine-libcrypto3",
+        "relates_to_product_reference": "pkg-oci-vpc-nat-gateway-repository-url-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:apk/alpine/libssl3 as a component of pkg:oci/vpc-nat-gateway?repository_url=docker.io%2Fkubeovn%2Fvpc-nat-gateway",
+          "product_id": "pkg-apk-alpine-libssl3-in-pkg-oci-vpc-nat-gateway-repository-url-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+        },
+        "product_reference": "pkg-apk-alpine-libssl3",
+        "relates_to_product_reference": "pkg-oci-vpc-nat-gateway-repository-url-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-124709",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-libcrypto3-in-pkg-oci-vpc-nat-gateway-repository-url-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-libssl3-in-pkg-oci-vpc-nat-gateway-repository-url-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Image runs shell. This statement concerns CVE-2026-124709 in pkg:apk/alpine/libcrypto3 as a subcomponent of pkg:oci/vpc-nat-gateway?repository_url=docker.io%2Fkubeovn%2Fvpc-nat-gateway. It does not assert the status of pkg:apk/alpine/libcrypto3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Image runs shell. This statement concerns CVE-2026-124709 in pkg:apk/alpine/libssl3 as a subcomponent of pkg:oci/vpc-nat-gateway?repository_url=docker.io%2Fkubeovn%2Fvpc-nat-gateway. It does not assert the status of pkg:apk/alpine/libssl3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-apk-alpine-libcrypto3-in-pkg-oci-vpc-nat-gateway-repository-url-docker-io-2Fkubeovn-2Fvpc-nat-gateway",
+          "pkg-apk-alpine-libssl3-in-pkg-oci-vpc-nat-gateway-repository-url-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-libcrypto3-in-pkg-oci-vpc-nat-gateway-repository-url-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-libssl3-in-pkg-oci-vpc-nat-gateway-repository-url-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+          ]
+        }
+      ]
+    }
+  ]
+}
