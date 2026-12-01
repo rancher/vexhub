@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/neuvector-manager?repository_url=stgregistry.suse.com%2Francher%2Fneuvector-manager",
     "tracking": {
-      "current_release_date": "2026-11-26T23:29:59Z",
+      "current_release_date": "2026-12-01T01:28:24Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -28,10 +28,15 @@
           "date": "2026-11-26T23:29:59Z",
           "number": "2",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-01T01:28:24Z",
+          "number": "3",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "3"
     }
   },
   "product_tree": {
@@ -101,6 +106,17 @@
             "purl": "pkg:rpm/suse/python313-base"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libpcre2-8-0",
+        "product": {
+          "name": "pkg:rpm/suse/libpcre2-8-0",
+          "product_id": "pkg-rpm-suse-libpcre2-8-0",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libpcre2-8-0"
+          }
+        }
       }
     ],
     "relationships": [
@@ -147,6 +163,15 @@
           "product_id": "pkg-rpm-suse-python313-base-in-pkg-oci-neuvector-manager-repository-url-stgregistry-suse-com-2Francher-2Fneuvector-manager"
         },
         "product_reference": "pkg-rpm-suse-python313-base",
+        "relates_to_product_reference": "pkg-oci-neuvector-manager-repository-url-stgregistry-suse-com-2Francher-2Fneuvector-manager"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libpcre2-8-0 as a component of pkg:oci/neuvector-manager?repository_url=stgregistry.suse.com%2Francher%2Fneuvector-manager",
+          "product_id": "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-neuvector-manager-repository-url-stgregistry-suse-com-2Francher-2Fneuvector-manager"
+        },
+        "product_reference": "pkg-rpm-suse-libpcre2-8-0",
         "relates_to_product_reference": "pkg-oci-neuvector-manager-repository-url-stgregistry-suse-com-2Francher-2Fneuvector-manager"
       }
     ]
@@ -292,6 +317,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-python313-base-in-pkg-oci-neuvector-manager-repository-url-stgregistry-suse-com-2Francher-2Fneuvector-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-neuvector-manager-repository-url-stgregistry-suse-com-2Francher-2Fneuvector-manager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5493-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "pcre2 only linked by grep/libselinux/glib; no attacker-controlled regex and no JIT API use. This statement concerns SUSE-SU-2026:5493-1 in pkg:rpm/suse/libpcre2-8-0 as a subcomponent of pkg:oci/neuvector-manager?repository_url=stgregistry.suse.com%2Francher%2Fneuvector-manager. It does not assert the status of pkg:rpm/suse/libpcre2-8-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-neuvector-manager-repository-url-stgregistry-suse-com-2Francher-2Fneuvector-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-neuvector-manager-repository-url-stgregistry-suse-com-2Francher-2Fneuvector-manager"
           ]
         }
       ]

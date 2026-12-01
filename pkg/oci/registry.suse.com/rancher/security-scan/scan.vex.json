@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/security-scan?repository_url=registry.suse.com%2Francher%2Fsecurity-scan",
     "tracking": {
-      "current_release_date": "2026-11-03T12:38:49Z",
+      "current_release_date": "2026-12-01T01:28:24Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -33,10 +33,15 @@
           "date": "2026-11-03T12:38:49Z",
           "number": "3",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-01T01:28:24Z",
+          "number": "4",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -205,6 +210,17 @@
             "purl": "pkg:rpm/suse/libsasl2-3"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libpcre2-8-0",
+        "product": {
+          "name": "pkg:rpm/suse/libpcre2-8-0",
+          "product_id": "pkg-rpm-suse-libpcre2-8-0",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libpcre2-8-0"
+          }
+        }
       }
     ],
     "relationships": [
@@ -332,6 +348,15 @@
           "product_id": "pkg-rpm-suse-libbrotlicommon1-in-pkg-oci-security-scan-repository-url-registry-suse-com-2Francher-2Fsecurity-scan"
         },
         "product_reference": "pkg-rpm-suse-libbrotlicommon1",
+        "relates_to_product_reference": "pkg-oci-security-scan-repository-url-registry-suse-com-2Francher-2Fsecurity-scan"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libpcre2-8-0 as a component of pkg:oci/security-scan?repository_url=registry.suse.com%2Francher%2Fsecurity-scan",
+          "product_id": "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-security-scan-repository-url-registry-suse-com-2Francher-2Fsecurity-scan"
+        },
+        "product_reference": "pkg-rpm-suse-libpcre2-8-0",
         "relates_to_product_reference": "pkg-oci-security-scan-repository-url-registry-suse-com-2Francher-2Fsecurity-scan"
       }
     ]
@@ -1071,6 +1096,42 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libbrotlicommon1-in-pkg-oci-security-scan-repository-url-registry-suse-com-2Francher-2Fsecurity-scan"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-security-scan-repository-url-registry-suse-com-2Francher-2Fsecurity-scan"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5493-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "pcre2 only linked by grep/libselinux/glib; no attacker-controlled regex and no JIT API use. This statement concerns SUSE-SU-2026:5493-1 in pkg:rpm/suse/libpcre2-8-0 as a subcomponent of pkg:oci/security-scan?repository_url=registry.suse.com%2Francher%2Fsecurity-scan. It does not assert the status of pkg:rpm/suse/libpcre2-8-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-security-scan-repository-url-registry-suse-com-2Francher-2Fsecurity-scan"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-security-scan-repository-url-registry-suse-com-2Francher-2Fsecurity-scan"
           ]
         }
       ]
