@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/mirrored-longhornio-longhorn-manager?repository_url=registry.rancher.com%2Francher%2Fmirrored-longhornio-longhorn-manager",
     "tracking": {
-      "current_release_date": "2026-12-01T18:25:49Z",
+      "current_release_date": "2026-12-01T23:45:37Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -58,10 +58,15 @@
           "date": "2026-12-01T18:25:49Z",
           "number": "8",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-01T23:45:37Z",
+          "number": "9",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "8"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -637,6 +642,17 @@
             "purl": "pkg:rpm/suse/libtirpc-netconfig"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libtirpc3",
+        "product": {
+          "name": "pkg:rpm/suse/libtirpc3",
+          "product_id": "pkg-rpm-suse-libtirpc3",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libtirpc3"
+          }
+        }
       }
     ],
     "relationships": [
@@ -1151,6 +1167,15 @@
           "product_id": "pkg-rpm-suse-libtirpc-netconfig-in-pkg-oci-mirrored-longhornio-longhorn-manager-repository-url-registry-rancher-com-2Francher-2Fmirrored-longhornio-longhorn-manager"
         },
         "product_reference": "pkg-rpm-suse-libtirpc-netconfig",
+        "relates_to_product_reference": "pkg-oci-mirrored-longhornio-longhorn-manager-repository-url-registry-rancher-com-2Francher-2Fmirrored-longhornio-longhorn-manager"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libtirpc3 as a component of pkg:oci/mirrored-longhornio-longhorn-manager?repository_url=registry.rancher.com%2Francher%2Fmirrored-longhornio-longhorn-manager",
+          "product_id": "pkg-rpm-suse-libtirpc3-in-pkg-oci-mirrored-longhornio-longhorn-manager-repository-url-registry-rancher-com-2Francher-2Fmirrored-longhornio-longhorn-manager"
+        },
+        "product_reference": "pkg-rpm-suse-libtirpc3",
         "relates_to_product_reference": "pkg-oci-mirrored-longhornio-longhorn-manager-repository-url-registry-rancher-com-2Francher-2Fmirrored-longhornio-longhorn-manager"
       }
     ]
@@ -4151,6 +4176,12 @@
           "product_ids": [
             "pkg-rpm-suse-libtirpc-netconfig-in-pkg-oci-mirrored-longhornio-longhorn-manager-repository-url-registry-rancher-com-2Francher-2Fmirrored-longhornio-longhorn-manager"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libtirpc3-in-pkg-oci-mirrored-longhornio-longhorn-manager-repository-url-registry-rancher-com-2Francher-2Fmirrored-longhornio-longhorn-manager"
+          ]
         }
       ],
       "ids": [
@@ -4163,11 +4194,16 @@
         {
           "category": "description",
           "text": "Package ships only the /etc/netconfig configuration data and contains no executable code.. This statement concerns SUSE-SU-2026:5574-1 in pkg:rpm/suse/libtirpc-netconfig as a subcomponent of pkg:oci/mirrored-longhornio-longhorn-manager?repository_url=registry.rancher.com%2Francher%2Fmirrored-longhornio-longhorn-manager. It does not assert the status of pkg:rpm/suse/libtirpc-netconfig when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No rpcbind/NFS/NIS service runs; Sun RPC decoding paths are never reached. This statement concerns SUSE-SU-2026:5574-1 in pkg:rpm/suse/libtirpc3 as a subcomponent of pkg:oci/mirrored-longhornio-longhorn-manager?repository_url=registry.rancher.com%2Francher%2Fmirrored-longhornio-longhorn-manager. It does not assert the status of pkg:rpm/suse/libtirpc3 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
-          "pkg-rpm-suse-libtirpc-netconfig-in-pkg-oci-mirrored-longhornio-longhorn-manager-repository-url-registry-rancher-com-2Francher-2Fmirrored-longhornio-longhorn-manager"
+          "pkg-rpm-suse-libtirpc-netconfig-in-pkg-oci-mirrored-longhornio-longhorn-manager-repository-url-registry-rancher-com-2Francher-2Fmirrored-longhornio-longhorn-manager",
+          "pkg-rpm-suse-libtirpc3-in-pkg-oci-mirrored-longhornio-longhorn-manager-repository-url-registry-rancher-com-2Francher-2Fmirrored-longhornio-longhorn-manager"
         ]
       },
       "threats": [
@@ -4176,6 +4212,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libtirpc-netconfig-in-pkg-oci-mirrored-longhornio-longhorn-manager-repository-url-registry-rancher-com-2Francher-2Fmirrored-longhornio-longhorn-manager"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libtirpc3-in-pkg-oci-mirrored-longhornio-longhorn-manager-repository-url-registry-rancher-com-2Francher-2Fmirrored-longhornio-longhorn-manager"
           ]
         }
       ]
