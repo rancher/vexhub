@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/clickhouse-backup?repository_url=registry.suse.com%2Fsuse-observability%2Fclickhouse-backup",
     "tracking": {
-      "current_release_date": "2026-12-01T16:50:33Z",
+      "current_release_date": "2026-12-01T18:25:49Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -43,10 +43,15 @@
           "date": "2026-12-01T16:50:33Z",
           "number": "5",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-01T18:25:49Z",
+          "number": "6",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -273,6 +278,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/libuuid1",
+        "product": {
+          "name": "pkg:rpm/suse/libuuid1",
+          "product_id": "pkg-rpm-suse-libuuid1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libuuid1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/libtirpc-netconfig",
         "product": {
           "name": "pkg:rpm/suse/libtirpc-netconfig",
@@ -455,6 +471,15 @@
           "product_id": "pkg-rpm-suse-libsmartcols1-in-pkg-oci-clickhouse-backup-repository-url-registry-suse-com-2Fsuse-observability-2Fclickhouse-backup"
         },
         "product_reference": "pkg-rpm-suse-libsmartcols1",
+        "relates_to_product_reference": "pkg-oci-clickhouse-backup-repository-url-registry-suse-com-2Fsuse-observability-2Fclickhouse-backup"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libuuid1 as a component of pkg:oci/clickhouse-backup?repository_url=registry.suse.com%2Fsuse-observability%2Fclickhouse-backup",
+          "product_id": "pkg-rpm-suse-libuuid1-in-pkg-oci-clickhouse-backup-repository-url-registry-suse-com-2Fsuse-observability-2Fclickhouse-backup"
+        },
+        "product_reference": "pkg-rpm-suse-libuuid1",
         "relates_to_product_reference": "pkg-oci-clickhouse-backup-repository-url-registry-suse-com-2Fsuse-observability-2Fclickhouse-backup"
       },
       {
@@ -1076,6 +1101,12 @@
           "product_ids": [
             "pkg-rpm-suse-libsmartcols1-in-pkg-oci-clickhouse-backup-repository-url-registry-suse-com-2Fsuse-observability-2Fclickhouse-backup"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libuuid1-in-pkg-oci-clickhouse-backup-repository-url-registry-suse-com-2Fsuse-observability-2Fclickhouse-backup"
+          ]
         }
       ],
       "ids": [
@@ -1092,12 +1123,17 @@
         {
           "category": "description",
           "text": "libsmartcols only formats output tables and has none of the vulnerable fdisk. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libsmartcols1 as a subcomponent of pkg:oci/clickhouse-backup?repository_url=registry.suse.com%2Fsuse-observability%2Fclickhouse-backup. It does not assert the status of pkg:rpm/suse/libsmartcols1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "libuuid only generates UUIDs; it contains none of the libblkid partition or mount helper code fixed here.. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libuuid1 as a subcomponent of pkg:oci/clickhouse-backup?repository_url=registry.suse.com%2Fsuse-observability%2Fclickhouse-backup. It does not assert the status of pkg:rpm/suse/libuuid1 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-rpm-suse-libfdisk1-in-pkg-oci-clickhouse-backup-repository-url-registry-suse-com-2Fsuse-observability-2Fclickhouse-backup",
-          "pkg-rpm-suse-libsmartcols1-in-pkg-oci-clickhouse-backup-repository-url-registry-suse-com-2Fsuse-observability-2Fclickhouse-backup"
+          "pkg-rpm-suse-libsmartcols1-in-pkg-oci-clickhouse-backup-repository-url-registry-suse-com-2Fsuse-observability-2Fclickhouse-backup",
+          "pkg-rpm-suse-libuuid1-in-pkg-oci-clickhouse-backup-repository-url-registry-suse-com-2Fsuse-observability-2Fclickhouse-backup"
         ]
       },
       "threats": [
@@ -1113,6 +1149,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libsmartcols1-in-pkg-oci-clickhouse-backup-repository-url-registry-suse-com-2Fsuse-observability-2Fclickhouse-backup"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libuuid1-in-pkg-oci-clickhouse-backup-repository-url-registry-suse-com-2Fsuse-observability-2Fclickhouse-backup"
           ]
         }
       ]

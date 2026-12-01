@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/neuvector-controller?repository_url=registry.rancher.com%2Francher%2Fneuvector-controller",
     "tracking": {
-      "current_release_date": "2026-12-01T01:28:24Z",
+      "current_release_date": "2026-12-01T18:25:49Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -48,10 +48,15 @@
           "date": "2026-12-01T01:28:24Z",
           "number": "6",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-01T18:25:49Z",
+          "number": "7",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -220,6 +225,28 @@
             "purl": "pkg:rpm/suse/libpcre2-8-0"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libtirpc-netconfig",
+        "product": {
+          "name": "pkg:rpm/suse/libtirpc-netconfig",
+          "product_id": "pkg-rpm-suse-libtirpc-netconfig",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libtirpc-netconfig"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libtirpc3",
+        "product": {
+          "name": "pkg:rpm/suse/libtirpc3",
+          "product_id": "pkg-rpm-suse-libtirpc3",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libtirpc3"
+          }
+        }
       }
     ],
     "relationships": [
@@ -365,6 +392,33 @@
           "product_id": "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-neuvector-controller-repository-url-registry-rancher-com-2Francher-2Fneuvector-controller"
         },
         "product_reference": "pkg-rpm-suse-libpcre2-8-0",
+        "relates_to_product_reference": "pkg-oci-neuvector-controller-repository-url-registry-rancher-com-2Francher-2Fneuvector-controller"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/krb5 as a component of pkg:oci/neuvector-controller?repository_url=registry.rancher.com%2Francher%2Fneuvector-controller",
+          "product_id": "pkg-rpm-suse-krb5-in-pkg-oci-neuvector-controller-repository-url-registry-rancher-com-2Francher-2Fneuvector-controller"
+        },
+        "product_reference": "pkg-rpm-suse-krb5",
+        "relates_to_product_reference": "pkg-oci-neuvector-controller-repository-url-registry-rancher-com-2Francher-2Fneuvector-controller"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libtirpc-netconfig as a component of pkg:oci/neuvector-controller?repository_url=registry.rancher.com%2Francher%2Fneuvector-controller",
+          "product_id": "pkg-rpm-suse-libtirpc-netconfig-in-pkg-oci-neuvector-controller-repository-url-registry-rancher-com-2Francher-2Fneuvector-controller"
+        },
+        "product_reference": "pkg-rpm-suse-libtirpc-netconfig",
+        "relates_to_product_reference": "pkg-oci-neuvector-controller-repository-url-registry-rancher-com-2Francher-2Fneuvector-controller"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libtirpc3 as a component of pkg:oci/neuvector-controller?repository_url=registry.rancher.com%2Francher%2Fneuvector-controller",
+          "product_id": "pkg-rpm-suse-libtirpc3-in-pkg-oci-neuvector-controller-repository-url-registry-rancher-com-2Francher-2Fneuvector-controller"
+        },
+        "product_reference": "pkg-rpm-suse-libtirpc3",
         "relates_to_product_reference": "pkg-oci-neuvector-controller-repository-url-registry-rancher-com-2Francher-2Fneuvector-controller"
       }
     ]
@@ -1014,6 +1068,96 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-neuvector-controller-repository-url-registry-rancher-com-2Francher-2Fneuvector-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-neuvector-controller-repository-url-registry-rancher-com-2Francher-2Fneuvector-controller"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5570-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No krb5kdc/kadmind binaries and no Kerberos auth in image; the fixed KDC/kadmind flaws are unreachable.. This statement concerns SUSE-SU-2026:5570-1 in pkg:rpm/suse/krb5 as a subcomponent of pkg:oci/neuvector-controller?repository_url=registry.rancher.com%2Francher%2Fneuvector-controller. It does not assert the status of pkg:rpm/suse/krb5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-krb5-in-pkg-oci-neuvector-controller-repository-url-registry-rancher-com-2Francher-2Fneuvector-controller"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-neuvector-controller-repository-url-registry-rancher-com-2Francher-2Fneuvector-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libtirpc-netconfig-in-pkg-oci-neuvector-controller-repository-url-registry-rancher-com-2Francher-2Fneuvector-controller"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libtirpc3-in-pkg-oci-neuvector-controller-repository-url-registry-rancher-com-2Francher-2Fneuvector-controller"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5574-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Package ships only the /etc/netconfig configuration data and contains no executable code.. This statement concerns SUSE-SU-2026:5574-1 in pkg:rpm/suse/libtirpc-netconfig as a subcomponent of pkg:oci/neuvector-controller?repository_url=registry.rancher.com%2Francher%2Fneuvector-controller. It does not assert the status of pkg:rpm/suse/libtirpc-netconfig when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No RPC/NFS client or server runs in this image; libtirpc is an unused transitive dependency.. This statement concerns SUSE-SU-2026:5574-1 in pkg:rpm/suse/libtirpc3 as a subcomponent of pkg:oci/neuvector-controller?repository_url=registry.rancher.com%2Francher%2Fneuvector-controller. It does not assert the status of pkg:rpm/suse/libtirpc3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libtirpc-netconfig-in-pkg-oci-neuvector-controller-repository-url-registry-rancher-com-2Francher-2Fneuvector-controller",
+          "pkg-rpm-suse-libtirpc3-in-pkg-oci-neuvector-controller-repository-url-registry-rancher-com-2Francher-2Fneuvector-controller"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libtirpc-netconfig-in-pkg-oci-neuvector-controller-repository-url-registry-rancher-com-2Francher-2Fneuvector-controller"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libtirpc3-in-pkg-oci-neuvector-controller-repository-url-registry-rancher-com-2Francher-2Fneuvector-controller"
           ]
         }
       ]
