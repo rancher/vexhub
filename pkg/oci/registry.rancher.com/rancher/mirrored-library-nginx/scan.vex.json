@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/mirrored-library-nginx?repository_url=registry.rancher.com%2Francher%2Fmirrored-library-nginx",
     "tracking": {
-      "current_release_date": "2026-11-29T18:39:38Z",
+      "current_release_date": "2026-12-01T18:25:49Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -53,10 +53,15 @@
           "date": "2026-11-29T18:39:38Z",
           "number": "7",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-01T18:25:49Z",
+          "number": "8",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "7"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -1877,6 +1882,55 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-apk-alpine-libexpat-in-pkg-oci-mirrored-library-nginx-repository-url-registry-rancher-com-2Francher-2Fmirrored-library-nginx"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-124709",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-libcrypto3-in-pkg-oci-mirrored-library-nginx-repository-url-registry-rancher-com-2Francher-2Fmirrored-library-nginx"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-libssl3-in-pkg-oci-mirrored-library-nginx-repository-url-registry-rancher-com-2Francher-2Fmirrored-library-nginx"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "nginx uses its own QUIC stack instead of the OpenSSL QUIC server API where rejected stream state leaks.. This statement concerns CVE-2026-124709 in pkg:apk/alpine/libcrypto3 as a subcomponent of pkg:oci/mirrored-library-nginx?repository_url=registry.rancher.com%2Francher%2Fmirrored-library-nginx. It does not assert the status of pkg:apk/alpine/libcrypto3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "nginx uses its own QUIC stack instead of the OpenSSL QUIC server API where rejected stream state leaks.. This statement concerns CVE-2026-124709 in pkg:apk/alpine/libssl3 as a subcomponent of pkg:oci/mirrored-library-nginx?repository_url=registry.rancher.com%2Francher%2Fmirrored-library-nginx. It does not assert the status of pkg:apk/alpine/libssl3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-apk-alpine-libcrypto3-in-pkg-oci-mirrored-library-nginx-repository-url-registry-rancher-com-2Francher-2Fmirrored-library-nginx",
+          "pkg-apk-alpine-libssl3-in-pkg-oci-mirrored-library-nginx-repository-url-registry-rancher-com-2Francher-2Fmirrored-library-nginx"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-libcrypto3-in-pkg-oci-mirrored-library-nginx-repository-url-registry-rancher-com-2Francher-2Fmirrored-library-nginx"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-libssl3-in-pkg-oci-mirrored-library-nginx-repository-url-registry-rancher-com-2Francher-2Fmirrored-library-nginx"
           ]
         }
       ]
