@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/ui-extension-rancher-ai-ui?repository_url=ghcr.io%2Francher%2Fui-extension-rancher-ai-ui",
     "tracking": {
-      "current_release_date": "2026-11-19T18:24:47Z",
+      "current_release_date": "2026-12-01T15:07:47Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -58,10 +58,15 @@
           "date": "2026-11-19T18:24:47Z",
           "number": "8",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-01T15:07:47Z",
+          "number": "9",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "8"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -802,6 +807,17 @@
             "purl": "pkg:rpm/suse/libzck1"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libpcre2-8-0",
+        "product": {
+          "name": "pkg:rpm/suse/libpcre2-8-0",
+          "product_id": "pkg-rpm-suse-libpcre2-8-0",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libpcre2-8-0"
+          }
+        }
       }
     ],
     "relationships": [
@@ -1397,6 +1413,15 @@
           "product_id": "pkg-rpm-suse-libzck1-in-pkg-oci-ui-extension-rancher-ai-ui-repository-url-ghcr-io-2Francher-2Fui-extension-rancher-ai-ui"
         },
         "product_reference": "pkg-rpm-suse-libzck1",
+        "relates_to_product_reference": "pkg-oci-ui-extension-rancher-ai-ui-repository-url-ghcr-io-2Francher-2Fui-extension-rancher-ai-ui"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libpcre2-8-0 as a component of pkg:oci/ui-extension-rancher-ai-ui?repository_url=ghcr.io%2Francher%2Fui-extension-rancher-ai-ui",
+          "product_id": "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-ui-extension-rancher-ai-ui-repository-url-ghcr-io-2Francher-2Fui-extension-rancher-ai-ui"
+        },
+        "product_reference": "pkg-rpm-suse-libpcre2-8-0",
         "relates_to_product_reference": "pkg-oci-ui-extension-rancher-ai-ui-repository-url-ghcr-io-2Francher-2Fui-extension-rancher-ai-ui"
       }
     ]
@@ -5466,6 +5491,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libtiff5-in-pkg-oci-ui-extension-rancher-ai-ui-repository-url-ghcr-io-2Francher-2Fui-extension-rancher-ai-ui"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-ui-extension-rancher-ai-ui-repository-url-ghcr-io-2Francher-2Fui-extension-rancher-ai-ui"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5493-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "PCRE2 JIT only compiles static nginx config regexes. This statement concerns SUSE-SU-2026:5493-1 in pkg:rpm/suse/libpcre2-8-0 as a subcomponent of pkg:oci/ui-extension-rancher-ai-ui?repository_url=ghcr.io%2Francher%2Fui-extension-rancher-ai-ui. It does not assert the status of pkg:rpm/suse/libpcre2-8-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-ui-extension-rancher-ai-ui-repository-url-ghcr-io-2Francher-2Fui-extension-rancher-ai-ui"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-ui-extension-rancher-ai-ui-repository-url-ghcr-io-2Francher-2Fui-extension-rancher-ai-ui"
           ]
         }
       ]
