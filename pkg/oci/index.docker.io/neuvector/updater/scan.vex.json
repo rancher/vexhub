@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/updater?repository_url=index.docker.io%2Fneuvector%2Fupdater",
     "tracking": {
-      "current_release_date": "2026-12-01T01:28:24Z",
+      "current_release_date": "2026-12-01T16:50:33Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -38,10 +38,15 @@
           "date": "2026-12-01T01:28:24Z",
           "number": "4",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-01T16:50:33Z",
+          "number": "5",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -208,6 +213,15 @@
           "product_id": "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-updater-repository-url-index-docker-io-2Fneuvector-2Fupdater"
         },
         "product_reference": "pkg-rpm-suse-libpcre2-8-0",
+        "relates_to_product_reference": "pkg-oci-updater-repository-url-index-docker-io-2Fneuvector-2Fupdater"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/krb5 as a component of pkg:oci/updater?repository_url=index.docker.io%2Fneuvector%2Fupdater",
+          "product_id": "pkg-rpm-suse-krb5-in-pkg-oci-updater-repository-url-index-docker-io-2Fneuvector-2Fupdater"
+        },
+        "product_reference": "pkg-rpm-suse-krb5",
         "relates_to_product_reference": "pkg-oci-updater-repository-url-index-docker-io-2Fneuvector-2Fupdater"
       }
     ]
@@ -425,6 +439,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-updater-repository-url-index-docker-io-2Fneuvector-2Fupdater"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-updater-repository-url-index-docker-io-2Fneuvector-2Fupdater"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5570-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No KDC/kadmind binaries in image; krb5 CVEs affect server daemons never started by the entrypoint. This statement concerns SUSE-SU-2026:5570-1 in pkg:rpm/suse/krb5 as a subcomponent of pkg:oci/updater?repository_url=index.docker.io%2Fneuvector%2Fupdater. It does not assert the status of pkg:rpm/suse/krb5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-krb5-in-pkg-oci-updater-repository-url-index-docker-io-2Fneuvector-2Fupdater"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-updater-repository-url-index-docker-io-2Fneuvector-2Fupdater"
           ]
         }
       ]
