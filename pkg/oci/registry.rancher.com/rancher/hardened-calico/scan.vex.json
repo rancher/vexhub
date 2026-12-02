@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/hardened-calico?repository_url=registry.rancher.com%2Francher%2Fhardened-calico",
     "tracking": {
-      "current_release_date": "2026-12-01T18:25:49Z",
+      "current_release_date": "2026-12-02T12:40:30Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -68,10 +68,15 @@
           "date": "2026-12-01T18:25:49Z",
           "number": "10",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-02T12:40:30Z",
+          "number": "11",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "10"
+      "version": "11"
     }
   },
   "product_tree": {
@@ -2941,7 +2946,19 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-libblkid1-in-pkg-oci-hardened-calico-repository-url-registry-rancher-com-2Francher-2Fhardened-calico"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-libfdisk1-in-pkg-oci-hardened-calico-repository-url-registry-rancher-com-2Francher-2Fhardened-calico"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libmount1-in-pkg-oci-hardened-calico-repository-url-registry-rancher-com-2Francher-2Fhardened-calico"
           ]
         },
         {
@@ -2954,6 +2971,12 @@
           "label": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libuuid1-in-pkg-oci-hardened-calico-repository-url-registry-rancher-com-2Francher-2Fhardened-calico"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-util-linux-in-pkg-oci-hardened-calico-repository-url-registry-rancher-com-2Francher-2Fhardened-calico"
           ]
         }
       ],
@@ -2966,7 +2989,15 @@
       "notes": [
         {
           "category": "description",
+          "text": "Bundled CVEs are local-only mount helper. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libblkid1 as a subcomponent of pkg:oci/hardened-calico?repository_url=registry.rancher.com%2Francher%2Fhardened-calico. It does not assert the status of pkg:rpm/suse/libblkid1 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "libfdisk is never called at runtime; fixed flaws are in libblkid parsing and mount/nsenter helpers.. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libfdisk1 as a subcomponent of pkg:oci/hardened-calico?repository_url=registry.rancher.com%2Francher%2Fhardened-calico. It does not assert the status of pkg:rpm/suse/libfdisk1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Bundled CVEs are local-only mount helper. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libmount1 as a subcomponent of pkg:oci/hardened-calico?repository_url=registry.rancher.com%2Francher%2Fhardened-calico. It does not assert the status of pkg:rpm/suse/libmount1 when used independently or in other products."
         },
         {
           "category": "description",
@@ -2975,13 +3006,20 @@
         {
           "category": "description",
           "text": "libuuid only generates UUIDs; it contains none of the libblkid partition or mount helper code fixed here.. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libuuid1 as a subcomponent of pkg:oci/hardened-calico?repository_url=registry.rancher.com%2Francher%2Fhardened-calico. It does not assert the status of pkg:rpm/suse/libuuid1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Bundled CVEs are local-only mount helper. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/util-linux as a subcomponent of pkg:oci/hardened-calico?repository_url=registry.rancher.com%2Francher%2Fhardened-calico. It does not assert the status of pkg:rpm/suse/util-linux when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
+          "pkg-rpm-suse-libblkid1-in-pkg-oci-hardened-calico-repository-url-registry-rancher-com-2Francher-2Fhardened-calico",
           "pkg-rpm-suse-libfdisk1-in-pkg-oci-hardened-calico-repository-url-registry-rancher-com-2Francher-2Fhardened-calico",
+          "pkg-rpm-suse-libmount1-in-pkg-oci-hardened-calico-repository-url-registry-rancher-com-2Francher-2Fhardened-calico",
           "pkg-rpm-suse-libsmartcols1-in-pkg-oci-hardened-calico-repository-url-registry-rancher-com-2Francher-2Fhardened-calico",
-          "pkg-rpm-suse-libuuid1-in-pkg-oci-hardened-calico-repository-url-registry-rancher-com-2Francher-2Fhardened-calico"
+          "pkg-rpm-suse-libuuid1-in-pkg-oci-hardened-calico-repository-url-registry-rancher-com-2Francher-2Fhardened-calico",
+          "pkg-rpm-suse-util-linux-in-pkg-oci-hardened-calico-repository-url-registry-rancher-com-2Francher-2Fhardened-calico"
         ]
       },
       "threats": [
@@ -2989,7 +3027,21 @@
           "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-libblkid1-in-pkg-oci-hardened-calico-repository-url-registry-rancher-com-2Francher-2Fhardened-calico"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-libfdisk1-in-pkg-oci-hardened-calico-repository-url-registry-rancher-com-2Francher-2Fhardened-calico"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libmount1-in-pkg-oci-hardened-calico-repository-url-registry-rancher-com-2Francher-2Fhardened-calico"
           ]
         },
         {
@@ -3004,6 +3056,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libuuid1-in-pkg-oci-hardened-calico-repository-url-registry-rancher-com-2Francher-2Fhardened-calico"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-util-linux-in-pkg-oci-hardened-calico-repository-url-registry-rancher-com-2Francher-2Fhardened-calico"
           ]
         }
       ]
