@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/fluentd?repository_url=stgregistry.suse.com%2Francher%2Ffluentd",
     "tracking": {
-      "current_release_date": "2026-12-01T23:45:37Z",
+      "current_release_date": "2026-12-02T14:11:26Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -43,10 +43,15 @@
           "date": "2026-12-01T23:45:37Z",
           "number": "5",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-02T14:11:26Z",
+          "number": "6",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -70,6 +75,17 @@
           "product_id": "pkg-gem-rack-3-0-18",
           "product_identification_helper": {
             "purl": "pkg:gem/rack@3.0.18"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:gem/addressable@2.8.10",
+        "product": {
+          "name": "pkg:gem/addressable@2.8.10",
+          "product_id": "pkg-gem-addressable-2-8-10",
+          "product_identification_helper": {
+            "purl": "pkg:gem/addressable@2.8.10"
           }
         }
       },
@@ -219,6 +235,15 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:gem/addressable@2.8.10 as a component of pkg:oci/fluentd?repository_url=stgregistry.suse.com%2Francher%2Ffluentd",
+          "product_id": "pkg-gem-addressable-2-8-10-in-pkg-oci-fluentd-repository-url-stgregistry-suse-com-2Francher-2Ffluentd"
+        },
+        "product_reference": "pkg-gem-addressable-2-8-10",
+        "relates_to_product_reference": "pkg-oci-fluentd-repository-url-stgregistry-suse-com-2Francher-2Ffluentd"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:gem/net-imap@0.4.25 as a component of pkg:oci/fluentd?repository_url=stgregistry.suse.com%2Francher%2Ffluentd",
           "product_id": "pkg-gem-net-imap-0-4-25-in-pkg-oci-fluentd-repository-url-stgregistry-suse-com-2Francher-2Ffluentd"
         },
@@ -354,6 +379,37 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-gem-rack-3-0-18-in-pkg-oci-fluentd-repository-url-stgregistry-suse-com-2Francher-2Ffluentd"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-141539",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-gem-addressable-2-8-10-in-pkg-oci-fluentd-repository-url-stgregistry-suse-com-2Francher-2Ffluentd"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "The idn gem is not installed so addressable uses the pure-Ruby IDNA backend. This statement concerns CVE-2026-141539 in pkg:gem/addressable@2.8.10 as a subcomponent of pkg:oci/fluentd?repository_url=stgregistry.suse.com%2Francher%2Ffluentd. It does not assert the status of pkg:gem/addressable@2.8.10 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-gem-addressable-2-8-10-in-pkg-oci-fluentd-repository-url-stgregistry-suse-com-2Francher-2Ffluentd"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-gem-addressable-2-8-10-in-pkg-oci-fluentd-repository-url-stgregistry-suse-com-2Francher-2Ffluentd"
           ]
         }
       ]

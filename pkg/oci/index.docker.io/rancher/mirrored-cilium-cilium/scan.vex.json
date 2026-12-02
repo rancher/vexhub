@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/mirrored-cilium-cilium?repository_url=index.docker.io%2Francher%2Fmirrored-cilium-cilium",
     "tracking": {
-      "current_release_date": "2026-12-02T12:40:30Z",
+      "current_release_date": "2026-12-02T14:11:26Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -63,10 +63,15 @@
           "date": "2026-12-02T12:40:30Z",
           "number": "9",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-02T14:11:26Z",
+          "number": "10",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "9"
+      "version": "10"
     }
   },
   "product_tree": {
@@ -266,6 +271,17 @@
           "product_id": "pkg-deb-ubuntu-libapt-pkg7-0",
           "product_identification_helper": {
             "purl": "pkg:deb/ubuntu/libapt-pkg7.0"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:deb/ubuntu/libzstd1",
+        "product": {
+          "name": "pkg:deb/ubuntu/libzstd1",
+          "product_id": "pkg-deb-ubuntu-libzstd1",
+          "product_identification_helper": {
+            "purl": "pkg:deb/ubuntu/libzstd1"
           }
         }
       },
@@ -576,6 +592,15 @@
           "product_id": "pkg-deb-ubuntu-libapt-pkg7-0-in-pkg-oci-mirrored-cilium-cilium-repository-url-index-docker-io-2Francher-2Fmirrored-cilium-cilium"
         },
         "product_reference": "pkg-deb-ubuntu-libapt-pkg7-0",
+        "relates_to_product_reference": "pkg-oci-mirrored-cilium-cilium-repository-url-index-docker-io-2Francher-2Fmirrored-cilium-cilium"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:deb/ubuntu/libzstd1 as a component of pkg:oci/mirrored-cilium-cilium?repository_url=index.docker.io%2Francher%2Fmirrored-cilium-cilium",
+          "product_id": "pkg-deb-ubuntu-libzstd1-in-pkg-oci-mirrored-cilium-cilium-repository-url-index-docker-io-2Francher-2Fmirrored-cilium-cilium"
+        },
+        "product_reference": "pkg-deb-ubuntu-libzstd1",
         "relates_to_product_reference": "pkg-oci-mirrored-cilium-cilium-repository-url-index-docker-io-2Francher-2Fmirrored-cilium-cilium"
       },
       {
@@ -2857,6 +2882,37 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-mirrored-cilium-cilium-repository-url-index-docker-io-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-124851",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libzstd1-in-pkg-oci-mirrored-cilium-cilium-repository-url-index-docker-io-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libzstd is only used by dpkg/apt/kmod/systemd tooling not run at runtime; main binaries do not link it. This statement concerns CVE-2026-124851 in pkg:deb/ubuntu/libzstd1 as a subcomponent of pkg:oci/mirrored-cilium-cilium?repository_url=index.docker.io%2Francher%2Fmirrored-cilium-cilium. It does not assert the status of pkg:deb/ubuntu/libzstd1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libzstd1-in-pkg-oci-mirrored-cilium-cilium-repository-url-index-docker-io-2Francher-2Fmirrored-cilium-cilium"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libzstd1-in-pkg-oci-mirrored-cilium-cilium-repository-url-index-docker-io-2Francher-2Fmirrored-cilium-cilium"
           ]
         }
       ]
