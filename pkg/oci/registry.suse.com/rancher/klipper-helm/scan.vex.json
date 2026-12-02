@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/klipper-helm?repository_url=registry.suse.com%2Francher%2Fklipper-helm",
     "tracking": {
-      "current_release_date": "2026-11-22T20:37:49Z",
+      "current_release_date": "2026-12-02T12:40:30Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -28,10 +28,15 @@
           "date": "2026-11-22T20:37:49Z",
           "number": "2",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-02T12:40:30Z",
+          "number": "3",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "3"
     }
   },
   "product_tree": {
@@ -71,6 +76,39 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:oci/klipper-helm?repository_url=registry.suse.com%2Francher%2Fklipper-helm",
+        "product": {
+          "name": "pkg:oci/klipper-helm?repository_url=registry.suse.com%2Francher%2Fklipper-helm",
+          "product_id": "pkg-oci-klipper-helm-repository-url-registry-suse-com-2Francher-2Fklipper-helm",
+          "product_identification_helper": {
+            "purl": "pkg:oci/klipper-helm?repository_url=registry.suse.com%2Francher%2Fklipper-helm"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:apk/alpine/busybox",
+        "product": {
+          "name": "pkg:apk/alpine/busybox",
+          "product_id": "pkg-apk-alpine-busybox",
+          "product_identification_helper": {
+            "purl": "pkg:apk/alpine/busybox"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:apk/alpine/busybox-binsh",
+        "product": {
+          "name": "pkg:apk/alpine/busybox-binsh",
+          "product_id": "pkg-apk-alpine-busybox-binsh",
+          "product_identification_helper": {
+            "purl": "pkg:apk/alpine/busybox-binsh"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:apk/alpine/zlib",
         "product": {
           "name": "pkg:apk/alpine/zlib",
@@ -88,17 +126,6 @@
           "product_id": "pkg-apk-alpine-musl-utils",
           "product_identification_helper": {
             "purl": "pkg:apk/alpine/musl-utils"
-          }
-        }
-      },
-      {
-        "category": "product_name",
-        "name": "pkg:oci/klipper-helm?repository_url=registry.suse.com%2Francher%2Fklipper-helm",
-        "product": {
-          "name": "pkg:oci/klipper-helm?repository_url=registry.suse.com%2Francher%2Fklipper-helm",
-          "product_id": "pkg-oci-klipper-helm-repository-url-registry-suse-com-2Francher-2Fklipper-helm",
-          "product_identification_helper": {
-            "purl": "pkg:oci/klipper-helm?repository_url=registry.suse.com%2Francher%2Fklipper-helm"
           }
         }
       },
@@ -132,6 +159,24 @@
         },
         "product_reference": "pkg-apk-alpine-libssl3",
         "relates_to_product_reference": "pkg-oci-klipper-helm-repository-url-registry-suse-com-rancher-klipper-helm"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:apk/alpine/busybox as a component of pkg:oci/klipper-helm?repository_url=registry.suse.com%2Francher%2Fklipper-helm",
+          "product_id": "pkg-apk-alpine-busybox-in-pkg-oci-klipper-helm-repository-url-registry-suse-com-2Francher-2Fklipper-helm"
+        },
+        "product_reference": "pkg-apk-alpine-busybox",
+        "relates_to_product_reference": "pkg-oci-klipper-helm-repository-url-registry-suse-com-2Francher-2Fklipper-helm"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:apk/alpine/busybox-binsh as a component of pkg:oci/klipper-helm?repository_url=registry.suse.com%2Francher%2Fklipper-helm",
+          "product_id": "pkg-apk-alpine-busybox-binsh-in-pkg-oci-klipper-helm-repository-url-registry-suse-com-2Francher-2Fklipper-helm"
+        },
+        "product_reference": "pkg-apk-alpine-busybox-binsh",
+        "relates_to_product_reference": "pkg-oci-klipper-helm-repository-url-registry-suse-com-2Francher-2Fklipper-helm"
       },
       {
         "category": "default_component_of",
@@ -288,6 +333,55 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-apk-alpine-libssl3-in-pkg-oci-klipper-helm-repository-url-registry-suse-com-rancher-klipper-helm"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-140044",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-apk-alpine-busybox-in-pkg-oci-klipper-helm-repository-url-registry-suse-com-2Francher-2Fklipper-helm"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-apk-alpine-busybox-binsh-in-pkg-oci-klipper-helm-repository-url-registry-suse-com-2Francher-2Fklipper-helm"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No openrc/busybox-extras installed and the httpd applet is not compiled into the busybox binary. This statement concerns CVE-2026-140044 in pkg:apk/alpine/busybox as a subcomponent of pkg:oci/klipper-helm?repository_url=registry.suse.com%2Francher%2Fklipper-helm. It does not assert the status of pkg:apk/alpine/busybox when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No openrc/busybox-extras installed and the httpd applet is not compiled into the busybox binary. This statement concerns CVE-2026-140044 in pkg:apk/alpine/busybox-binsh as a subcomponent of pkg:oci/klipper-helm?repository_url=registry.suse.com%2Francher%2Fklipper-helm. It does not assert the status of pkg:apk/alpine/busybox-binsh when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-apk-alpine-busybox-in-pkg-oci-klipper-helm-repository-url-registry-suse-com-2Francher-2Fklipper-helm",
+          "pkg-apk-alpine-busybox-binsh-in-pkg-oci-klipper-helm-repository-url-registry-suse-com-2Francher-2Fklipper-helm"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-apk-alpine-busybox-in-pkg-oci-klipper-helm-repository-url-registry-suse-com-2Francher-2Fklipper-helm"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-apk-alpine-busybox-binsh-in-pkg-oci-klipper-helm-repository-url-registry-suse-com-2Francher-2Fklipper-helm"
           ]
         }
       ]

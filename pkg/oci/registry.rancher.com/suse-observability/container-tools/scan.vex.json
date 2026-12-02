@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/container-tools?repository_url=registry.rancher.com%2Fsuse-observability%2Fcontainer-tools",
     "tracking": {
-      "current_release_date": "2026-12-01T18:25:49Z",
+      "current_release_date": "2026-12-02T12:40:30Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -43,10 +43,15 @@
           "date": "2026-12-01T18:25:49Z",
           "number": "5",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-02T12:40:30Z",
+          "number": "6",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -174,12 +179,34 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/libblkid1",
+        "product": {
+          "name": "pkg:rpm/suse/libblkid1",
+          "product_id": "pkg-rpm-suse-libblkid1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libblkid1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/libfdisk1",
         "product": {
           "name": "pkg:rpm/suse/libfdisk1",
           "product_id": "pkg-rpm-suse-libfdisk1",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/libfdisk1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libmount1",
+        "product": {
+          "name": "pkg:rpm/suse/libmount1",
+          "product_id": "pkg-rpm-suse-libmount1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libmount1"
           }
         }
       },
@@ -202,6 +229,17 @@
           "product_id": "pkg-rpm-suse-libuuid1",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/libuuid1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/util-linux",
+        "product": {
+          "name": "pkg:rpm/suse/util-linux",
+          "product_id": "pkg-rpm-suse-util-linux",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/util-linux"
           }
         }
       },
@@ -324,10 +362,28 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:rpm/suse/libblkid1 as a component of pkg:oci/container-tools?repository_url=registry.rancher.com%2Fsuse-observability%2Fcontainer-tools",
+          "product_id": "pkg-rpm-suse-libblkid1-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
+        },
+        "product_reference": "pkg-rpm-suse-libblkid1",
+        "relates_to_product_reference": "pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:rpm/suse/libfdisk1 as a component of pkg:oci/container-tools?repository_url=registry.rancher.com%2Fsuse-observability%2Fcontainer-tools",
           "product_id": "pkg-rpm-suse-libfdisk1-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
         },
         "product_reference": "pkg-rpm-suse-libfdisk1",
+        "relates_to_product_reference": "pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libmount1 as a component of pkg:oci/container-tools?repository_url=registry.rancher.com%2Fsuse-observability%2Fcontainer-tools",
+          "product_id": "pkg-rpm-suse-libmount1-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
+        },
+        "product_reference": "pkg-rpm-suse-libmount1",
         "relates_to_product_reference": "pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
       },
       {
@@ -346,6 +402,15 @@
           "product_id": "pkg-rpm-suse-libuuid1-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
         },
         "product_reference": "pkg-rpm-suse-libuuid1",
+        "relates_to_product_reference": "pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/util-linux as a component of pkg:oci/container-tools?repository_url=registry.rancher.com%2Fsuse-observability%2Fcontainer-tools",
+          "product_id": "pkg-rpm-suse-util-linux-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
+        },
+        "product_reference": "pkg-rpm-suse-util-linux",
         "relates_to_product_reference": "pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
       },
       {
@@ -689,7 +754,19 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-libblkid1-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-libfdisk1-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libmount1-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
           ]
         },
         {
@@ -702,6 +779,12 @@
           "label": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libuuid1-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-util-linux-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
           ]
         }
       ],
@@ -714,7 +797,15 @@
       "notes": [
         {
           "category": "description",
+          "text": "Bundled CVEs are local-only mount helper. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libblkid1 as a subcomponent of pkg:oci/container-tools?repository_url=registry.rancher.com%2Fsuse-observability%2Fcontainer-tools. It does not assert the status of pkg:rpm/suse/libblkid1 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "libfdisk is never called at runtime; fixed flaws are in libblkid parsing and mount/nsenter helpers.. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libfdisk1 as a subcomponent of pkg:oci/container-tools?repository_url=registry.rancher.com%2Fsuse-observability%2Fcontainer-tools. It does not assert the status of pkg:rpm/suse/libfdisk1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Bundled CVEs are local-only mount helper. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libmount1 as a subcomponent of pkg:oci/container-tools?repository_url=registry.rancher.com%2Fsuse-observability%2Fcontainer-tools. It does not assert the status of pkg:rpm/suse/libmount1 when used independently or in other products."
         },
         {
           "category": "description",
@@ -723,13 +814,20 @@
         {
           "category": "description",
           "text": "libuuid only generates UUIDs; it contains none of the libblkid partition or mount helper code fixed here.. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libuuid1 as a subcomponent of pkg:oci/container-tools?repository_url=registry.rancher.com%2Fsuse-observability%2Fcontainer-tools. It does not assert the status of pkg:rpm/suse/libuuid1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Bundled CVEs are local-only mount helper. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/util-linux as a subcomponent of pkg:oci/container-tools?repository_url=registry.rancher.com%2Fsuse-observability%2Fcontainer-tools. It does not assert the status of pkg:rpm/suse/util-linux when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
+          "pkg-rpm-suse-libblkid1-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools",
           "pkg-rpm-suse-libfdisk1-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools",
+          "pkg-rpm-suse-libmount1-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools",
           "pkg-rpm-suse-libsmartcols1-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools",
-          "pkg-rpm-suse-libuuid1-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
+          "pkg-rpm-suse-libuuid1-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools",
+          "pkg-rpm-suse-util-linux-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
         ]
       },
       "threats": [
@@ -737,7 +835,21 @@
           "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-libblkid1-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-libfdisk1-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libmount1-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
           ]
         },
         {
@@ -752,6 +864,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libuuid1-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-util-linux-in-pkg-oci-container-tools-repository-url-registry-rancher-com-2Fsuse-observability-2Fcontainer-tools"
           ]
         }
       ]
