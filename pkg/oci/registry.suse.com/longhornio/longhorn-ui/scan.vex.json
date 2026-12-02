@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/longhorn-ui?repository_url=registry.suse.com%2Flonghornio%2Flonghorn-ui",
     "tracking": {
-      "current_release_date": "2026-12-01T16:50:33Z",
+      "current_release_date": "2026-12-01T23:45:37Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -63,10 +63,15 @@
           "date": "2026-12-01T16:50:33Z",
           "number": "9",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-01T23:45:37Z",
+          "number": "10",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "9"
+      "version": "10"
     }
   },
   "product_tree": {
@@ -1080,10 +1085,28 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:rpm/suse/libblkid1 as a component of pkg:oci/longhorn-ui?repository_url=registry.suse.com%2Flonghornio%2Flonghorn-ui",
+          "product_id": "pkg-rpm-suse-libblkid1-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+        },
+        "product_reference": "pkg-rpm-suse-libblkid1",
+        "relates_to_product_reference": "pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:rpm/suse/libfdisk1 as a component of pkg:oci/longhorn-ui?repository_url=registry.suse.com%2Flonghornio%2Flonghorn-ui",
           "product_id": "pkg-rpm-suse-libfdisk1-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
         },
         "product_reference": "pkg-rpm-suse-libfdisk1",
+        "relates_to_product_reference": "pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libmount1 as a component of pkg:oci/longhorn-ui?repository_url=registry.suse.com%2Flonghornio%2Flonghorn-ui",
+          "product_id": "pkg-rpm-suse-libmount1-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+        },
+        "product_reference": "pkg-rpm-suse-libmount1",
         "relates_to_product_reference": "pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
       },
       {
@@ -1102,6 +1125,15 @@
           "product_id": "pkg-rpm-suse-libuuid1-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
         },
         "product_reference": "pkg-rpm-suse-libuuid1",
+        "relates_to_product_reference": "pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/util-linux as a component of pkg:oci/longhorn-ui?repository_url=registry.suse.com%2Flonghornio%2Flonghorn-ui",
+          "product_id": "pkg-rpm-suse-util-linux-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+        },
+        "product_reference": "pkg-rpm-suse-util-linux",
         "relates_to_product_reference": "pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
       },
       {
@@ -4361,7 +4393,19 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-libblkid1-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-libfdisk1-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libmount1-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
           ]
         },
         {
@@ -4374,6 +4418,12 @@
           "label": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libuuid1-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-util-linux-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
           ]
         }
       ],
@@ -4386,7 +4436,15 @@
       "notes": [
         {
           "category": "description",
+          "text": "mount/nsenter/blkid never invoked by the entrypoint; requires local crafted media or mount options. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libblkid1 as a subcomponent of pkg:oci/longhorn-ui?repository_url=registry.suse.com%2Flonghornio%2Flonghorn-ui. It does not assert the status of pkg:rpm/suse/libblkid1 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "libfdisk is linked only by fdisk. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libfdisk1 as a subcomponent of pkg:oci/longhorn-ui?repository_url=registry.suse.com%2Flonghornio%2Flonghorn-ui. It does not assert the status of pkg:rpm/suse/libfdisk1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "mount/nsenter/blkid never invoked by the entrypoint; requires local crafted media or mount options. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libmount1 as a subcomponent of pkg:oci/longhorn-ui?repository_url=registry.suse.com%2Flonghornio%2Flonghorn-ui. It does not assert the status of pkg:rpm/suse/libmount1 when used independently or in other products."
         },
         {
           "category": "description",
@@ -4395,13 +4453,20 @@
         {
           "category": "description",
           "text": "libuuid provides only UUID generation and has none of the vulnerable fdisk. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libuuid1 as a subcomponent of pkg:oci/longhorn-ui?repository_url=registry.suse.com%2Flonghornio%2Flonghorn-ui. It does not assert the status of pkg:rpm/suse/libuuid1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "mount/nsenter/blkid never invoked by the entrypoint; requires local crafted media or mount options. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/util-linux as a subcomponent of pkg:oci/longhorn-ui?repository_url=registry.suse.com%2Flonghornio%2Flonghorn-ui. It does not assert the status of pkg:rpm/suse/util-linux when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
+          "pkg-rpm-suse-libblkid1-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui",
           "pkg-rpm-suse-libfdisk1-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui",
+          "pkg-rpm-suse-libmount1-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui",
           "pkg-rpm-suse-libsmartcols1-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui",
-          "pkg-rpm-suse-libuuid1-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+          "pkg-rpm-suse-libuuid1-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui",
+          "pkg-rpm-suse-util-linux-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
         ]
       },
       "threats": [
@@ -4409,7 +4474,21 @@
           "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-libblkid1-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-libfdisk1-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libmount1-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
           ]
         },
         {
@@ -4424,6 +4503,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libuuid1-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-util-linux-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
           ]
         }
       ]

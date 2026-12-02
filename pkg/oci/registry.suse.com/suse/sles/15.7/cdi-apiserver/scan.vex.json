@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/cdi-apiserver?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-apiserver",
     "tracking": {
-      "current_release_date": "2026-12-01T22:01:00Z",
+      "current_release_date": "2026-12-01T23:45:37Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -53,10 +53,15 @@
           "date": "2026-12-01T22:01:00Z",
           "number": "7",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-01T23:45:37Z",
+          "number": "8",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "7"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -1224,6 +1229,15 @@
           "product_id": "pkg-rpm-suse-libfdisk1-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver"
         },
         "product_reference": "pkg-rpm-suse-libfdisk1",
+        "relates_to_product_reference": "pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libmount1 as a component of pkg:oci/cdi-apiserver?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-apiserver",
+          "product_id": "pkg-rpm-suse-libmount1-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver"
+        },
+        "product_reference": "pkg-rpm-suse-libmount1",
         "relates_to_product_reference": "pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver"
       },
       {
@@ -4652,9 +4666,21 @@
     {
       "flags": [
         {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libblkid1-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver"
+          ]
+        },
+        {
           "label": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libfdisk1-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libmount1-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver"
           ]
         },
         {
@@ -4667,6 +4693,12 @@
           "label": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libuuid1-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-util-linux-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver"
           ]
         }
       ],
@@ -4679,7 +4711,15 @@
       "notes": [
         {
           "category": "description",
+          "text": "mount/nsenter/blkid never invoked by the entrypoint; requires local crafted media or mount options. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libblkid1 as a subcomponent of pkg:oci/cdi-apiserver?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-apiserver. It does not assert the status of pkg:rpm/suse/libblkid1 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Flaws are in libblkid dos parser. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libfdisk1 as a subcomponent of pkg:oci/cdi-apiserver?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-apiserver. It does not assert the status of pkg:rpm/suse/libfdisk1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "mount/nsenter/blkid never invoked by the entrypoint; requires local crafted media or mount options. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libmount1 as a subcomponent of pkg:oci/cdi-apiserver?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-apiserver. It does not assert the status of pkg:rpm/suse/libmount1 when used independently or in other products."
         },
         {
           "category": "description",
@@ -4688,21 +4728,42 @@
         {
           "category": "description",
           "text": "Flaws are in libblkid dos parser. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libuuid1 as a subcomponent of pkg:oci/cdi-apiserver?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-apiserver. It does not assert the status of pkg:rpm/suse/libuuid1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "mount/nsenter/blkid never invoked by the entrypoint; requires local crafted media or mount options. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/util-linux as a subcomponent of pkg:oci/cdi-apiserver?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-apiserver. It does not assert the status of pkg:rpm/suse/util-linux when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
+          "pkg-rpm-suse-libblkid1-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver",
           "pkg-rpm-suse-libfdisk1-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver",
+          "pkg-rpm-suse-libmount1-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver",
           "pkg-rpm-suse-libsmartcols1-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver",
-          "pkg-rpm-suse-libuuid1-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver"
+          "pkg-rpm-suse-libuuid1-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver",
+          "pkg-rpm-suse-util-linux-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver"
         ]
       },
       "threats": [
         {
           "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libblkid1-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver"
+          ]
+        },
+        {
+          "category": "impact",
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libfdisk1-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libmount1-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver"
           ]
         },
         {
@@ -4717,6 +4778,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libuuid1-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-util-linux-in-pkg-oci-cdi-apiserver-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-apiserver"
           ]
         }
       ]

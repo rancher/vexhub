@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/virt-operator?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fvirt-operator",
     "tracking": {
-      "current_release_date": "2026-12-01T22:01:00Z",
+      "current_release_date": "2026-12-01T23:45:37Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -58,10 +58,15 @@
           "date": "2026-12-01T22:01:00Z",
           "number": "8",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-01T23:45:37Z",
+          "number": "9",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "8"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -4265,9 +4270,21 @@
     {
       "flags": [
         {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libblkid1-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+          ]
+        },
+        {
           "label": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libfdisk1-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libmount1-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
           ]
         },
         {
@@ -4280,6 +4297,12 @@
           "label": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libuuid1-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-util-linux-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
           ]
         }
       ],
@@ -4292,7 +4315,15 @@
       "notes": [
         {
           "category": "description",
+          "text": "mount/nsenter/blkid never invoked by the entrypoint; requires local crafted media or mount options. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libblkid1 as a subcomponent of pkg:oci/virt-operator?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fvirt-operator. It does not assert the status of pkg:rpm/suse/libblkid1 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Flaws are in libblkid dos parser. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libfdisk1 as a subcomponent of pkg:oci/virt-operator?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fvirt-operator. It does not assert the status of pkg:rpm/suse/libfdisk1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "mount/nsenter/blkid never invoked by the entrypoint; requires local crafted media or mount options. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libmount1 as a subcomponent of pkg:oci/virt-operator?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fvirt-operator. It does not assert the status of pkg:rpm/suse/libmount1 when used independently or in other products."
         },
         {
           "category": "description",
@@ -4301,21 +4332,42 @@
         {
           "category": "description",
           "text": "Flaws are in libblkid dos parser. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/libuuid1 as a subcomponent of pkg:oci/virt-operator?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fvirt-operator. It does not assert the status of pkg:rpm/suse/libuuid1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "mount/nsenter/blkid never invoked by the entrypoint; requires local crafted media or mount options. This statement concerns SUSE-SU-2026:5569-1 in pkg:rpm/suse/util-linux as a subcomponent of pkg:oci/virt-operator?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fvirt-operator. It does not assert the status of pkg:rpm/suse/util-linux when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
+          "pkg-rpm-suse-libblkid1-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator",
           "pkg-rpm-suse-libfdisk1-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator",
+          "pkg-rpm-suse-libmount1-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator",
           "pkg-rpm-suse-libsmartcols1-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator",
-          "pkg-rpm-suse-libuuid1-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+          "pkg-rpm-suse-libuuid1-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator",
+          "pkg-rpm-suse-util-linux-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
         ]
       },
       "threats": [
         {
           "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libblkid1-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+          ]
+        },
+        {
+          "category": "impact",
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libfdisk1-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libmount1-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
           ]
         },
         {
@@ -4330,6 +4382,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libuuid1-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-util-linux-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
           ]
         }
       ]
