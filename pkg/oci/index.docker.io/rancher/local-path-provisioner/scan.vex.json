@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/local-path-provisioner?repository_url=index.docker.io%2Francher%2Flocal-path-provisioner",
     "tracking": {
-      "current_release_date": "2026-12-02T12:40:30Z",
+      "current_release_date": "2026-12-03T11:42:16Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -38,10 +38,15 @@
           "date": "2026-12-02T12:40:30Z",
           "number": "4",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-03T11:42:16Z",
+          "number": "5",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -951,6 +956,55 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-apk-alpine-musl-utils-in-pkg-oci-local-path-provisioner-repository-url-index-docker-io-2Francher-2Flocal-path-provisioner"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-120666",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-libcrypto3-in-pkg-oci-local-path-provisioner-repository-url-index-docker-io-2Francher-2Flocal-path-provisioner"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-libssl3-in-pkg-oci-local-path-provisioner-repository-url-index-docker-io-2Francher-2Flocal-path-provisioner"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Go binary is statically linked; libssl/libcrypto are unused transitive apk deps never loaded at runtime. This statement concerns CVE-2026-120666 in pkg:apk/alpine/libcrypto3 as a subcomponent of pkg:oci/local-path-provisioner?repository_url=index.docker.io%2Francher%2Flocal-path-provisioner. It does not assert the status of pkg:apk/alpine/libcrypto3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Go binary is statically linked; libssl/libcrypto are unused transitive apk deps never loaded at runtime. This statement concerns CVE-2026-120666 in pkg:apk/alpine/libssl3 as a subcomponent of pkg:oci/local-path-provisioner?repository_url=index.docker.io%2Francher%2Flocal-path-provisioner. It does not assert the status of pkg:apk/alpine/libssl3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-apk-alpine-libcrypto3-in-pkg-oci-local-path-provisioner-repository-url-index-docker-io-2Francher-2Flocal-path-provisioner",
+          "pkg-apk-alpine-libssl3-in-pkg-oci-local-path-provisioner-repository-url-index-docker-io-2Francher-2Flocal-path-provisioner"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-libcrypto3-in-pkg-oci-local-path-provisioner-repository-url-index-docker-io-2Francher-2Flocal-path-provisioner"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-libssl3-in-pkg-oci-local-path-provisioner-repository-url-index-docker-io-2Francher-2Flocal-path-provisioner"
           ]
         }
       ]
