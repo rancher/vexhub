@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/mirrored-fluent-fluent-bit?repository_url=index.docker.io%2Francher%2Fmirrored-fluent-fluent-bit",
     "tracking": {
-      "current_release_date": "2026-12-01T15:07:47Z",
+      "current_release_date": "2026-12-03T11:42:16Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -58,10 +58,15 @@
           "date": "2026-12-01T15:07:47Z",
           "number": "8",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-03T11:42:16Z",
+          "number": "9",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "8"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -244,6 +249,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:deb/debian/libssl3",
+        "product": {
+          "name": "pkg:deb/debian/libssl3",
+          "product_id": "pkg-deb-debian-libssl3",
+          "product_identification_helper": {
+            "purl": "pkg:deb/debian/libssl3"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:deb/debian/libc6",
         "product": {
           "name": "pkg:deb/debian/libc6",
@@ -401,6 +417,15 @@
           "product_id": "pkg-deb-debian-libgcc-s1-in-pkg-oci-mirrored-fluent-fluent-bit-repository-url-index-docker-io-2Francher-2Fmirrored-fluent-fluent-bit"
         },
         "product_reference": "pkg-deb-debian-libgcc-s1",
+        "relates_to_product_reference": "pkg-oci-mirrored-fluent-fluent-bit-repository-url-index-docker-io-2Francher-2Fmirrored-fluent-fluent-bit"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:deb/debian/libssl3 as a component of pkg:oci/mirrored-fluent-fluent-bit?repository_url=index.docker.io%2Francher%2Fmirrored-fluent-fluent-bit",
+          "product_id": "pkg-deb-debian-libssl3-in-pkg-oci-mirrored-fluent-fluent-bit-repository-url-index-docker-io-2Francher-2Fmirrored-fluent-fluent-bit"
+        },
+        "product_reference": "pkg-deb-debian-libssl3",
         "relates_to_product_reference": "pkg-oci-mirrored-fluent-fluent-bit-repository-url-index-docker-io-2Francher-2Fmirrored-fluent-fluent-bit"
       },
       {
@@ -4103,6 +4128,37 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-deb-debian-libpq5-in-pkg-oci-mirrored-fluent-fluent-bit-repository-url-index-docker-io-2Francher-2Fmirrored-fluent-fluent-bit"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-120666",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-debian-libssl3-in-pkg-oci-mirrored-fluent-fluent-bit-repository-url-index-docker-io-2Francher-2Fmirrored-fluent-fluent-bit"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "fluent-bit uses OpenSSL only for TLS; the AES-SIV AEAD cipher path is never invoked. This statement concerns CVE-2026-120666 in pkg:deb/debian/libssl3 as a subcomponent of pkg:oci/mirrored-fluent-fluent-bit?repository_url=index.docker.io%2Francher%2Fmirrored-fluent-fluent-bit. It does not assert the status of pkg:deb/debian/libssl3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-debian-libssl3-in-pkg-oci-mirrored-fluent-fluent-bit-repository-url-index-docker-io-2Francher-2Fmirrored-fluent-fluent-bit"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-debian-libssl3-in-pkg-oci-mirrored-fluent-fluent-bit-repository-url-index-docker-io-2Francher-2Fmirrored-fluent-fluent-bit"
           ]
         }
       ]

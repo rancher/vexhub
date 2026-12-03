@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/mirrored-cilium-hubble-ui?repository_url=registry.suse.com%2Francher%2Fmirrored-cilium-hubble-ui",
     "tracking": {
-      "current_release_date": "2026-12-02T12:40:30Z",
+      "current_release_date": "2026-12-03T11:42:16Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -38,10 +38,15 @@
           "date": "2026-12-02T12:40:30Z",
           "number": "4",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-03T11:42:16Z",
+          "number": "5",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -266,6 +271,55 @@
         {
           "category": "description",
           "text": "CMS_encrypt() unused; nginx on 8080 plain HTTP. This statement concerns CVE-2026-107496 in pkg:apk/alpine/libssl3 as a subcomponent of pkg:oci/mirrored-cilium-hubble-ui?repository_url=registry.suse.com%2Francher%2Fmirrored-cilium-hubble-ui. It does not assert the status of pkg:apk/alpine/libssl3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-apk-alpine-libcrypto3-in-pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-hubble-ui",
+          "pkg-apk-alpine-libssl3-in-pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-hubble-ui"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-libcrypto3-in-pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-hubble-ui"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-libssl3-in-pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-hubble-ui"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-120666",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-libcrypto3-in-pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-hubble-ui"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-libssl3-in-pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-hubble-ui"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "nginx TLS/crypto paths never use AES-SIV; the vulnerable aes_siv_cipher AAD ordering is unreachable. This statement concerns CVE-2026-120666 in pkg:apk/alpine/libcrypto3 as a subcomponent of pkg:oci/mirrored-cilium-hubble-ui?repository_url=registry.suse.com%2Francher%2Fmirrored-cilium-hubble-ui. It does not assert the status of pkg:apk/alpine/libcrypto3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "nginx TLS/crypto paths never use AES-SIV; the vulnerable aes_siv_cipher AAD ordering is unreachable. This statement concerns CVE-2026-120666 in pkg:apk/alpine/libssl3 as a subcomponent of pkg:oci/mirrored-cilium-hubble-ui?repository_url=registry.suse.com%2Francher%2Fmirrored-cilium-hubble-ui. It does not assert the status of pkg:apk/alpine/libssl3 when used independently or in other products."
         }
       ],
       "product_status": {
