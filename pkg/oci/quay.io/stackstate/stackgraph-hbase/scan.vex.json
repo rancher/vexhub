@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/stackgraph-hbase?repository_url=quay.io%2Fstackstate%2Fstackgraph-hbase",
     "tracking": {
-      "current_release_date": "2026-12-01T23:45:37Z",
+      "current_release_date": "2026-12-04T12:09:15Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -58,14 +58,41 @@
           "date": "2026-12-01T23:45:37Z",
           "number": "8",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-04T12:09:15Z",
+          "number": "9",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "8"
+      "version": "9"
     }
   },
   "product_tree": {
     "branches": [
+      {
+        "category": "product_name",
+        "name": "pkg:oci/stackgraph-hbase?repository_url=quay.io%2Fstackstate%2Fstackgraph-hbase",
+        "product": {
+          "name": "pkg:oci/stackgraph-hbase?repository_url=quay.io%2Fstackstate%2Fstackgraph-hbase",
+          "product_id": "pkg-oci-stackgraph-hbase-repository-url-quay-io-2Fstackstate-2Fstackgraph-hbase",
+          "product_identification_helper": {
+            "purl": "pkg:oci/stackgraph-hbase?repository_url=quay.io%2Fstackstate%2Fstackgraph-hbase"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:maven/org.eclipse.jetty/jetty-http@9.4.63.sts3",
+        "product": {
+          "name": "pkg:maven/org.eclipse.jetty/jetty-http@9.4.63.sts3",
+          "product_id": "pkg-maven-org-eclipse-jetty-jetty-http-9-4-63-sts3",
+          "product_identification_helper": {
+            "purl": "pkg:maven/org.eclipse.jetty/jetty-http@9.4.63.sts3"
+          }
+        }
+      },
       {
         "category": "product_name",
         "name": "pkg:oci/stackgraph-hbase?repository_url=quay.io/stackstate/stackgraph-hbase",
@@ -173,17 +200,6 @@
           "product_id": "pkg-rpm-suse-rpm-ndb",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/rpm-ndb"
-          }
-        }
-      },
-      {
-        "category": "product_name",
-        "name": "pkg:oci/stackgraph-hbase?repository_url=quay.io%2Fstackstate%2Fstackgraph-hbase",
-        "product": {
-          "name": "pkg:oci/stackgraph-hbase?repository_url=quay.io%2Fstackstate%2Fstackgraph-hbase",
-          "product_id": "pkg-oci-stackgraph-hbase-repository-url-quay-io-2Fstackstate-2Fstackgraph-hbase",
-          "product_identification_helper": {
-            "purl": "pkg:oci/stackgraph-hbase?repository_url=quay.io%2Fstackstate%2Fstackgraph-hbase"
           }
         }
       },
@@ -343,6 +359,15 @@
       }
     ],
     "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:maven/org.eclipse.jetty/jetty-http@9.4.63.sts3 as a component of pkg:oci/stackgraph-hbase?repository_url=quay.io%2Fstackstate%2Fstackgraph-hbase",
+          "product_id": "pkg-maven-org-eclipse-jetty-jetty-http-9-4-63-sts3-in-pkg-oci-stackgraph-hbase-repository-url-quay-io-2Fstackstate-2Fstackgraph-hbase"
+        },
+        "product_reference": "pkg-maven-org-eclipse-jetty-jetty-http-9-4-63-sts3",
+        "relates_to_product_reference": "pkg-oci-stackgraph-hbase-repository-url-quay-io-2Fstackstate-2Fstackgraph-hbase"
+      },
       {
         "category": "default_component_of",
         "full_product_name": {
@@ -553,6 +578,37 @@
     ]
   },
   "vulnerabilities": [
+    {
+      "cve": "CVE-2024-6763",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-maven-org-eclipse-jetty-jetty-http-9-4-63-sts3-in-pkg-oci-stackgraph-hbase-repository-url-quay-io-2Fstackstate-2Fstackgraph-hbase"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Fix backported into StackVista Jetty 9.4.63.sts3 (commits db8bb7a8631 and 89d2ac7c779); scanners only compare upstream version ranges. See https://github.com/StackVista/vexhub/blob/main/pkg/maven/org.eclipse.jetty/jetty-http/scan.openvex.json. This statement concerns CVE-2024-6763 in pkg:maven/org.eclipse.jetty/jetty-http@9.4.63.sts3 as a subcomponent of pkg:oci/stackgraph-hbase?repository_url=quay.io%2Fstackstate%2Fstackgraph-hbase. It does not assert the status of pkg:maven/org.eclipse.jetty/jetty-http@9.4.63.sts3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-maven-org-eclipse-jetty-jetty-http-9-4-63-sts3-in-pkg-oci-stackgraph-hbase-repository-url-quay-io-2Fstackstate-2Fstackgraph-hbase"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-maven-org-eclipse-jetty-jetty-http-9-4-63-sts3-in-pkg-oci-stackgraph-hbase-repository-url-quay-io-2Fstackstate-2Fstackgraph-hbase"
+          ]
+        }
+      ]
+    },
     {
       "cve": "CVE-2026-54515",
       "flags": [
