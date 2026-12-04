@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/hadoop?repository_url=quay.io%2Fstackstate%2Fhadoop",
     "tracking": {
-      "current_release_date": "2026-12-01T23:45:37Z",
+      "current_release_date": "2026-12-04T12:09:15Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -58,14 +58,41 @@
           "date": "2026-12-01T23:45:37Z",
           "number": "8",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-04T12:09:15Z",
+          "number": "9",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "8"
+      "version": "9"
     }
   },
   "product_tree": {
     "branches": [
+      {
+        "category": "product_name",
+        "name": "pkg:oci/hadoop?repository_url=quay.io%2Fstackstate%2Fhadoop",
+        "product": {
+          "name": "pkg:oci/hadoop?repository_url=quay.io%2Fstackstate%2Fhadoop",
+          "product_id": "pkg-oci-hadoop-repository-url-quay-io-2Fstackstate-2Fhadoop",
+          "product_identification_helper": {
+            "purl": "pkg:oci/hadoop?repository_url=quay.io%2Fstackstate%2Fhadoop"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:maven/org.eclipse.jetty/jetty-http@9.4.63.sts3",
+        "product": {
+          "name": "pkg:maven/org.eclipse.jetty/jetty-http@9.4.63.sts3",
+          "product_id": "pkg-maven-org-eclipse-jetty-jetty-http-9-4-63-sts3",
+          "product_identification_helper": {
+            "purl": "pkg:maven/org.eclipse.jetty/jetty-http@9.4.63.sts3"
+          }
+        }
+      },
       {
         "category": "product_name",
         "name": "pkg:oci/hadoop?repository_url=quay.io/stackstate/hadoop",
@@ -129,17 +156,6 @@
           "product_id": "pkg-rpm-suse-perl-base",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/perl-base"
-          }
-        }
-      },
-      {
-        "category": "product_name",
-        "name": "pkg:oci/hadoop?repository_url=quay.io%2Fstackstate%2Fhadoop",
-        "product": {
-          "name": "pkg:oci/hadoop?repository_url=quay.io%2Fstackstate%2Fhadoop",
-          "product_id": "pkg-oci-hadoop-repository-url-quay-io-2Fstackstate-2Fhadoop",
-          "product_identification_helper": {
-            "purl": "pkg:oci/hadoop?repository_url=quay.io%2Fstackstate%2Fhadoop"
           }
         }
       },
@@ -332,6 +348,15 @@
       }
     ],
     "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:maven/org.eclipse.jetty/jetty-http@9.4.63.sts3 as a component of pkg:oci/hadoop?repository_url=quay.io%2Fstackstate%2Fhadoop",
+          "product_id": "pkg-maven-org-eclipse-jetty-jetty-http-9-4-63-sts3-in-pkg-oci-hadoop-repository-url-quay-io-2Fstackstate-2Fhadoop"
+        },
+        "product_reference": "pkg-maven-org-eclipse-jetty-jetty-http-9-4-63-sts3",
+        "relates_to_product_reference": "pkg-oci-hadoop-repository-url-quay-io-2Fstackstate-2Fhadoop"
+      },
       {
         "category": "default_component_of",
         "full_product_name": {
@@ -533,6 +558,37 @@
     ]
   },
   "vulnerabilities": [
+    {
+      "cve": "CVE-2024-6763",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-maven-org-eclipse-jetty-jetty-http-9-4-63-sts3-in-pkg-oci-hadoop-repository-url-quay-io-2Fstackstate-2Fhadoop"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Fix backported into StackVista Jetty 9.4.63.sts3 (commits db8bb7a8631 and 89d2ac7c779); scanners only compare upstream version ranges. See https://github.com/StackVista/vexhub/blob/main/pkg/maven/org.eclipse.jetty/jetty-http/scan.openvex.json. This statement concerns CVE-2024-6763 in pkg:maven/org.eclipse.jetty/jetty-http@9.4.63.sts3 as a subcomponent of pkg:oci/hadoop?repository_url=quay.io%2Fstackstate%2Fhadoop. It does not assert the status of pkg:maven/org.eclipse.jetty/jetty-http@9.4.63.sts3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-maven-org-eclipse-jetty-jetty-http-9-4-63-sts3-in-pkg-oci-hadoop-repository-url-quay-io-2Fstackstate-2Fhadoop"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-maven-org-eclipse-jetty-jetty-http-9-4-63-sts3-in-pkg-oci-hadoop-repository-url-quay-io-2Fstackstate-2Fhadoop"
+          ]
+        }
+      ]
+    },
     {
       "cve": "CVE-2026-54515",
       "flags": [
