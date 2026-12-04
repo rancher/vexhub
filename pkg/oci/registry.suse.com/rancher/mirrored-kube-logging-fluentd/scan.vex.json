@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/mirrored-kube-logging-fluentd?repository_url=registry.suse.com%2Francher%2Fmirrored-kube-logging-fluentd",
     "tracking": {
-      "current_release_date": "2026-12-02T14:11:26Z",
+      "current_release_date": "2026-12-04T19:18:44Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -38,10 +38,15 @@
           "date": "2026-12-02T14:11:26Z",
           "number": "4",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-04T19:18:44Z",
+          "number": "5",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -169,6 +174,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:gem/rack@3.0.9.1",
+        "product": {
+          "name": "pkg:gem/rack@3.0.9.1",
+          "product_id": "pkg-gem-rack-3-0-9-1",
+          "product_identification_helper": {
+            "purl": "pkg:gem/rack@3.0.9.1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:oci/mirrored-kube-logging-fluentd?repository_url=registry.suse.com/rancher/mirrored-kube-logging-fluentd",
         "product": {
           "name": "pkg:oci/mirrored-kube-logging-fluentd?repository_url=registry.suse.com/rancher/mirrored-kube-logging-fluentd",
@@ -279,6 +295,15 @@
           "product_id": "pkg-gem-addressable-2-8-6-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
         },
         "product_reference": "pkg-gem-addressable-2-8-6",
+        "relates_to_product_reference": "pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:gem/rack@3.0.9.1 as a component of pkg:oci/mirrored-kube-logging-fluentd?repository_url=registry.suse.com%2Francher%2Fmirrored-kube-logging-fluentd",
+          "product_id": "pkg-gem-rack-3-0-9-1-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+        },
+        "product_reference": "pkg-gem-rack-3-0-9-1",
         "relates_to_product_reference": "pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
       },
       {
@@ -704,6 +729,202 @@
       ]
     },
     {
+      "cve": "CVE-2026-141526",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-addressable-2-8-5-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-addressable-2-8-6-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No gem calls Addressable::Template#match or #extract; templates are only expanded. This statement concerns CVE-2026-141526 in pkg:gem/addressable@2.8.5 as a subcomponent of pkg:oci/mirrored-kube-logging-fluentd?repository_url=registry.suse.com%2Francher%2Fmirrored-kube-logging-fluentd. It does not assert the status of pkg:gem/addressable@2.8.5 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No gem calls Addressable::Template#match or #extract; templates are only expanded. This statement concerns CVE-2026-141526 in pkg:gem/addressable@2.8.6 as a subcomponent of pkg:oci/mirrored-kube-logging-fluentd?repository_url=registry.suse.com%2Francher%2Fmirrored-kube-logging-fluentd. It does not assert the status of pkg:gem/addressable@2.8.6 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-gem-addressable-2-8-5-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd",
+          "pkg-gem-addressable-2-8-6-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-addressable-2-8-5-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-addressable-2-8-6-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-141527",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-addressable-2-8-5-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-addressable-2-8-6-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No gem calls Addressable::Template#match or #extract; templates are only expanded. This statement concerns CVE-2026-141527 in pkg:gem/addressable@2.8.5 as a subcomponent of pkg:oci/mirrored-kube-logging-fluentd?repository_url=registry.suse.com%2Francher%2Fmirrored-kube-logging-fluentd. It does not assert the status of pkg:gem/addressable@2.8.5 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No gem calls Addressable::Template#match or #extract; templates are only expanded. This statement concerns CVE-2026-141527 in pkg:gem/addressable@2.8.6 as a subcomponent of pkg:oci/mirrored-kube-logging-fluentd?repository_url=registry.suse.com%2Francher%2Fmirrored-kube-logging-fluentd. It does not assert the status of pkg:gem/addressable@2.8.6 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-gem-addressable-2-8-5-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd",
+          "pkg-gem-addressable-2-8-6-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-addressable-2-8-5-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-addressable-2-8-6-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-141528",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-addressable-2-8-5-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-addressable-2-8-6-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No gem calls Addressable::Template#match or #extract; templates are only expanded. This statement concerns CVE-2026-141528 in pkg:gem/addressable@2.8.5 as a subcomponent of pkg:oci/mirrored-kube-logging-fluentd?repository_url=registry.suse.com%2Francher%2Fmirrored-kube-logging-fluentd. It does not assert the status of pkg:gem/addressable@2.8.5 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No gem calls Addressable::Template#match or #extract; templates are only expanded. This statement concerns CVE-2026-141528 in pkg:gem/addressable@2.8.6 as a subcomponent of pkg:oci/mirrored-kube-logging-fluentd?repository_url=registry.suse.com%2Francher%2Fmirrored-kube-logging-fluentd. It does not assert the status of pkg:gem/addressable@2.8.6 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-gem-addressable-2-8-5-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd",
+          "pkg-gem-addressable-2-8-6-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-addressable-2-8-5-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-addressable-2-8-6-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-141538",
+      "flags": [
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-gem-addressable-2-8-5-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        },
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-gem-addressable-2-8-6-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "URI userinfo setters only receive configured credentials or nil. This statement concerns CVE-2026-141538 in pkg:gem/addressable@2.8.5 as a subcomponent of pkg:oci/mirrored-kube-logging-fluentd?repository_url=registry.suse.com%2Francher%2Fmirrored-kube-logging-fluentd. It does not assert the status of pkg:gem/addressable@2.8.5 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "URI userinfo setters only receive configured credentials or nil. This statement concerns CVE-2026-141538 in pkg:gem/addressable@2.8.6 as a subcomponent of pkg:oci/mirrored-kube-logging-fluentd?repository_url=registry.suse.com%2Francher%2Fmirrored-kube-logging-fluentd. It does not assert the status of pkg:gem/addressable@2.8.6 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-gem-addressable-2-8-5-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd",
+          "pkg-gem-addressable-2-8-6-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-gem-addressable-2-8-5-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-gem-addressable-2-8-6-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-141539",
       "flags": [
         {
@@ -748,6 +969,130 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-gem-addressable-2-8-6-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-142590",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-rack-3-0-9-1-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Fluentd runs no Rack server; Rack::Multipart parser is never reached at runtime. This statement concerns CVE-2026-142590 in pkg:gem/rack@3.0.9.1 as a subcomponent of pkg:oci/mirrored-kube-logging-fluentd?repository_url=registry.suse.com%2Francher%2Fmirrored-kube-logging-fluentd. It does not assert the status of pkg:gem/rack@3.0.9.1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-gem-rack-3-0-9-1-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-rack-3-0-9-1-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-142591",
+      "flags": [
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-gem-rack-3-0-9-1-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No Rack server; parse_nested_query only parses the configured OAuth token endpoint reply. This statement concerns CVE-2026-142591 in pkg:gem/rack@3.0.9.1 as a subcomponent of pkg:oci/mirrored-kube-logging-fluentd?repository_url=registry.suse.com%2Francher%2Fmirrored-kube-logging-fluentd. It does not assert the status of pkg:gem/rack@3.0.9.1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-gem-rack-3-0-9-1-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-gem-rack-3-0-9-1-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-142592",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-rack-3-0-9-1-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Fluentd runs no Rack server; Rack::Multipart parser is never reached at runtime. This statement concerns CVE-2026-142592 in pkg:gem/rack@3.0.9.1 as a subcomponent of pkg:oci/mirrored-kube-logging-fluentd?repository_url=registry.suse.com%2Francher%2Fmirrored-kube-logging-fluentd. It does not assert the status of pkg:gem/rack@3.0.9.1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-gem-rack-3-0-9-1-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-rack-3-0-9-1-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-142593",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-rack-3-0-9-1-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Rack::Directory is never used; fluentd serves no Rack static file listings. This statement concerns CVE-2026-142593 in pkg:gem/rack@3.0.9.1 as a subcomponent of pkg:oci/mirrored-kube-logging-fluentd?repository_url=registry.suse.com%2Francher%2Fmirrored-kube-logging-fluentd. It does not assert the status of pkg:gem/rack@3.0.9.1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-gem-rack-3-0-9-1-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-rack-3-0-9-1-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
           ]
         }
       ]
@@ -1104,6 +1449,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-gem-mail-2-8-1-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-rack-3-0-9-1-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "GHSA",
+          "text": "GHSA-58mf-c3jj-277p"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Fluentd runs no Rack server; Rack::Multipart parser is never reached at runtime. This statement concerns GHSA-58mf-c3jj-277p in pkg:gem/rack@3.0.9.1 as a subcomponent of pkg:oci/mirrored-kube-logging-fluentd?repository_url=registry.suse.com%2Francher%2Fmirrored-kube-logging-fluentd. It does not assert the status of pkg:gem/rack@3.0.9.1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-gem-rack-3-0-9-1-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-gem-rack-3-0-9-1-in-pkg-oci-mirrored-kube-logging-fluentd-repository-url-registry-suse-com-2Francher-2Fmirrored-kube-logging-fluentd"
           ]
         }
       ]

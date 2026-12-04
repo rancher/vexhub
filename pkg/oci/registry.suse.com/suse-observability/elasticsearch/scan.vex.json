@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/elasticsearch?repository_url=registry.suse.com%2Fsuse-observability%2Felasticsearch",
     "tracking": {
-      "current_release_date": "2026-12-01T23:45:37Z",
+      "current_release_date": "2026-12-04T19:18:44Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -53,14 +53,41 @@
           "date": "2026-12-01T23:45:37Z",
           "number": "7",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-04T19:18:44Z",
+          "number": "8",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "7"
+      "version": "8"
     }
   },
   "product_tree": {
     "branches": [
+      {
+        "category": "product_name",
+        "name": "pkg:oci/elasticsearch?repository_url=registry.suse.com%2Fsuse-observability%2Felasticsearch",
+        "product": {
+          "name": "pkg:oci/elasticsearch?repository_url=registry.suse.com%2Fsuse-observability%2Felasticsearch",
+          "product_id": "pkg-oci-elasticsearch-repository-url-registry-suse-com-2Fsuse-observability-2Felasticsearch",
+          "product_identification_helper": {
+            "purl": "pkg:oci/elasticsearch?repository_url=registry.suse.com%2Fsuse-observability%2Felasticsearch"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/owasp-java-html-sanitizer@20211018.2",
+        "product": {
+          "name": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/owasp-java-html-sanitizer@20211018.2",
+          "product_id": "pkg-maven-com-googlecode-owasp-java-html-sanitizer-owasp-java-html-sanitizer-20211018-2",
+          "product_identification_helper": {
+            "purl": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/owasp-java-html-sanitizer@20211018.2"
+          }
+        }
+      },
       {
         "category": "product_name",
         "name": "pkg:oci/elasticsearch?repository_url=registry.suse.com/suse-observability/elasticsearch",
@@ -228,17 +255,6 @@
       },
       {
         "category": "product_name",
-        "name": "pkg:oci/elasticsearch?repository_url=registry.suse.com%2Fsuse-observability%2Felasticsearch",
-        "product": {
-          "name": "pkg:oci/elasticsearch?repository_url=registry.suse.com%2Fsuse-observability%2Felasticsearch",
-          "product_id": "pkg-oci-elasticsearch-repository-url-registry-suse-com-2Fsuse-observability-2Felasticsearch",
-          "product_identification_helper": {
-            "purl": "pkg:oci/elasticsearch?repository_url=registry.suse.com%2Fsuse-observability%2Felasticsearch"
-          }
-        }
-      },
-      {
-        "category": "product_name",
         "name": "pkg:rpm/suse/libopenssl-3-fips-provider",
         "product": {
           "name": "pkg:rpm/suse/libopenssl-3-fips-provider",
@@ -327,6 +343,15 @@
       }
     ],
     "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/owasp-java-html-sanitizer@20211018.2 as a component of pkg:oci/elasticsearch?repository_url=registry.suse.com%2Fsuse-observability%2Felasticsearch",
+          "product_id": "pkg-maven-com-googlecode-owasp-java-html-sanitizer-owasp-java-html-sanitizer-20211018-2-in-pkg-oci-elasticsearch-repository-url-registry-suse-com-2Fsuse-observability-2Felasticsearch"
+        },
+        "product_reference": "pkg-maven-com-googlecode-owasp-java-html-sanitizer-owasp-java-html-sanitizer-20211018-2",
+        "relates_to_product_reference": "pkg-oci-elasticsearch-repository-url-registry-suse-com-2Fsuse-observability-2Felasticsearch"
+      },
       {
         "category": "default_component_of",
         "full_product_name": {
@@ -573,6 +598,37 @@
     ]
   },
   "vulnerabilities": [
+    {
+      "cve": "CVE-2025-66021",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-maven-com-googlecode-owasp-java-html-sanitizer-owasp-java-html-sanitizer-20211018-2-in-pkg-oci-elasticsearch-repository-url-registry-suse-com-2Fsuse-observability-2Felasticsearch"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Elasticsearch HtmlSanitizer never calls allowTextIn; required noscript/style text policy is absent. This statement concerns CVE-2025-66021 in pkg:maven/com.googlecode.owasp-java-html-sanitizer/owasp-java-html-sanitizer@20211018.2 as a subcomponent of pkg:oci/elasticsearch?repository_url=registry.suse.com%2Fsuse-observability%2Felasticsearch. It does not assert the status of pkg:maven/com.googlecode.owasp-java-html-sanitizer/owasp-java-html-sanitizer@20211018.2 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-maven-com-googlecode-owasp-java-html-sanitizer-owasp-java-html-sanitizer-20211018-2-in-pkg-oci-elasticsearch-repository-url-registry-suse-com-2Fsuse-observability-2Felasticsearch"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-maven-com-googlecode-owasp-java-html-sanitizer-owasp-java-html-sanitizer-20211018-2-in-pkg-oci-elasticsearch-repository-url-registry-suse-com-2Fsuse-observability-2Felasticsearch"
+          ]
+        }
+      ]
+    },
     {
       "cve": "CVE-2026-54515",
       "flags": [
