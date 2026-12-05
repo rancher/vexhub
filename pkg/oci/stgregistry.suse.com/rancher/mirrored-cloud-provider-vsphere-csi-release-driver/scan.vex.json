@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/mirrored-cloud-provider-vsphere-csi-release-driver?repository_url=stgregistry.suse.com%2Francher%2Fmirrored-cloud-provider-vsphere-csi-release-driver",
     "tracking": {
-      "current_release_date": "2026-12-04T23:47:12Z",
+      "current_release_date": "2026-12-05T23:54:28Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -43,10 +43,15 @@
           "date": "2026-12-04T23:47:12Z",
           "number": "5",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-05T23:54:28Z",
+          "number": "6",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -422,6 +427,17 @@
           "product_id": "pkg-rpm-photon-dbus-libs",
           "product_identification_helper": {
             "purl": "pkg:rpm/photon/dbus-libs"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/photon/glibc-iconv",
+        "product": {
+          "name": "pkg:rpm/photon/glibc-iconv",
+          "product_id": "pkg-rpm-photon-glibc-iconv",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/photon/glibc-iconv"
           }
         }
       },
@@ -966,6 +982,15 @@
         },
         "product_reference": "pkg-rpm-photon-openssl-libs",
         "relates_to_product_reference": "pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-rancher-mirrored-cloud-provider-vsphere-csi-release-driver"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/photon/glibc-iconv as a component of pkg:oci/mirrored-cloud-provider-vsphere-csi-release-driver?repository_url=stgregistry.suse.com%2Francher%2Fmirrored-cloud-provider-vsphere-csi-release-driver",
+          "product_id": "pkg-rpm-photon-glibc-iconv-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+        },
+        "product_reference": "pkg-rpm-photon-glibc-iconv",
+        "relates_to_product_reference": "pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
       },
       {
         "category": "default_component_of",
@@ -8854,6 +8879,37 @@
       ]
     },
     {
+      "cve": "CVE-2026-119586",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-photon-sqlite-libs-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Flaw is in the sqlite3 CLI .recover command; the sqlite3 shell binary is absent from the image. This statement concerns CVE-2026-119586 in pkg:rpm/photon/sqlite-libs as a subcomponent of pkg:oci/mirrored-cloud-provider-vsphere-csi-release-driver?repository_url=stgregistry.suse.com%2Francher%2Fmirrored-cloud-provider-vsphere-csi-release-driver. It does not assert the status of pkg:rpm/photon/sqlite-libs when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-photon-sqlite-libs-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-photon-sqlite-libs-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+          ]
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-119591",
       "flags": [
         {
@@ -9855,6 +9911,37 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-photon-python3-libs-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-19499",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-photon-glibc-iconv-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "glibc-iconv ships only iconv and gconv modules; the vulnerable glibc functions are not in it. This statement concerns CVE-2026-19499 in pkg:rpm/photon/glibc-iconv as a subcomponent of pkg:oci/mirrored-cloud-provider-vsphere-csi-release-driver?repository_url=stgregistry.suse.com%2Francher%2Fmirrored-cloud-provider-vsphere-csi-release-driver. It does not assert the status of pkg:rpm/photon/glibc-iconv when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-photon-glibc-iconv-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-photon-glibc-iconv-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
           ]
         }
       ]
@@ -11914,6 +12001,37 @@
       ]
     },
     {
+      "cve": "CVE-2026-4437",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-photon-glibc-iconv-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "glibc-iconv ships only iconv and gconv modules; the vulnerable glibc functions are not in it. This statement concerns CVE-2026-4437 in pkg:rpm/photon/glibc-iconv as a subcomponent of pkg:oci/mirrored-cloud-provider-vsphere-csi-release-driver?repository_url=stgregistry.suse.com%2Francher%2Fmirrored-cloud-provider-vsphere-csi-release-driver. It does not assert the status of pkg:rpm/photon/glibc-iconv when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-photon-glibc-iconv-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-photon-glibc-iconv-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+          ]
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-44604",
       "flags": [
         {
@@ -12322,6 +12440,37 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-photon-libarchive-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-rancher-mirrored-cloud-provider-vsphere-csi-release-driver"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-5435",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-photon-glibc-iconv-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "glibc-iconv ships only iconv and gconv modules; the vulnerable glibc functions are not in it. This statement concerns CVE-2026-5435 in pkg:rpm/photon/glibc-iconv as a subcomponent of pkg:oci/mirrored-cloud-provider-vsphere-csi-release-driver?repository_url=stgregistry.suse.com%2Francher%2Fmirrored-cloud-provider-vsphere-csi-release-driver. It does not assert the status of pkg:rpm/photon/glibc-iconv when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-photon-glibc-iconv-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-photon-glibc-iconv-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
           ]
         }
       ]
@@ -13999,6 +14148,37 @@
       ]
     },
     {
+      "cve": "CVE-2026-6791",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-photon-glibc-iconv-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "glibc-iconv ships only iconv and gconv modules; the vulnerable glibc functions are not in it. This statement concerns CVE-2026-6791 in pkg:rpm/photon/glibc-iconv as a subcomponent of pkg:oci/mirrored-cloud-provider-vsphere-csi-release-driver?repository_url=stgregistry.suse.com%2Francher%2Fmirrored-cloud-provider-vsphere-csi-release-driver. It does not assert the status of pkg:rpm/photon/glibc-iconv when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-photon-glibc-iconv-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-photon-glibc-iconv-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+          ]
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-7168",
       "flags": [
         {
@@ -14956,6 +15136,37 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-photon-python3-libs-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-84243",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-photon-glibc-iconv-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "glibc-iconv ships only iconv and gconv modules; the vulnerable glibc functions are not in it. This statement concerns CVE-2026-84243 in pkg:rpm/photon/glibc-iconv as a subcomponent of pkg:oci/mirrored-cloud-provider-vsphere-csi-release-driver?repository_url=stgregistry.suse.com%2Francher%2Fmirrored-cloud-provider-vsphere-csi-release-driver. It does not assert the status of pkg:rpm/photon/glibc-iconv when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-photon-glibc-iconv-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-photon-glibc-iconv-in-pkg-oci-mirrored-cloud-provider-vsphere-csi-release-driver-repository-url-stgregistry-suse-com-2Francher-2Fmirrored-cloud-provider-vsphere-csi-release-driver"
           ]
         }
       ]
