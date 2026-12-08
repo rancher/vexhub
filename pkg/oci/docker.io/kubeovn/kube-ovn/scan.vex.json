@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/kube-ovn?repository_url=docker.io%2Fkubeovn%2Fkube-ovn",
     "tracking": {
-      "current_release_date": "2026-12-07T23:51:13Z",
+      "current_release_date": "2026-12-08T16:18:04Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -58,10 +58,15 @@
           "date": "2026-12-07T23:51:13Z",
           "number": "8",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-08T16:18:04Z",
+          "number": "9",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "8"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -3710,6 +3715,12 @@
           "product_ids": [
             "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-docker-io-2Fkubeovn-2Fkube-ovn"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-docker-io-2Fkubeovn-2Fkube-ovn"
+          ]
         }
       ],
       "notes": [
@@ -3720,12 +3731,17 @@
         {
           "category": "description",
           "text": "libgcc-s1 ships only libgcc_s.so.1; the vulnerable libstdc++ code is not in this package. This statement concerns CVE-2026-125709 in pkg:deb/ubuntu/libgcc-s1 as a subcomponent of pkg:oci/kube-ovn?repository_url=docker.io%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libgcc-s1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Only bfdd binaries link libstdc++; none use C++ file output streams. This statement concerns CVE-2026-125709 in pkg:deb/ubuntu/libstdc++6 as a subcomponent of pkg:oci/kube-ovn?repository_url=docker.io%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libstdc++6 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-deb-ubuntu-gcc-14-base-in-pkg-oci-kube-ovn-repository-url-docker-io-2Fkubeovn-2Fkube-ovn",
-          "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-docker-io-2Fkubeovn-2Fkube-ovn"
+          "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-docker-io-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-docker-io-2Fkubeovn-2Fkube-ovn"
         ]
       },
       "threats": [
@@ -3741,6 +3757,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-docker-io-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-docker-io-2Fkubeovn-2Fkube-ovn"
           ]
         }
       ]
@@ -4335,6 +4358,68 @@
         {
           "category": "description",
           "text": "Only python3 links libexpat and python is never executed by the entrypoint. This statement concerns CVE-2026-139881 in pkg:deb/ubuntu/libexpat1 as a subcomponent of pkg:oci/kube-ovn?repository_url=docker.io%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libexpat1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libexpat1-in-pkg-oci-kube-ovn-repository-url-docker-io-2Fkubeovn-2Fkube-ovn"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libexpat1-in-pkg-oci-kube-ovn-repository-url-docker-io-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-141595",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libexpat1-in-pkg-oci-kube-ovn-repository-url-docker-io-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libexpat DoS/crash unreachable: no XML parsing in Go-based kube-ovn entrypoints; libexpat only linked by unused python3. This statement concerns CVE-2026-141595 in pkg:deb/ubuntu/libexpat1 as a subcomponent of pkg:oci/kube-ovn?repository_url=docker.io%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libexpat1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libexpat1-in-pkg-oci-kube-ovn-repository-url-docker-io-2Fkubeovn-2Fkube-ovn"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libexpat1-in-pkg-oci-kube-ovn-repository-url-docker-io-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-141596",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libexpat1-in-pkg-oci-kube-ovn-repository-url-docker-io-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libexpat NULL deref needs a handler suspending the parser; no XML parsing in kube-ovn runtime path. This statement concerns CVE-2026-141596 in pkg:deb/ubuntu/libexpat1 as a subcomponent of pkg:oci/kube-ovn?repository_url=docker.io%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libexpat1 when used independently or in other products."
         }
       ],
       "product_status": {
