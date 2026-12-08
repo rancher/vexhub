@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn",
     "tracking": {
-      "current_release_date": "2026-12-05T23:54:28Z",
+      "current_release_date": "2026-12-07T23:51:13Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -63,10 +63,15 @@
           "date": "2026-12-05T23:54:28Z",
           "number": "9",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-07T23:51:13Z",
+          "number": "10",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "9"
+      "version": "10"
     }
   },
   "product_tree": {
@@ -365,6 +370,17 @@
           "product_id": "pkg-deb-ubuntu-libgcc-s1",
           "product_identification_helper": {
             "purl": "pkg:deb/ubuntu/libgcc-s1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:deb/ubuntu/libstdc++6",
+        "product": {
+          "name": "pkg:deb/ubuntu/libstdc++6",
+          "product_id": "pkg-deb-ubuntu-libstdc--6",
+          "product_identification_helper": {
+            "purl": "pkg:deb/ubuntu/libstdc++6"
           }
         }
       },
@@ -882,6 +898,17 @@
           "product_id": "pkg-deb-ubuntu-libxml2-16",
           "product_identification_helper": {
             "purl": "pkg:deb/ubuntu/libxml2-16"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:deb/ubuntu/libicu74",
+        "product": {
+          "name": "pkg:deb/ubuntu/libicu74",
+          "product_id": "pkg-deb-ubuntu-libicu74",
+          "product_identification_helper": {
+            "purl": "pkg:deb/ubuntu/libicu74"
           }
         }
       },
@@ -1509,6 +1536,15 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:deb/ubuntu/libstdc++6 as a component of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn",
+          "product_id": "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+        },
+        "product_reference": "pkg-deb-ubuntu-libstdc--6",
+        "relates_to_product_reference": "pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:deb/ubuntu/dash as a component of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn",
           "product_id": "pkg-deb-ubuntu-dash-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
         },
@@ -1927,6 +1963,15 @@
           "product_id": "pkg-deb-ubuntu-libxml2-16-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
         },
         "product_reference": "pkg-deb-ubuntu-libxml2-16",
+        "relates_to_product_reference": "pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:deb/ubuntu/libicu74 as a component of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn",
+          "product_id": "pkg-deb-ubuntu-libicu74-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+        },
+        "product_reference": "pkg-deb-ubuntu-libicu74",
         "relates_to_product_reference": "pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
       },
       {
@@ -3074,6 +3119,12 @@
           "product_ids": [
             "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
         }
       ],
       "notes": [
@@ -3088,13 +3139,18 @@
         {
           "category": "description",
           "text": "libgcc-s1 ships only libgcc_s.so.1; the vulnerable libstdc++ code is not in this package. This statement concerns CVE-2026-102010 in pkg:deb/ubuntu/libgcc-s1 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libgcc-s1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Only bfdd binaries link libstdc++ and they reference no pb_ds binary heap symbols. This statement concerns CVE-2026-102010 in pkg:deb/ubuntu/libstdc++6 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libstdc++6 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-deb-ubuntu-gcc-14-base-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
           "pkg-deb-ubuntu-gcc-16-base-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
-          "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
         ]
       },
       "threats": [
@@ -3117,6 +3173,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
           ]
         }
       ]
@@ -5169,6 +5232,12 @@
           "product_ids": [
             "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
         }
       ],
       "notes": [
@@ -5183,13 +5252,18 @@
         {
           "category": "description",
           "text": "libgcc-s1 ships only libgcc_s.so.1; the vulnerable libstdc++ code is not in this package. This statement concerns CVE-2026-114690 in pkg:deb/ubuntu/libgcc-s1 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libgcc-s1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Only bfdd binaries link libstdc++ and they reference no __gnu_parallel symbols. This statement concerns CVE-2026-114690 in pkg:deb/ubuntu/libstdc++6 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libstdc++6 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-deb-ubuntu-gcc-14-base-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
           "pkg-deb-ubuntu-gcc-16-base-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
-          "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
         ]
       },
       "threats": [
@@ -5212,6 +5286,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
           ]
         }
       ]
@@ -5236,6 +5317,12 @@
           "product_ids": [
             "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
         }
       ],
       "notes": [
@@ -5250,13 +5337,18 @@
         {
           "category": "description",
           "text": "libgcc-s1 ships only libgcc_s.so.1; the vulnerable libstdc++ code is not in this package. This statement concerns CVE-2026-114691 in pkg:deb/ubuntu/libgcc-s1 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libgcc-s1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Only bfdd binaries link libstdc++ and they reference no std::vector\u003cbool\u003e symbols. This statement concerns CVE-2026-114691 in pkg:deb/ubuntu/libstdc++6 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libstdc++6 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-deb-ubuntu-gcc-14-base-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
           "pkg-deb-ubuntu-gcc-16-base-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
-          "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
         ]
       },
       "threats": [
@@ -5279,6 +5371,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
           ]
         }
       ]
@@ -5303,6 +5402,12 @@
           "product_ids": [
             "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
         }
       ],
       "notes": [
@@ -5317,13 +5422,18 @@
         {
           "category": "description",
           "text": "libgcc-s1 ships only libgcc_s.so.1; the vulnerable libstdc++ code is not in this package. This statement concerns CVE-2026-115455 in pkg:deb/ubuntu/libgcc-s1 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libgcc-s1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Only bfdd binaries link libstdc++ and they reference no std::bitset symbols. This statement concerns CVE-2026-115455 in pkg:deb/ubuntu/libstdc++6 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libstdc++6 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-deb-ubuntu-gcc-14-base-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
           "pkg-deb-ubuntu-gcc-16-base-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
-          "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
         ]
       },
       "threats": [
@@ -5346,6 +5456,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
           ]
         }
       ]
@@ -5370,6 +5487,12 @@
           "product_ids": [
             "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
         }
       ],
       "notes": [
@@ -5384,13 +5507,18 @@
         {
           "category": "description",
           "text": "libgcc-s1 ships only libgcc_s.so.1; the vulnerable libstdc++ code is not in this package. This statement concerns CVE-2026-115456 in pkg:deb/ubuntu/libgcc-s1 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libgcc-s1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Only bfdd binaries link libstdc++ and they reference no std::from_chars symbols. This statement concerns CVE-2026-115456 in pkg:deb/ubuntu/libstdc++6 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libstdc++6 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-deb-ubuntu-gcc-14-base-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
           "pkg-deb-ubuntu-gcc-16-base-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
-          "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
         ]
       },
       "threats": [
@@ -5413,6 +5541,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-deb-ubuntu-libgcc-s1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libstdc--6-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
           ]
         }
       ]
@@ -6831,6 +6966,91 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-deb-ubuntu-perl-modules-5-38-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-121481",
+      "flags": [
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-deb-ubuntu-libssl3t64-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-deb-ubuntu-libssl3t64-fips-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Upstream states no attacker-triggerable path; EVP_EncodeBlock needs ~INT_MAX input. This statement concerns CVE-2026-121481 in pkg:deb/ubuntu/libssl3t64 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libssl3t64 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Upstream states no attacker-triggerable path; EVP_EncodeBlock needs ~INT_MAX input. This statement concerns CVE-2026-121481 in pkg:deb/ubuntu/libssl3t64-fips as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libssl3t64-fips when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Upstream states no attacker-triggerable path; EVP_EncodeBlock needs ~INT_MAX input. This statement concerns CVE-2026-121481 in pkg:deb/ubuntu/openssl as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/openssl when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Upstream states no attacker-triggerable path; EVP_EncodeBlock needs ~INT_MAX input. This statement concerns CVE-2026-121481 in pkg:deb/ubuntu/openssl-provider-legacy as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/openssl-provider-legacy when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libssl3t64-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-libssl3t64-fips-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-openssl-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-deb-ubuntu-libssl3t64-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-deb-ubuntu-libssl3t64-fips-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
           ]
         }
       ]
@@ -8769,6 +8989,130 @@
       ]
     },
     {
+      "cve": "CVE-2026-137074",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libxml2-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libxml2 is only linked by bind9 libs used by dig/host/nslookup. This statement concerns CVE-2026-137074 in pkg:deb/ubuntu/libxml2 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libxml2 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libxml2-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libxml2-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-137075",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libxml2-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libxml2 is only linked by bind9 libs used by dig/host/nslookup. This statement concerns CVE-2026-137075 in pkg:deb/ubuntu/libxml2 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libxml2 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libxml2-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libxml2-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-137082",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libxml2-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libxml2 is only linked by bind9 libs used by dig/host/nslookup. This statement concerns CVE-2026-137082 in pkg:deb/ubuntu/libxml2 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libxml2 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libxml2-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libxml2-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-137326",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libicu74-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Nothing but libxml2 links libicu. This statement concerns CVE-2026-137326 in pkg:deb/ubuntu/libicu74 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libicu74 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libicu74-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libicu74-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-13757",
       "flags": [
         {
@@ -8813,6 +9157,37 @@
         {
           "category": "description",
           "text": "libexpat is an unused transitive dependency; no XML/DTD parsing at runtime. This statement concerns CVE-2026-137992 in pkg:deb/ubuntu/libexpat1 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libexpat1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libexpat1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libexpat1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-139881",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libexpat1-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Only python3 links libexpat and python is never executed by the entrypoint. This statement concerns CVE-2026-139881 in pkg:deb/ubuntu/libexpat1 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libexpat1 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -9599,6 +9974,37 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-deb-ubuntu-tar-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-18739",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libpopt0-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Only logrotate and ipvsadm link libpopt; neither is executed by kube-ovn scripts. This statement concerns CVE-2026-18739 in pkg:deb/ubuntu/libpopt0 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libpopt0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libpopt0-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libpopt0-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
           ]
         }
       ]
@@ -12986,6 +13392,91 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-deb-ubuntu-libc6-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-40558",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libperl5-38t64-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-perl-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-perl-base-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-perl-modules-5-38-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No perl script or FTP client is invoked by the kube-ovn entrypoint or daemons. This statement concerns CVE-2026-40558 in pkg:deb/ubuntu/libperl5.38t64 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libperl5.38t64 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No perl script or FTP client is invoked by the kube-ovn entrypoint or daemons. This statement concerns CVE-2026-40558 in pkg:deb/ubuntu/perl as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/perl when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No perl script or FTP client is invoked by the kube-ovn entrypoint or daemons. This statement concerns CVE-2026-40558 in pkg:deb/ubuntu/perl-base as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/perl-base when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No perl script or FTP client is invoked by the kube-ovn entrypoint or daemons. This statement concerns CVE-2026-40558 in pkg:deb/ubuntu/perl-modules-5.38 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/perl-modules-5.38 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libperl5-38t64-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-perl-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-perl-base-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-perl-modules-5-38-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libperl5-38t64-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-perl-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-perl-base-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-perl-modules-5-38-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
           ]
         }
       ]
@@ -21126,6 +21617,91 @@
       ]
     },
     {
+      "cve": "CVE-2026-84785",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libssl3t64-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libssl3t64-fips-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No runtime binary uses QUIC; only the unused openssl CLI references those symbols. This statement concerns CVE-2026-84785 in pkg:deb/ubuntu/libssl3t64 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libssl3t64 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No runtime binary uses QUIC; only the unused openssl CLI references those symbols. This statement concerns CVE-2026-84785 in pkg:deb/ubuntu/libssl3t64-fips as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libssl3t64-fips when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No runtime binary uses QUIC; only the unused openssl CLI references those symbols. This statement concerns CVE-2026-84785 in pkg:deb/ubuntu/openssl as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/openssl when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No runtime binary uses QUIC; only the unused openssl CLI references those symbols. This statement concerns CVE-2026-84785 in pkg:deb/ubuntu/openssl-provider-legacy as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/openssl-provider-legacy when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libssl3t64-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-libssl3t64-fips-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-openssl-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libssl3t64-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libssl3t64-fips-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-84786",
       "flags": [
         {
@@ -22011,6 +22587,37 @@
       ]
     },
     {
+      "cve": "CVE-2026-91094",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-deb-ubuntu-dpkg-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "dpkg-source/dpkg-dev is absent; only binary dpkg tools ship. This statement concerns CVE-2026-91094 in pkg:deb/ubuntu/dpkg as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/dpkg when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-dpkg-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-deb-ubuntu-dpkg-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-93990",
       "flags": [
         {
@@ -22336,6 +22943,91 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-deb-ubuntu-perl-modules-5-40-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-95690",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libssl3t64-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libssl3t64-fips-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No runtime binary uses DTLS; only the unused openssl CLI references those symbols. This statement concerns CVE-2026-95690 in pkg:deb/ubuntu/libssl3t64 as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libssl3t64 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No runtime binary uses DTLS; only the unused openssl CLI references those symbols. This statement concerns CVE-2026-95690 in pkg:deb/ubuntu/libssl3t64-fips as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libssl3t64-fips when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No runtime binary uses DTLS; only the unused openssl CLI references those symbols. This statement concerns CVE-2026-95690 in pkg:deb/ubuntu/openssl as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/openssl when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No runtime binary uses DTLS; only the unused openssl CLI references those symbols. This statement concerns CVE-2026-95690 in pkg:deb/ubuntu/openssl-provider-legacy as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/openssl-provider-legacy when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libssl3t64-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-libssl3t64-fips-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-openssl-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libssl3t64-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libssl3t64-fips-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
           ]
         }
       ]

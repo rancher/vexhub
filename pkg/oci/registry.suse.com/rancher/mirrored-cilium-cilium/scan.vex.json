@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/mirrored-cilium-cilium?repository_url=registry.suse.com%2Francher%2Fmirrored-cilium-cilium",
     "tracking": {
-      "current_release_date": "2026-12-05T23:54:28Z",
+      "current_release_date": "2026-12-07T23:51:13Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -78,10 +78,15 @@
           "date": "2026-12-05T23:54:28Z",
           "number": "12",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-07T23:51:13Z",
+          "number": "13",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "12"
+      "version": "13"
     }
   },
   "product_tree": {
@@ -503,6 +508,17 @@
             "purl": "pkg:deb/ubuntu/zlib1g"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:deb/ubuntu/dpkg",
+        "product": {
+          "name": "pkg:deb/ubuntu/dpkg",
+          "product_id": "pkg-deb-ubuntu-dpkg",
+          "product_identification_helper": {
+            "purl": "pkg:deb/ubuntu/dpkg"
+          }
+        }
       }
     ],
     "relationships": [
@@ -837,6 +853,15 @@
           "product_id": "pkg-deb-ubuntu-zlib1g-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
         },
         "product_reference": "pkg-deb-ubuntu-zlib1g",
+        "relates_to_product_reference": "pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:deb/ubuntu/dpkg as a component of pkg:oci/mirrored-cilium-cilium?repository_url=registry.suse.com%2Francher%2Fmirrored-cilium-cilium",
+          "product_id": "pkg-deb-ubuntu-dpkg-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+        },
+        "product_reference": "pkg-deb-ubuntu-dpkg",
         "relates_to_product_reference": "pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
       }
     ]
@@ -3177,6 +3202,73 @@
       ]
     },
     {
+      "cve": "CVE-2026-121481",
+      "flags": [
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-deb-ubuntu-libssl3t64-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        },
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        },
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Upstream states no attacker-triggerable path; EVP_EncodeBlock needs ~INT_MAX input. This statement concerns CVE-2026-121481 in pkg:deb/ubuntu/libssl3t64 as a subcomponent of pkg:oci/mirrored-cilium-cilium?repository_url=registry.suse.com%2Francher%2Fmirrored-cilium-cilium. It does not assert the status of pkg:deb/ubuntu/libssl3t64 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Upstream states no attacker-triggerable path; EVP_EncodeBlock needs ~INT_MAX input. This statement concerns CVE-2026-121481 in pkg:deb/ubuntu/openssl as a subcomponent of pkg:oci/mirrored-cilium-cilium?repository_url=registry.suse.com%2Francher%2Fmirrored-cilium-cilium. It does not assert the status of pkg:deb/ubuntu/openssl when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Upstream states no attacker-triggerable path; EVP_EncodeBlock needs ~INT_MAX input. This statement concerns CVE-2026-121481 in pkg:deb/ubuntu/openssl-provider-legacy as a subcomponent of pkg:oci/mirrored-cilium-cilium?repository_url=registry.suse.com%2Francher%2Fmirrored-cilium-cilium. It does not assert the status of pkg:deb/ubuntu/openssl-provider-legacy when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libssl3t64-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium",
+          "pkg-deb-ubuntu-openssl-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium",
+          "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-deb-ubuntu-libssl3t64-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-121482",
       "flags": [
         {
@@ -4010,6 +4102,37 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-40558",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-deb-ubuntu-perl-base-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Net::FTP module is not shipped in the image; only perl-base without Net/FTP.pm. This statement concerns CVE-2026-40558 in pkg:deb/ubuntu/perl-base as a subcomponent of pkg:oci/mirrored-cilium-cilium?repository_url=registry.suse.com%2Francher%2Fmirrored-cilium-cilium. It does not assert the status of pkg:deb/ubuntu/perl-base when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-perl-base-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-deb-ubuntu-perl-base-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
           ]
         }
       ]
@@ -5168,6 +5291,73 @@
       ]
     },
     {
+      "cve": "CVE-2026-84785",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libssl3t64-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No runtime binary uses QUIC; only the unused openssl CLI references those symbols. This statement concerns CVE-2026-84785 in pkg:deb/ubuntu/libssl3t64 as a subcomponent of pkg:oci/mirrored-cilium-cilium?repository_url=registry.suse.com%2Francher%2Fmirrored-cilium-cilium. It does not assert the status of pkg:deb/ubuntu/libssl3t64 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No runtime binary uses QUIC; only the unused openssl CLI references those symbols. This statement concerns CVE-2026-84785 in pkg:deb/ubuntu/openssl as a subcomponent of pkg:oci/mirrored-cilium-cilium?repository_url=registry.suse.com%2Francher%2Fmirrored-cilium-cilium. It does not assert the status of pkg:deb/ubuntu/openssl when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No runtime binary uses QUIC; only the unused openssl CLI references those symbols. This statement concerns CVE-2026-84785 in pkg:deb/ubuntu/openssl-provider-legacy as a subcomponent of pkg:oci/mirrored-cilium-cilium?repository_url=registry.suse.com%2Francher%2Fmirrored-cilium-cilium. It does not assert the status of pkg:deb/ubuntu/openssl-provider-legacy when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libssl3t64-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium",
+          "pkg-deb-ubuntu-openssl-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium",
+          "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libssl3t64-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-84786",
       "flags": [
         {
@@ -5679,6 +5869,37 @@
       ]
     },
     {
+      "cve": "CVE-2026-91094",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-deb-ubuntu-dpkg-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "dpkg-source/dpkg-dev is absent; only binary dpkg tools ship. This statement concerns CVE-2026-91094 in pkg:deb/ubuntu/dpkg as a subcomponent of pkg:oci/mirrored-cilium-cilium?repository_url=registry.suse.com%2Francher%2Fmirrored-cilium-cilium. It does not assert the status of pkg:deb/ubuntu/dpkg when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-dpkg-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-deb-ubuntu-dpkg-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-95184",
       "flags": [
         {
@@ -5798,6 +6019,73 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-deb-ubuntu-perl-base-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-95690",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libssl3t64-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No runtime binary uses DTLS; only the unused openssl CLI references those symbols. This statement concerns CVE-2026-95690 in pkg:deb/ubuntu/libssl3t64 as a subcomponent of pkg:oci/mirrored-cilium-cilium?repository_url=registry.suse.com%2Francher%2Fmirrored-cilium-cilium. It does not assert the status of pkg:deb/ubuntu/libssl3t64 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No runtime binary uses DTLS; only the unused openssl CLI references those symbols. This statement concerns CVE-2026-95690 in pkg:deb/ubuntu/openssl as a subcomponent of pkg:oci/mirrored-cilium-cilium?repository_url=registry.suse.com%2Francher%2Fmirrored-cilium-cilium. It does not assert the status of pkg:deb/ubuntu/openssl when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No runtime binary uses DTLS; only the unused openssl CLI references those symbols. This statement concerns CVE-2026-95690 in pkg:deb/ubuntu/openssl-provider-legacy as a subcomponent of pkg:oci/mirrored-cilium-cilium?repository_url=registry.suse.com%2Francher%2Fmirrored-cilium-cilium. It does not assert the status of pkg:deb/ubuntu/openssl-provider-legacy when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libssl3t64-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium",
+          "pkg-deb-ubuntu-openssl-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium",
+          "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libssl3t64-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-openssl-provider-legacy-in-pkg-oci-mirrored-cilium-cilium-repository-url-registry-suse-com-2Francher-2Fmirrored-cilium-cilium"
           ]
         }
       ]
