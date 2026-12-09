@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/kube-api-auth?repository_url=registry.rancher.com%2Francher%2Fkube-api-auth",
     "tracking": {
-      "current_release_date": "2026-11-21T13:22:17Z",
+      "current_release_date": "2026-12-09T01:08:16Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -28,10 +28,15 @@
           "date": "2026-11-21T13:22:17Z",
           "number": "2",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-09T01:08:16Z",
+          "number": "3",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "3"
     }
   },
   "product_tree": {
@@ -227,6 +232,15 @@
           "product_id": "pkg-rpm-suse-glibc-in-pkg-oci-kube-api-auth-repository-url-registry-rancher-com-2Francher-2Fkube-api-auth"
         },
         "product_reference": "pkg-rpm-suse-glibc",
+        "relates_to_product_reference": "pkg-oci-kube-api-auth-repository-url-registry-rancher-com-2Francher-2Fkube-api-auth"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libpcre2-8-0 as a component of pkg:oci/kube-api-auth?repository_url=registry.rancher.com%2Francher%2Fkube-api-auth",
+          "product_id": "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-kube-api-auth-repository-url-registry-rancher-com-2Francher-2Fkube-api-auth"
+        },
+        "product_reference": "pkg-rpm-suse-libpcre2-8-0",
         "relates_to_product_reference": "pkg-oci-kube-api-auth-repository-url-registry-rancher-com-2Francher-2Fkube-api-auth"
       }
     ]
@@ -732,6 +746,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-glibc-in-pkg-oci-kube-api-auth-repository-url-registry-rancher-com-2Francher-2Fkube-api-auth"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-kube-api-auth-repository-url-registry-rancher-com-2Francher-2Fkube-api-auth"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5493-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Pure Go entrypoint never loads libpcre2 and no attacker-controlled regex is compiled with JIT. This statement concerns SUSE-SU-2026:5493-1 in pkg:rpm/suse/libpcre2-8-0 as a subcomponent of pkg:oci/kube-api-auth?repository_url=registry.rancher.com%2Francher%2Fkube-api-auth. It does not assert the status of pkg:rpm/suse/libpcre2-8-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-kube-api-auth-repository-url-registry-rancher-com-2Francher-2Fkube-api-auth"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-kube-api-auth-repository-url-registry-rancher-com-2Francher-2Fkube-api-auth"
           ]
         }
       ]
