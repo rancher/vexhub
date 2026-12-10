@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/longhorn-instance-manager?repository_url=registry.rancher.com%2Flonghornio%2Flonghorn-instance-manager",
     "tracking": {
-      "current_release_date": "2026-12-02T12:40:30Z",
+      "current_release_date": "2026-12-10T12:42:29Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -78,10 +78,15 @@
           "date": "2026-12-02T12:40:30Z",
           "number": "12",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-10T12:42:29Z",
+          "number": "13",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "12"
+      "version": "13"
     }
   },
   "product_tree": {
@@ -2359,6 +2364,33 @@
           "product_id": "pkg-rpm-suse-libtirpc3-in-pkg-oci-longhorn-instance-manager-repository-url-registry-rancher-com-2Flonghornio-2Flonghorn-instance-manager"
         },
         "product_reference": "pkg-rpm-suse-libtirpc3",
+        "relates_to_product_reference": "pkg-oci-longhorn-instance-manager-repository-url-registry-rancher-com-2Flonghornio-2Flonghorn-instance-manager"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/binutils as a component of pkg:oci/longhorn-instance-manager?repository_url=registry.rancher.com%2Flonghornio%2Flonghorn-instance-manager",
+          "product_id": "pkg-rpm-suse-binutils-in-pkg-oci-longhorn-instance-manager-repository-url-registry-rancher-com-2Flonghornio-2Flonghorn-instance-manager"
+        },
+        "product_reference": "pkg-rpm-suse-binutils",
+        "relates_to_product_reference": "pkg-oci-longhorn-instance-manager-repository-url-registry-rancher-com-2Flonghornio-2Flonghorn-instance-manager"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libctf-nobfd0 as a component of pkg:oci/longhorn-instance-manager?repository_url=registry.rancher.com%2Flonghornio%2Flonghorn-instance-manager",
+          "product_id": "pkg-rpm-suse-libctf-nobfd0-in-pkg-oci-longhorn-instance-manager-repository-url-registry-rancher-com-2Flonghornio-2Flonghorn-instance-manager"
+        },
+        "product_reference": "pkg-rpm-suse-libctf-nobfd0",
+        "relates_to_product_reference": "pkg-oci-longhorn-instance-manager-repository-url-registry-rancher-com-2Flonghornio-2Flonghorn-instance-manager"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libctf0 as a component of pkg:oci/longhorn-instance-manager?repository_url=registry.rancher.com%2Flonghornio%2Flonghorn-instance-manager",
+          "product_id": "pkg-rpm-suse-libctf0-in-pkg-oci-longhorn-instance-manager-repository-url-registry-rancher-com-2Flonghornio-2Flonghorn-instance-manager"
+        },
+        "product_reference": "pkg-rpm-suse-libctf0",
         "relates_to_product_reference": "pkg-oci-longhorn-instance-manager-repository-url-registry-rancher-com-2Flonghornio-2Flonghorn-instance-manager"
       }
     ]
@@ -9563,6 +9595,78 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libtirpc3-in-pkg-oci-longhorn-instance-manager-repository-url-registry-rancher-com-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-binutils-in-pkg-oci-longhorn-instance-manager-repository-url-registry-rancher-com-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libctf-nobfd0-in-pkg-oci-longhorn-instance-manager-repository-url-registry-rancher-com-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libctf0-in-pkg-oci-longhorn-instance-manager-repository-url-registry-rancher-com-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5637-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "binutils objdump/readelf/ld are build leftovers and are never executed by the container entrypoint. This statement concerns SUSE-SU-2026:5637-1 in pkg:rpm/suse/binutils as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=registry.rancher.com%2Flonghornio%2Flonghorn-instance-manager. It does not assert the status of pkg:rpm/suse/binutils when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "binutils objdump/readelf/ld are build leftovers and are never executed by the container entrypoint. This statement concerns SUSE-SU-2026:5637-1 in pkg:rpm/suse/libctf-nobfd0 as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=registry.rancher.com%2Flonghornio%2Flonghorn-instance-manager. It does not assert the status of pkg:rpm/suse/libctf-nobfd0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "binutils objdump/readelf/ld are build leftovers and are never executed by the container entrypoint. This statement concerns SUSE-SU-2026:5637-1 in pkg:rpm/suse/libctf0 as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=registry.rancher.com%2Flonghornio%2Flonghorn-instance-manager. It does not assert the status of pkg:rpm/suse/libctf0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-binutils-in-pkg-oci-longhorn-instance-manager-repository-url-registry-rancher-com-2Flonghornio-2Flonghorn-instance-manager",
+          "pkg-rpm-suse-libctf-nobfd0-in-pkg-oci-longhorn-instance-manager-repository-url-registry-rancher-com-2Flonghornio-2Flonghorn-instance-manager",
+          "pkg-rpm-suse-libctf0-in-pkg-oci-longhorn-instance-manager-repository-url-registry-rancher-com-2Flonghornio-2Flonghorn-instance-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-binutils-in-pkg-oci-longhorn-instance-manager-repository-url-registry-rancher-com-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libctf-nobfd0-in-pkg-oci-longhorn-instance-manager-repository-url-registry-rancher-com-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libctf0-in-pkg-oci-longhorn-instance-manager-repository-url-registry-rancher-com-2Flonghornio-2Flonghorn-instance-manager"
           ]
         }
       ]

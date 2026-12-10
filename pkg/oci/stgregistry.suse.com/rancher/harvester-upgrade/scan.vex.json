@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/harvester-upgrade?repository_url=stgregistry.suse.com%2Francher%2Fharvester-upgrade",
     "tracking": {
-      "current_release_date": "2026-11-30T12:01:37Z",
+      "current_release_date": "2026-12-10T12:42:29Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -28,10 +28,15 @@
           "date": "2026-11-30T12:01:37Z",
           "number": "2",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-10T12:42:29Z",
+          "number": "3",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "3"
     }
   },
   "product_tree": {
@@ -434,6 +439,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/libzck1",
+        "product": {
+          "name": "pkg:rpm/suse/libzck1",
+          "product_id": "pkg-rpm-suse-libzck1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libzck1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/helm",
         "product": {
           "name": "pkg:rpm/suse/helm",
@@ -811,6 +827,15 @@
           "product_id": "pkg-rpm-suse-coreutils-in-pkg-oci-harvester-upgrade-repository-url-stgregistry-suse-com-2Francher-2Fharvester-upgrade"
         },
         "product_reference": "pkg-rpm-suse-coreutils",
+        "relates_to_product_reference": "pkg-oci-harvester-upgrade-repository-url-stgregistry-suse-com-2Francher-2Fharvester-upgrade"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libzck1 as a component of pkg:oci/harvester-upgrade?repository_url=stgregistry.suse.com%2Francher%2Fharvester-upgrade",
+          "product_id": "pkg-rpm-suse-libzck1-in-pkg-oci-harvester-upgrade-repository-url-stgregistry-suse-com-2Francher-2Fharvester-upgrade"
+        },
+        "product_reference": "pkg-rpm-suse-libzck1",
         "relates_to_product_reference": "pkg-oci-harvester-upgrade-repository-url-stgregistry-suse-com-2Francher-2Fharvester-upgrade"
       },
       {
@@ -2693,6 +2718,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libexpat1-in-pkg-oci-harvester-upgrade-repository-url-stgregistry-suse-com-2Francher-2Fharvester-upgrade"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzck1-in-pkg-oci-harvester-upgrade-repository-url-stgregistry-suse-com-2Francher-2Fharvester-upgrade"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:24657-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libzck is an unused libsolv/zypper dependency; no zchunk data is parsed at container runtime. This statement concerns SUSE-SU-2026:24657-1 in pkg:rpm/suse/libzck1 as a subcomponent of pkg:oci/harvester-upgrade?repository_url=stgregistry.suse.com%2Francher%2Fharvester-upgrade. It does not assert the status of pkg:rpm/suse/libzck1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libzck1-in-pkg-oci-harvester-upgrade-repository-url-stgregistry-suse-com-2Francher-2Fharvester-upgrade"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzck1-in-pkg-oci-harvester-upgrade-repository-url-stgregistry-suse-com-2Francher-2Fharvester-upgrade"
           ]
         }
       ]
