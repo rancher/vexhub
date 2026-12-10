@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/kube-ovn?repository_url=registry.rancher.com%2Fkubeovn%2Fkube-ovn",
     "tracking": {
-      "current_release_date": "2026-12-08T16:18:04Z",
+      "current_release_date": "2026-12-10T12:42:29Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -123,10 +123,15 @@
           "date": "2026-12-08T16:18:04Z",
           "number": "21",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-10T12:42:29Z",
+          "number": "22",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "21"
+      "version": "22"
     }
   },
   "product_tree": {
@@ -727,6 +732,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:deb/ubuntu/libdbus-1-3",
+        "product": {
+          "name": "pkg:deb/ubuntu/libdbus-1-3",
+          "product_id": "pkg-deb-ubuntu-libdbus-1-3",
+          "product_identification_helper": {
+            "purl": "pkg:deb/ubuntu/libdbus-1-3"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:deb/ubuntu/libsystemd-shared",
         "product": {
           "name": "pkg:deb/ubuntu/libsystemd-shared",
@@ -799,17 +815,6 @@
           "product_id": "pkg-deb-ubuntu-libzstd1",
           "product_identification_helper": {
             "purl": "pkg:deb/ubuntu/libzstd1"
-          }
-        }
-      },
-      {
-        "category": "product_name",
-        "name": "pkg:deb/ubuntu/libdbus-1-3",
-        "product": {
-          "name": "pkg:deb/ubuntu/libdbus-1-3",
-          "product_id": "pkg-deb-ubuntu-libdbus-1-3",
-          "product_identification_helper": {
-            "purl": "pkg:deb/ubuntu/libdbus-1-3"
           }
         }
       },
@@ -1834,6 +1839,15 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:deb/ubuntu/libdbus-1-3 as a component of pkg:oci/kube-ovn?repository_url=registry.rancher.com%2Fkubeovn%2Fkube-ovn",
+          "product_id": "pkg-deb-ubuntu-libdbus-1-3-in-pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
+        },
+        "product_reference": "pkg-deb-ubuntu-libdbus-1-3",
+        "relates_to_product_reference": "pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:deb/ubuntu/libsystemd-shared as a component of pkg:oci/kube-ovn?repository_url=registry.rancher.com%2Fkubeovn%2Fkube-ovn",
           "product_id": "pkg-deb-ubuntu-libsystemd-shared-in-pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
         },
@@ -1892,15 +1906,6 @@
           "product_id": "pkg-deb-ubuntu-libzstd1-in-pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
         },
         "product_reference": "pkg-deb-ubuntu-libzstd1",
-        "relates_to_product_reference": "pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
-      },
-      {
-        "category": "default_component_of",
-        "full_product_name": {
-          "name": "pkg:deb/ubuntu/libdbus-1-3 as a component of pkg:oci/kube-ovn?repository_url=registry.rancher.com%2Fkubeovn%2Fkube-ovn",
-          "product_id": "pkg-deb-ubuntu-libdbus-1-3-in-pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
-        },
-        "product_reference": "pkg-deb-ubuntu-libdbus-1-3",
         "relates_to_product_reference": "pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
       },
       {
@@ -7031,6 +7036,37 @@
       ]
     },
     {
+      "cve": "CVE-2026-120749",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-deb-ubuntu-libdbus-1-3-in-pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "dbus-daemon is not installed in the image; only the libdbus client library ships. This statement concerns CVE-2026-120749 in pkg:deb/ubuntu/libdbus-1-3 as a subcomponent of pkg:oci/kube-ovn?repository_url=registry.rancher.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libdbus-1-3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libdbus-1-3-in-pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-deb-ubuntu-libdbus-1-3-in-pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-12087",
       "flags": [
         {
@@ -9426,6 +9462,99 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-deb-ubuntu-libexpat1-in-pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-143951",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libdbus-1-3-in-pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No D-Bus system bus or daemon in the image; no process performs libdbus method calls at runtime. This statement concerns CVE-2026-143951 in pkg:deb/ubuntu/libdbus-1-3 as a subcomponent of pkg:oci/kube-ovn?repository_url=registry.rancher.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libdbus-1-3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libdbus-1-3-in-pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-libdbus-1-3-in-pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-143952",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-deb-ubuntu-libdbus-1-3-in-pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "dbus-daemon is not installed in the image; only the libdbus client library ships. This statement concerns CVE-2026-143952 in pkg:deb/ubuntu/libdbus-1-3 as a subcomponent of pkg:oci/kube-ovn?repository_url=registry.rancher.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libdbus-1-3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libdbus-1-3-in-pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-deb-ubuntu-libdbus-1-3-in-pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-145576",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-deb-ubuntu-libsqlite3-0-in-pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libsqlite3 is built without the zipfile extension. This statement concerns CVE-2026-145576 in pkg:deb/ubuntu/libsqlite3-0 as a subcomponent of pkg:oci/kube-ovn?repository_url=registry.rancher.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/libsqlite3-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-libsqlite3-0-in-pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-deb-ubuntu-libsqlite3-0-in-pkg-oci-kube-ovn-repository-url-registry-rancher-com-2Fkubeovn-2Fkube-ovn"
           ]
         }
       ]

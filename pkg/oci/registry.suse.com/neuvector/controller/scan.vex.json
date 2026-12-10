@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/controller?repository_url=registry.suse.com%2Fneuvector%2Fcontroller",
     "tracking": {
-      "current_release_date": "2026-12-01T16:50:33Z",
+      "current_release_date": "2026-12-10T12:42:29Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -43,10 +43,15 @@
           "date": "2026-12-01T16:50:33Z",
           "number": "5",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-10T12:42:29Z",
+          "number": "6",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -226,6 +231,17 @@
             "purl": "pkg:rpm/suse/libtirpc3"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libstdc++6-devel-gcc7",
+        "product": {
+          "name": "pkg:rpm/suse/libstdc++6-devel-gcc7",
+          "product_id": "pkg-rpm-suse-libstdc--6-devel-gcc7",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libstdc++6-devel-gcc7"
+          }
+        }
       }
     ],
     "relationships": [
@@ -371,6 +387,15 @@
           "product_id": "pkg-rpm-suse-libtirpc3-in-pkg-oci-controller-repository-url-registry-suse-com-2Fneuvector-2Fcontroller"
         },
         "product_reference": "pkg-rpm-suse-libtirpc3",
+        "relates_to_product_reference": "pkg-oci-controller-repository-url-registry-suse-com-2Fneuvector-2Fcontroller"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libstdc++6-devel-gcc7 as a component of pkg:oci/controller?repository_url=registry.suse.com%2Fneuvector%2Fcontroller",
+          "product_id": "pkg-rpm-suse-libstdc--6-devel-gcc7-in-pkg-oci-controller-repository-url-registry-suse-com-2Fneuvector-2Fcontroller"
+        },
+        "product_reference": "pkg-rpm-suse-libstdc--6-devel-gcc7",
         "relates_to_product_reference": "pkg-oci-controller-repository-url-registry-suse-com-2Fneuvector-2Fcontroller"
       }
     ]
@@ -1002,6 +1027,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libtirpc3-in-pkg-oci-controller-repository-url-registry-suse-com-2Fneuvector-2Fcontroller"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libstdc--6-devel-gcc7-in-pkg-oci-controller-repository-url-registry-suse-com-2Fneuvector-2Fcontroller"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5646-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Only static gcc7 dev archives under /usr/lib64/gcc; no compiler and no parallel-mode code at runtime. This statement concerns SUSE-SU-2026:5646-1 in pkg:rpm/suse/libstdc++6-devel-gcc7 as a subcomponent of pkg:oci/controller?repository_url=registry.suse.com%2Fneuvector%2Fcontroller. It does not assert the status of pkg:rpm/suse/libstdc++6-devel-gcc7 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libstdc--6-devel-gcc7-in-pkg-oci-controller-repository-url-registry-suse-com-2Fneuvector-2Fcontroller"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libstdc--6-devel-gcc7-in-pkg-oci-controller-repository-url-registry-suse-com-2Fneuvector-2Fcontroller"
           ]
         }
       ]

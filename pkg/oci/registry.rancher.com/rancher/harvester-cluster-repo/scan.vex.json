@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/harvester-cluster-repo?repository_url=registry.rancher.com%2Francher%2Fharvester-cluster-repo",
     "tracking": {
-      "current_release_date": "2026-11-20T22:07:06Z",
+      "current_release_date": "2026-12-10T12:42:29Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -43,10 +43,15 @@
           "date": "2026-11-20T22:07:06Z",
           "number": "5",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-10T12:42:29Z",
+          "number": "6",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -523,6 +528,17 @@
             "purl": "pkg:rpm/suse/coreutils"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libzck1",
+        "product": {
+          "name": "pkg:rpm/suse/libzck1",
+          "product_id": "pkg-rpm-suse-libzck1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libzck1"
+          }
+        }
       }
     ],
     "relationships": [
@@ -929,6 +945,15 @@
           "product_id": "pkg-rpm-suse-coreutils-in-pkg-oci-harvester-cluster-repo-repository-url-registry-rancher-com-2Francher-2Fharvester-cluster-repo"
         },
         "product_reference": "pkg-rpm-suse-coreutils",
+        "relates_to_product_reference": "pkg-oci-harvester-cluster-repo-repository-url-registry-rancher-com-2Francher-2Fharvester-cluster-repo"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libzck1 as a component of pkg:oci/harvester-cluster-repo?repository_url=registry.rancher.com%2Francher%2Fharvester-cluster-repo",
+          "product_id": "pkg-rpm-suse-libzck1-in-pkg-oci-harvester-cluster-repo-repository-url-registry-rancher-com-2Francher-2Fharvester-cluster-repo"
+        },
+        "product_reference": "pkg-rpm-suse-libzck1",
         "relates_to_product_reference": "pkg-oci-harvester-cluster-repo-repository-url-registry-rancher-com-2Francher-2Fharvester-cluster-repo"
       }
     ]
@@ -3630,6 +3655,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libexpat1-in-pkg-oci-harvester-cluster-repo-repository-url-registry-rancher-com-2Francher-2Fharvester-cluster-repo"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzck1-in-pkg-oci-harvester-cluster-repo-repository-url-registry-rancher-com-2Francher-2Fharvester-cluster-repo"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:24657-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libzck is an unused libsolv/zypper dependency; no zchunk data is parsed at container runtime. This statement concerns SUSE-SU-2026:24657-1 in pkg:rpm/suse/libzck1 as a subcomponent of pkg:oci/harvester-cluster-repo?repository_url=registry.rancher.com%2Francher%2Fharvester-cluster-repo. It does not assert the status of pkg:rpm/suse/libzck1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libzck1-in-pkg-oci-harvester-cluster-repo-repository-url-registry-rancher-com-2Francher-2Fharvester-cluster-repo"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzck1-in-pkg-oci-harvester-cluster-repo-repository-url-registry-rancher-com-2Francher-2Fharvester-cluster-repo"
           ]
         }
       ]

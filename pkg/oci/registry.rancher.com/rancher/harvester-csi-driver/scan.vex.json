@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/harvester-csi-driver?repository_url=registry.rancher.com%2Francher%2Fharvester-csi-driver",
     "tracking": {
-      "current_release_date": "2026-11-21T13:22:17Z",
+      "current_release_date": "2026-12-10T12:42:29Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -48,10 +48,15 @@
           "date": "2026-11-21T13:22:17Z",
           "number": "6",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-10T12:42:29Z",
+          "number": "7",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -740,6 +745,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/python3-base",
+        "product": {
+          "name": "pkg:rpm/suse/python3-base",
+          "product_id": "pkg-rpm-suse-python3-base",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/python3-base"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/rpm-ndb",
         "product": {
           "name": "pkg:rpm/suse/rpm-ndb",
@@ -1414,6 +1430,33 @@
           "product_id": "pkg-rpm-suse-libexpat1-in-pkg-oci-harvester-csi-driver-repository-url-registry-rancher-com-2Francher-2Fharvester-csi-driver"
         },
         "product_reference": "pkg-rpm-suse-libexpat1",
+        "relates_to_product_reference": "pkg-oci-harvester-csi-driver-repository-url-registry-rancher-com-2Francher-2Fharvester-csi-driver"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libpython3_13-1_0 as a component of pkg:oci/harvester-csi-driver?repository_url=registry.rancher.com%2Francher%2Fharvester-csi-driver",
+          "product_id": "pkg-rpm-suse-libpython3-13-1-0-in-pkg-oci-harvester-csi-driver-repository-url-registry-rancher-com-2Francher-2Fharvester-csi-driver"
+        },
+        "product_reference": "pkg-rpm-suse-libpython3-13-1-0",
+        "relates_to_product_reference": "pkg-oci-harvester-csi-driver-repository-url-registry-rancher-com-2Francher-2Fharvester-csi-driver"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/python3-base as a component of pkg:oci/harvester-csi-driver?repository_url=registry.rancher.com%2Francher%2Fharvester-csi-driver",
+          "product_id": "pkg-rpm-suse-python3-base-in-pkg-oci-harvester-csi-driver-repository-url-registry-rancher-com-2Francher-2Fharvester-csi-driver"
+        },
+        "product_reference": "pkg-rpm-suse-python3-base",
+        "relates_to_product_reference": "pkg-oci-harvester-csi-driver-repository-url-registry-rancher-com-2Francher-2Fharvester-csi-driver"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/python313-base as a component of pkg:oci/harvester-csi-driver?repository_url=registry.rancher.com%2Francher%2Fharvester-csi-driver",
+          "product_id": "pkg-rpm-suse-python313-base-in-pkg-oci-harvester-csi-driver-repository-url-registry-rancher-com-2Francher-2Fharvester-csi-driver"
+        },
+        "product_reference": "pkg-rpm-suse-python313-base",
         "relates_to_product_reference": "pkg-oci-harvester-csi-driver-repository-url-registry-rancher-com-2Francher-2Fharvester-csi-driver"
       },
       {
@@ -6482,6 +6525,78 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libexpat1-in-pkg-oci-harvester-csi-driver-repository-url-registry-rancher-com-2Francher-2Fharvester-csi-driver"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libpython3-13-1-0-in-pkg-oci-harvester-csi-driver-repository-url-registry-rancher-com-2Francher-2Fharvester-csi-driver"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-python3-base-in-pkg-oci-harvester-csi-driver-repository-url-registry-rancher-com-2Francher-2Fharvester-csi-driver"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-python313-base-in-pkg-oci-harvester-csi-driver-repository-url-registry-rancher-com-2Francher-2Fharvester-csi-driver"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25114-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Python is an unused base-image dependency; entrypoint is a static Go binary that never runs python3. This statement concerns SUSE-SU-2026:25114-1 in pkg:rpm/suse/libpython3_13-1_0 as a subcomponent of pkg:oci/harvester-csi-driver?repository_url=registry.rancher.com%2Francher%2Fharvester-csi-driver. It does not assert the status of pkg:rpm/suse/libpython3_13-1_0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Python is an unused base-image dependency; entrypoint is a static Go binary that never runs python3. This statement concerns SUSE-SU-2026:25114-1 in pkg:rpm/suse/python3-base as a subcomponent of pkg:oci/harvester-csi-driver?repository_url=registry.rancher.com%2Francher%2Fharvester-csi-driver. It does not assert the status of pkg:rpm/suse/python3-base when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Python is an unused base-image dependency; entrypoint is a static Go binary that never runs python3. This statement concerns SUSE-SU-2026:25114-1 in pkg:rpm/suse/python313-base as a subcomponent of pkg:oci/harvester-csi-driver?repository_url=registry.rancher.com%2Francher%2Fharvester-csi-driver. It does not assert the status of pkg:rpm/suse/python313-base when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libpython3-13-1-0-in-pkg-oci-harvester-csi-driver-repository-url-registry-rancher-com-2Francher-2Fharvester-csi-driver",
+          "pkg-rpm-suse-python3-base-in-pkg-oci-harvester-csi-driver-repository-url-registry-rancher-com-2Francher-2Fharvester-csi-driver",
+          "pkg-rpm-suse-python313-base-in-pkg-oci-harvester-csi-driver-repository-url-registry-rancher-com-2Francher-2Fharvester-csi-driver"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libpython3-13-1-0-in-pkg-oci-harvester-csi-driver-repository-url-registry-rancher-com-2Francher-2Fharvester-csi-driver"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-python3-base-in-pkg-oci-harvester-csi-driver-repository-url-registry-rancher-com-2Francher-2Fharvester-csi-driver"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-python313-base-in-pkg-oci-harvester-csi-driver-repository-url-registry-rancher-com-2Francher-2Fharvester-csi-driver"
           ]
         }
       ]
