@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/updater?repository_url=registry.suse.com%2Fneuvector%2Fupdater",
     "tracking": {
-      "current_release_date": "2026-12-01T16:50:33Z",
+      "current_release_date": "2026-12-12T01:48:06Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -43,10 +43,15 @@
           "date": "2026-12-01T16:50:33Z",
           "number": "5",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-12T01:48:06Z",
+          "number": "6",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -149,6 +154,17 @@
             "purl": "pkg:rpm/suse/libpcre2-8-0"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libgcc_s1",
+        "product": {
+          "name": "pkg:rpm/suse/libgcc_s1",
+          "product_id": "pkg-rpm-suse-libgcc-s1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libgcc_s1"
+          }
+        }
       }
     ],
     "relationships": [
@@ -222,6 +238,15 @@
           "product_id": "pkg-rpm-suse-krb5-in-pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
         },
         "product_reference": "pkg-rpm-suse-krb5",
+        "relates_to_product_reference": "pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libgcc_s1 as a component of pkg:oci/updater?repository_url=registry.suse.com%2Fneuvector%2Fupdater",
+          "product_id": "pkg-rpm-suse-libgcc-s1-in-pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
+        },
+        "product_reference": "pkg-rpm-suse-libgcc-s1",
         "relates_to_product_reference": "pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
       }
     ]
@@ -475,6 +500,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-krb5-in-pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libgcc-s1-in-pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5694-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "All CVEs in this gcc update are in libstdc++ only; this runtime library ships no vulnerable code. This statement concerns SUSE-SU-2026:5694-1 in pkg:rpm/suse/libgcc_s1 as a subcomponent of pkg:oci/updater?repository_url=registry.suse.com%2Fneuvector%2Fupdater. It does not assert the status of pkg:rpm/suse/libgcc_s1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libgcc-s1-in-pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libgcc-s1-in-pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
           ]
         }
       ]

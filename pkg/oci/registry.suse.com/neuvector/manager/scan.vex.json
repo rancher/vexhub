@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/manager?repository_url=registry.suse.com%2Fneuvector%2Fmanager",
     "tracking": {
-      "current_release_date": "2026-12-01T16:50:33Z",
+      "current_release_date": "2026-12-12T01:48:06Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -38,10 +38,15 @@
           "date": "2026-12-01T16:50:33Z",
           "number": "4",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-12T01:48:06Z",
+          "number": "5",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -166,6 +171,17 @@
             "purl": "pkg:rpm/suse/libtirpc3"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libgcc_s1",
+        "product": {
+          "name": "pkg:rpm/suse/libgcc_s1",
+          "product_id": "pkg-rpm-suse-libgcc-s1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libgcc_s1"
+          }
+        }
       }
     ],
     "relationships": [
@@ -284,6 +300,24 @@
           "product_id": "pkg-rpm-suse-libtirpc3-in-pkg-oci-manager-repository-url-registry-suse-com-2Fneuvector-2Fmanager"
         },
         "product_reference": "pkg-rpm-suse-libtirpc3",
+        "relates_to_product_reference": "pkg-oci-manager-repository-url-registry-suse-com-2Fneuvector-2Fmanager"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libsystemd0 as a component of pkg:oci/manager?repository_url=registry.suse.com%2Fneuvector%2Fmanager",
+          "product_id": "pkg-rpm-suse-libsystemd0-in-pkg-oci-manager-repository-url-registry-suse-com-2Fneuvector-2Fmanager"
+        },
+        "product_reference": "pkg-rpm-suse-libsystemd0",
+        "relates_to_product_reference": "pkg-oci-manager-repository-url-registry-suse-com-2Fneuvector-2Fmanager"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libgcc_s1 as a component of pkg:oci/manager?repository_url=registry.suse.com%2Fneuvector%2Fmanager",
+          "product_id": "pkg-rpm-suse-libgcc-s1-in-pkg-oci-manager-repository-url-registry-suse-com-2Fneuvector-2Fmanager"
+        },
+        "product_reference": "pkg-rpm-suse-libgcc-s1",
         "relates_to_product_reference": "pkg-oci-manager-repository-url-registry-suse-com-2Fneuvector-2Fmanager"
       }
     ]
@@ -681,6 +715,78 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libtirpc3-in-pkg-oci-manager-repository-url-registry-suse-com-2Fneuvector-2Fmanager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libsystemd0-in-pkg-oci-manager-repository-url-registry-suse-com-2Fneuvector-2Fmanager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5690-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "CVE-2026-15059 is in the systemd manager seccomp sandbox; libudev1/libsystemd0 lack that code. This statement concerns SUSE-SU-2026:5690-1 in pkg:rpm/suse/libsystemd0 as a subcomponent of pkg:oci/manager?repository_url=registry.suse.com%2Fneuvector%2Fmanager. It does not assert the status of pkg:rpm/suse/libsystemd0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libsystemd0-in-pkg-oci-manager-repository-url-registry-suse-com-2Fneuvector-2Fmanager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libsystemd0-in-pkg-oci-manager-repository-url-registry-suse-com-2Fneuvector-2Fmanager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libgcc-s1-in-pkg-oci-manager-repository-url-registry-suse-com-2Fneuvector-2Fmanager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5694-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "All CVEs in this gcc update are in libstdc++ only; this runtime library ships no vulnerable code. This statement concerns SUSE-SU-2026:5694-1 in pkg:rpm/suse/libgcc_s1 as a subcomponent of pkg:oci/manager?repository_url=registry.suse.com%2Fneuvector%2Fmanager. It does not assert the status of pkg:rpm/suse/libgcc_s1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libgcc-s1-in-pkg-oci-manager-repository-url-registry-suse-com-2Fneuvector-2Fmanager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libgcc-s1-in-pkg-oci-manager-repository-url-registry-suse-com-2Fneuvector-2Fmanager"
           ]
         }
       ]

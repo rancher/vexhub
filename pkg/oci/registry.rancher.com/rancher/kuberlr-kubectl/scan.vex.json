@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/kuberlr-kubectl?repository_url=registry.rancher.com%2Francher%2Fkuberlr-kubectl",
     "tracking": {
-      "current_release_date": "2026-12-01T01:28:24Z",
+      "current_release_date": "2026-12-12T01:48:06Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -53,10 +53,15 @@
           "date": "2026-12-01T01:28:24Z",
           "number": "7",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-12T01:48:06Z",
+          "number": "8",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "7"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -137,6 +142,17 @@
             "purl": "pkg:rpm/suse/libpcre2-8-0"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libgcc_s1",
+        "product": {
+          "name": "pkg:rpm/suse/libgcc_s1",
+          "product_id": "pkg-rpm-suse-libgcc-s1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libgcc_s1"
+          }
+        }
       }
     ],
     "relationships": [
@@ -211,6 +227,15 @@
         },
         "product_reference": "pkg-rpm-suse-libpcre2-8-0",
         "relates_to_product_reference": "pkg-oci-kuberlr-kubectl-repository-url-registry-rancher-com-rancher-kuberlr-kubectl"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libgcc_s1 as a component of pkg:oci/kuberlr-kubectl?repository_url=registry.rancher.com%2Francher%2Fkuberlr-kubectl",
+          "product_id": "pkg-rpm-suse-libgcc-s1-in-pkg-oci-kuberlr-kubectl-repository-url-registry-rancher-com-2Francher-2Fkuberlr-kubectl"
+        },
+        "product_reference": "pkg-rpm-suse-libgcc-s1",
+        "relates_to_product_reference": "pkg-oci-kuberlr-kubectl-repository-url-registry-rancher-com-2Francher-2Fkuberlr-kubectl"
       }
     ]
   },
@@ -1399,6 +1424,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-kuberlr-kubectl-repository-url-registry-rancher-com-2Francher-2Fkuberlr-kubectl"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libgcc-s1-in-pkg-oci-kuberlr-kubectl-repository-url-registry-rancher-com-2Francher-2Fkuberlr-kubectl"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5694-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "All CVEs in this gcc update are in libstdc++ only; this runtime library ships no vulnerable code. This statement concerns SUSE-SU-2026:5694-1 in pkg:rpm/suse/libgcc_s1 as a subcomponent of pkg:oci/kuberlr-kubectl?repository_url=registry.rancher.com%2Francher%2Fkuberlr-kubectl. It does not assert the status of pkg:rpm/suse/libgcc_s1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libgcc-s1-in-pkg-oci-kuberlr-kubectl-repository-url-registry-rancher-com-2Francher-2Fkuberlr-kubectl"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libgcc-s1-in-pkg-oci-kuberlr-kubectl-repository-url-registry-rancher-com-2Francher-2Fkuberlr-kubectl"
           ]
         }
       ]

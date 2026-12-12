@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:golang/go.etcd.io/etcd/cache/v3",
     "tracking": {
-      "current_release_date": "2026-12-11T07:06:10Z",
+      "current_release_date": "2026-12-12T06:46:14Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -48,10 +48,15 @@
           "date": "2026-12-11T07:06:10Z",
           "number": "6",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-12T06:46:14Z",
+          "number": "7",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -295,6 +300,17 @@
           "product_id": "pkg-golang-google-golang-org-grpc-v1-82-1",
           "product_identification_helper": {
             "purl": "pkg:golang/google.golang.org/grpc@v1.82.1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:golang/golang.org%2Fx%2Fnet@v0.62.0",
+        "product": {
+          "name": "pkg:golang/golang.org%2Fx%2Fnet@v0.62.0",
+          "product_id": "pkg-golang-golang-org-2Fx-2Fnet-v0-62-0",
+          "product_identification_helper": {
+            "purl": "pkg:golang/golang.org%2Fx%2Fnet@v0.62.0"
           }
         }
       },
@@ -768,6 +784,15 @@
         },
         "product_reference": "pkg-golang-google-golang-org-grpc-v1-82-1",
         "relates_to_product_reference": "pkg-golang-go-etcd-io-etcd-cache-v3-v3-7-1-k3s3"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:golang/golang.org%2Fx%2Fnet@v0.62.0 as a component of pkg:golang/go.etcd.io/etcd/cache/v3",
+          "product_id": "pkg-golang-golang-org-2Fx-2Fnet-v0-62-0-in-pkg-golang-go-etcd-io-etcd-cache-v3"
+        },
+        "product_reference": "pkg-golang-golang-org-2Fx-2Fnet-v0-62-0",
+        "relates_to_product_reference": "pkg-golang-go-etcd-io-etcd-cache-v3"
       },
       {
         "category": "default_component_of",
@@ -4412,6 +4437,12 @@
           "product_ids": [
             "pkg-golang-golang-org-2Fx-2Fnet-v0-55-0-in-pkg-golang-go-etcd-io-etcd-cache-v3"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-golang-org-2Fx-2Fnet-v0-62-0-in-pkg-golang-go-etcd-io-etcd-cache-v3"
+          ]
         }
       ],
       "ids": [
@@ -4424,11 +4455,16 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97044 in pkg:golang/golang.org%2Fx%2Fnet@v0.55.0 as a subcomponent of pkg:golang/go.etcd.io/etcd/cache/v3. It does not assert the status of pkg:golang/golang.org%2Fx%2Fnet@v0.55.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97044 in pkg:golang/golang.org%2Fx%2Fnet@v0.62.0 as a subcomponent of pkg:golang/go.etcd.io/etcd/cache/v3. It does not assert the status of pkg:golang/golang.org%2Fx%2Fnet@v0.62.0 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
-          "pkg-golang-golang-org-2Fx-2Fnet-v0-55-0-in-pkg-golang-go-etcd-io-etcd-cache-v3"
+          "pkg-golang-golang-org-2Fx-2Fnet-v0-55-0-in-pkg-golang-go-etcd-io-etcd-cache-v3",
+          "pkg-golang-golang-org-2Fx-2Fnet-v0-62-0-in-pkg-golang-go-etcd-io-etcd-cache-v3"
         ]
       },
       "threats": [
@@ -4437,6 +4473,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-golang-org-2Fx-2Fnet-v0-55-0-in-pkg-golang-go-etcd-io-etcd-cache-v3"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-golang-org-2Fx-2Fnet-v0-62-0-in-pkg-golang-go-etcd-io-etcd-cache-v3"
           ]
         }
       ]

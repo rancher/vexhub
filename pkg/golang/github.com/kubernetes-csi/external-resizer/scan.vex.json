@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:golang/github.com/kubernetes-csi/external-resizer",
     "tracking": {
-      "current_release_date": "2026-12-11T07:06:10Z",
+      "current_release_date": "2026-12-12T06:46:14Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -53,10 +53,15 @@
           "date": "2026-12-11T07:06:10Z",
           "number": "7",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-12T06:46:14Z",
+          "number": "8",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "7"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -272,6 +277,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:golang/stdlib@v1.24.2",
+        "product": {
+          "name": "pkg:golang/stdlib@v1.24.2",
+          "product_id": "pkg-golang-stdlib-v1-24-2",
+          "product_identification_helper": {
+            "purl": "pkg:golang/stdlib@v1.24.2"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:golang/stdlib@v1.24.3",
         "product": {
           "name": "pkg:golang/stdlib@v1.24.3",
@@ -443,6 +459,17 @@
           "product_id": "pkg-golang-go-opentelemetry-io-2Fotel-v1-28-0",
           "product_identification_helper": {
             "purl": "pkg:golang/go.opentelemetry.io%2Fotel@v1.28.0"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:golang/go.opentelemetry.io%2Fotel@v1.33.0",
+        "product": {
+          "name": "pkg:golang/go.opentelemetry.io%2Fotel@v1.33.0",
+          "product_id": "pkg-golang-go-opentelemetry-io-2Fotel-v1-33-0",
+          "product_identification_helper": {
+            "purl": "pkg:golang/go.opentelemetry.io%2Fotel@v1.33.0"
           }
         }
       },
@@ -987,6 +1014,15 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:golang/stdlib@v1.24.2 as a component of pkg:golang/github.com/kubernetes-csi/external-resizer",
+          "product_id": "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+        },
+        "product_reference": "pkg-golang-stdlib-v1-24-2",
+        "relates_to_product_reference": "pkg-golang-github-com-kubernetes-csi-external-resizer"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:golang/stdlib@v1.24.3 as a component of pkg:golang/github.com/kubernetes-csi/external-resizer",
           "product_id": "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
         },
@@ -1162,6 +1198,15 @@
           "product_id": "pkg-golang-go-opentelemetry-io-2Fotel-v1-28-0-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
         },
         "product_reference": "pkg-golang-go-opentelemetry-io-2Fotel-v1-28-0",
+        "relates_to_product_reference": "pkg-golang-github-com-kubernetes-csi-external-resizer"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:golang/go.opentelemetry.io%2Fotel@v1.33.0 as a component of pkg:golang/github.com/kubernetes-csi/external-resizer",
+          "product_id": "pkg-golang-go-opentelemetry-io-2Fotel-v1-33-0-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+        },
+        "product_reference": "pkg-golang-go-opentelemetry-io-2Fotel-v1-33-0",
         "relates_to_product_reference": "pkg-golang-github-com-kubernetes-csi-external-resizer"
       },
       {
@@ -2418,6 +2463,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-23-1-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
         }
       ],
       "ids": [
@@ -2438,13 +2489,18 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2025-22873 in pkg:golang/stdlib@v1.23.1 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.23.1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2025-22873 in pkg:golang/stdlib@v1.24.2 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.2 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-golang-stdlib-v1-21-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-22-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
-          "pkg-golang-stdlib-v1-23-1-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          "pkg-golang-stdlib-v1-23-1-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
+          "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
         ]
       },
       "threats": [
@@ -2468,6 +2524,13 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-23-1-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
         }
       ]
     },
@@ -2490,6 +2553,12 @@
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-23-1-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
         {
@@ -2544,6 +2613,10 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2025-47907 in pkg:golang/stdlib@v1.24.2 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.2 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2025-47907 in pkg:golang/stdlib@v1.24.3 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.3 when used independently or in other products."
         },
         {
@@ -2568,6 +2641,7 @@
           "pkg-golang-stdlib-v1-21-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-22-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-23-1-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
+          "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-4-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer-v1-14-0-20251030",
@@ -2595,6 +2669,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-23-1-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
         {
@@ -3120,6 +3201,12 @@
         {
           "label": "vulnerable_code_not_present",
           "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
             "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
@@ -3187,6 +3274,10 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2025-58183 in pkg:golang/stdlib@v1.24.2 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.2 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2025-58183 in pkg:golang/stdlib@v1.24.3 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.3 when used independently or in other products."
         },
         {
@@ -3223,6 +3314,7 @@
           "pkg-golang-stdlib-v1-21-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-22-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-23-1-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
+          "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-4-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-6-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
@@ -3253,6 +3345,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-23-1-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
         {
@@ -3663,6 +3762,12 @@
         {
           "label": "vulnerable_code_not_present",
           "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
             "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
@@ -3730,6 +3835,10 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2025-61725 in pkg:golang/stdlib@v1.24.2 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.2 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2025-61725 in pkg:golang/stdlib@v1.24.3 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.3 when used independently or in other products."
         },
         {
@@ -3766,6 +3875,7 @@
           "pkg-golang-stdlib-v1-21-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-22-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-23-1-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
+          "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-4-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-6-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
@@ -3796,6 +3906,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-23-1-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
         {
@@ -3886,6 +4003,12 @@
         {
           "label": "vulnerable_code_not_present",
           "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
             "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
@@ -3951,6 +4074,10 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2025-61728 in pkg:golang/stdlib@v1.24.2 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.2 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2025-61728 in pkg:golang/stdlib@v1.24.3 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.3 when used independently or in other products."
         },
         {
@@ -3984,6 +4111,7 @@
           "pkg-golang-stdlib-v1-22-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-23-1-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-11-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
+          "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-4-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-6-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
@@ -4020,6 +4148,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-24-11-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
         {
@@ -4091,6 +4226,12 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-golang-go-opentelemetry-io-2Fotel-v1-33-0-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-golang-go-opentelemetry-io-2Fotel-v1-35-0-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
@@ -4128,6 +4269,10 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-128086 in pkg:golang/go.opentelemetry.io%2Fotel@v1.33.0 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/go.opentelemetry.io%2Fotel@v1.33.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-128086 in pkg:golang/go.opentelemetry.io%2Fotel@v1.35.0 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/go.opentelemetry.io%2Fotel@v1.35.0 when used independently or in other products."
         },
         {
@@ -4143,6 +4288,7 @@
         "known_not_affected": [
           "pkg-golang-go-opentelemetry-io-2Fotel-v1-19-0-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-go-opentelemetry-io-2Fotel-v1-28-0-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
+          "pkg-golang-go-opentelemetry-io-2Fotel-v1-33-0-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-go-opentelemetry-io-2Fotel-v1-35-0-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-go-opentelemetry-io-2Fotel-v1-44-0-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-go-opentelemetry-io-2Fotel-v1-44-0-in-pkg-golang-github-com-kubernetes-csi-external-resizer-v2-0-0"
@@ -4161,6 +4307,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-go-opentelemetry-io-2Fotel-v1-28-0-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-go-opentelemetry-io-2Fotel-v1-33-0-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
         {
@@ -4932,6 +5085,12 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-golang-stdlib-v1-24-6-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         }
@@ -4953,6 +5112,10 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-27139 in pkg:golang/stdlib@v1.24.2 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.2 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-27139 in pkg:golang/stdlib@v1.24.6 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.6 when used independently or in other products."
         }
       ],
@@ -4960,6 +5123,7 @@
         "known_not_affected": [
           "pkg-golang-stdlib-v1-21-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-22-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
+          "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-6-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
         ]
       },
@@ -4976,6 +5140,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-22-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
         {
@@ -5079,6 +5250,12 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
@@ -5138,6 +5315,10 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-32282 in pkg:golang/stdlib@v1.24.2 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.2 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-32282 in pkg:golang/stdlib@v1.24.3 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.3 when used independently or in other products."
         },
         {
@@ -5167,6 +5348,7 @@
           "pkg-golang-stdlib-v1-22-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-23-1-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-11-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
+          "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-4-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-6-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
@@ -5202,6 +5384,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-24-11-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
         {
@@ -5278,6 +5467,12 @@
         {
           "label": "vulnerable_code_not_present",
           "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
             "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
@@ -5337,6 +5532,10 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-32288 in pkg:golang/stdlib@v1.24.2 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.2 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-32288 in pkg:golang/stdlib@v1.24.3 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.3 when used independently or in other products."
         },
         {
@@ -5366,6 +5565,7 @@
           "pkg-golang-stdlib-v1-22-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-23-1-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-11-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
+          "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-4-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-6-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
@@ -5401,6 +5601,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-24-11-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
         {
@@ -5609,6 +5816,12 @@
         {
           "label": "vulnerable_code_not_present",
           "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
             "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
@@ -5656,6 +5869,10 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-39820 in pkg:golang/stdlib@v1.24.2 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.2 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-39820 in pkg:golang/stdlib@v1.24.3 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.3 when used independently or in other products."
         },
         {
@@ -5677,6 +5894,7 @@
           "pkg-golang-stdlib-v1-22-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-23-1-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-11-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
+          "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-4-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-25-9-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
@@ -5710,6 +5928,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-24-11-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
         {
@@ -5766,6 +5991,12 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
@@ -5803,6 +6034,10 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-39822 in pkg:golang/stdlib@v1.24.2 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.2 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-39822 in pkg:golang/stdlib@v1.24.3 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.3 when used independently or in other products."
         },
         {
@@ -5819,6 +6054,7 @@
           "pkg-golang-stdlib-v1-21-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-22-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-11-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
+          "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-6-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer-v1-14-0-20260429"
@@ -5844,6 +6080,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-24-11-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
         {
@@ -5954,6 +6197,12 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
@@ -6007,6 +6256,10 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-39825 in pkg:golang/stdlib@v1.24.2 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.2 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-39825 in pkg:golang/stdlib@v1.24.3 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.3 when used independently or in other products."
         },
         {
@@ -6032,6 +6285,7 @@
           "pkg-golang-stdlib-v1-22-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-23-1-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-11-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
+          "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-4-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-6-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
@@ -6066,6 +6320,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-24-11-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
         {
@@ -6630,6 +6891,12 @@
         {
           "label": "vulnerable_code_not_present",
           "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
             "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
@@ -6677,6 +6944,10 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-42499 in pkg:golang/stdlib@v1.24.2 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.2 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-42499 in pkg:golang/stdlib@v1.24.3 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.3 when used independently or in other products."
         },
         {
@@ -6698,6 +6969,7 @@
           "pkg-golang-stdlib-v1-22-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-23-1-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-11-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
+          "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-3-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-4-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-25-9-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
@@ -6731,6 +7003,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-24-11-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
         {
@@ -8195,6 +8474,12 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-golang-stdlib-v1-24-6-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         }
@@ -8220,6 +8505,10 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-78667 in pkg:golang/stdlib@v1.24.2 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.2 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-78667 in pkg:golang/stdlib@v1.24.6 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-resizer. It does not assert the status of pkg:golang/stdlib@v1.24.6 when used independently or in other products."
         }
       ],
@@ -8228,6 +8517,7 @@
           "pkg-golang-stdlib-v1-21-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-22-5-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-11-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
+          "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer",
           "pkg-golang-stdlib-v1-24-6-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
         ]
       },
@@ -8251,6 +8541,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-24-11-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-24-2-in-pkg-golang-github-com-kubernetes-csi-external-resizer"
           ]
         },
         {
