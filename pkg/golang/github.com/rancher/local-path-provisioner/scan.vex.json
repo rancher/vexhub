@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:golang/github.com/rancher/local-path-provisioner",
     "tracking": {
-      "current_release_date": "2026-12-11T07:06:10Z",
+      "current_release_date": "2026-12-12T06:46:14Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -33,10 +33,15 @@
           "date": "2026-12-11T07:06:10Z",
           "number": "3",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-12T06:46:14Z",
+          "number": "4",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -478,6 +483,39 @@
           "product_id": "pkg-golang-golang-org-2Fx-2Fnet-v0-56-0",
           "product_identification_helper": {
             "purl": "pkg:golang/golang.org%2Fx%2Fnet@v0.56.0"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:golang/stdlib@v1.27.4",
+        "product": {
+          "name": "pkg:golang/stdlib@v1.27.4",
+          "product_id": "pkg-golang-stdlib-v1-27-4",
+          "product_identification_helper": {
+            "purl": "pkg:golang/stdlib@v1.27.4"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:golang/github.com/rancher/local-path-provisioner@v0.0.38",
+        "product": {
+          "name": "pkg:golang/github.com/rancher/local-path-provisioner@v0.0.38",
+          "product_id": "pkg-golang-github-com-rancher-local-path-provisioner-v0-0-38",
+          "product_identification_helper": {
+            "purl": "pkg:golang/github.com/rancher/local-path-provisioner@v0.0.38"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:golang/github.com/rancher/local-path-provisioner@v0.0.38-rc1",
+        "product": {
+          "name": "pkg:golang/github.com/rancher/local-path-provisioner@v0.0.38-rc1",
+          "product_id": "pkg-golang-github-com-rancher-local-path-provisioner-v0-0-38-rc1",
+          "product_identification_helper": {
+            "purl": "pkg:golang/github.com/rancher/local-path-provisioner@v0.0.38-rc1"
           }
         }
       }
@@ -1220,6 +1258,33 @@
         },
         "product_reference": "pkg-golang-golang-org-2Fx-2Fnet-v0-56-0",
         "relates_to_product_reference": "pkg-golang-github-com-rancher-local-path-provisioner-v0-0-37-rc2"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:golang/stdlib@v1.27.4 as a component of pkg:golang/github.com/rancher/local-path-provisioner",
+          "product_id": "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner"
+        },
+        "product_reference": "pkg-golang-stdlib-v1-27-4",
+        "relates_to_product_reference": "pkg-golang-github-com-rancher-local-path-provisioner"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:golang/stdlib@v1.27.4 as a component of pkg:golang/github.com/rancher/local-path-provisioner@v0.0.38",
+          "product_id": "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-38"
+        },
+        "product_reference": "pkg-golang-stdlib-v1-27-4",
+        "relates_to_product_reference": "pkg-golang-github-com-rancher-local-path-provisioner-v0-0-38"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:golang/stdlib@v1.27.4 as a component of pkg:golang/github.com/rancher/local-path-provisioner@v0.0.38-rc1",
+          "product_id": "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-38-rc1"
+        },
+        "product_reference": "pkg-golang-stdlib-v1-27-4",
+        "relates_to_product_reference": "pkg-golang-github-com-rancher-local-path-provisioner-v0-0-38-rc1"
       }
     ]
   },
@@ -10905,6 +10970,12 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-golang-stdlib-v1-26-3-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-36"
           ]
         },
@@ -10918,6 +10989,18 @@
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-5-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-37"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-38"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-38-rc1"
           ]
         }
       ],
@@ -10938,6 +11021,10 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97048 in pkg:golang/stdlib@v1.27.4 as a subcomponent of pkg:golang/github.com/rancher/local-path-provisioner. It does not assert the status of pkg:golang/stdlib@v1.27.4 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97048 in pkg:golang/stdlib@v1.26.3 as a subcomponent of pkg:golang/github.com/rancher/local-path-provisioner@v0.0.36. It does not assert the status of pkg:golang/stdlib@v1.26.3 when used independently or in other products."
         },
         {
@@ -10947,15 +11034,26 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97048 in pkg:golang/stdlib@v1.26.5 as a subcomponent of pkg:golang/github.com/rancher/local-path-provisioner@v0.0.37. It does not assert the status of pkg:golang/stdlib@v1.26.5 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97048 in pkg:golang/stdlib@v1.27.4 as a subcomponent of pkg:golang/github.com/rancher/local-path-provisioner@v0.0.38. It does not assert the status of pkg:golang/stdlib@v1.27.4 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97048 in pkg:golang/stdlib@v1.27.4 as a subcomponent of pkg:golang/github.com/rancher/local-path-provisioner@v0.0.38-rc1. It does not assert the status of pkg:golang/stdlib@v1.27.4 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-golang-stdlib-v1-26-3-in-pkg-golang-github-com-rancher-local-path-provisioner",
           "pkg-golang-stdlib-v1-26-5-in-pkg-golang-github-com-rancher-local-path-provisioner",
+          "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner",
           "pkg-golang-stdlib-v1-26-3-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-36",
           "pkg-golang-stdlib-v1-26-3-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-36-rc1",
-          "pkg-golang-stdlib-v1-26-5-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-37"
+          "pkg-golang-stdlib-v1-26-5-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-37",
+          "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-38",
+          "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-38-rc1"
         ]
       },
       "threats": [
@@ -10977,6 +11075,13 @@
           "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-golang-stdlib-v1-26-3-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-36"
           ]
         },
@@ -10992,6 +11097,20 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-5-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-37"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-38"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-38-rc1"
           ]
         }
       ]
@@ -11014,6 +11133,12 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-golang-stdlib-v1-26-3-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-36"
           ]
         },
@@ -11027,6 +11152,18 @@
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-5-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-37"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-38"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-38-rc1"
           ]
         }
       ],
@@ -11047,6 +11184,10 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97049 in pkg:golang/stdlib@v1.27.4 as a subcomponent of pkg:golang/github.com/rancher/local-path-provisioner. It does not assert the status of pkg:golang/stdlib@v1.27.4 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97049 in pkg:golang/stdlib@v1.26.3 as a subcomponent of pkg:golang/github.com/rancher/local-path-provisioner@v0.0.36. It does not assert the status of pkg:golang/stdlib@v1.26.3 when used independently or in other products."
         },
         {
@@ -11056,15 +11197,26 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97049 in pkg:golang/stdlib@v1.26.5 as a subcomponent of pkg:golang/github.com/rancher/local-path-provisioner@v0.0.37. It does not assert the status of pkg:golang/stdlib@v1.26.5 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97049 in pkg:golang/stdlib@v1.27.4 as a subcomponent of pkg:golang/github.com/rancher/local-path-provisioner@v0.0.38. It does not assert the status of pkg:golang/stdlib@v1.27.4 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97049 in pkg:golang/stdlib@v1.27.4 as a subcomponent of pkg:golang/github.com/rancher/local-path-provisioner@v0.0.38-rc1. It does not assert the status of pkg:golang/stdlib@v1.27.4 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-golang-stdlib-v1-26-3-in-pkg-golang-github-com-rancher-local-path-provisioner",
           "pkg-golang-stdlib-v1-26-5-in-pkg-golang-github-com-rancher-local-path-provisioner",
+          "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner",
           "pkg-golang-stdlib-v1-26-3-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-36",
           "pkg-golang-stdlib-v1-26-3-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-36-rc1",
-          "pkg-golang-stdlib-v1-26-5-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-37"
+          "pkg-golang-stdlib-v1-26-5-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-37",
+          "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-38",
+          "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-38-rc1"
         ]
       },
       "threats": [
@@ -11086,6 +11238,13 @@
           "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-golang-stdlib-v1-26-3-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-36"
           ]
         },
@@ -11101,6 +11260,20 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-5-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-37"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-38"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-rancher-local-path-provisioner-v0-0-38-rc1"
           ]
         }
       ]

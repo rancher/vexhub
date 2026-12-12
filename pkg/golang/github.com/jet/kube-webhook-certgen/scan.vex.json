@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:golang/github.com/jet/kube-webhook-certgen",
     "tracking": {
-      "current_release_date": "2026-12-11T07:06:10Z",
+      "current_release_date": "2026-12-12T06:46:14Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -48,10 +48,15 @@
           "date": "2026-12-11T07:06:10Z",
           "number": "6",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-12T06:46:14Z",
+          "number": "7",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -1004,23 +1009,23 @@
       },
       {
         "category": "product_name",
-        "name": "pkg:golang/stdlib@v1.26.11",
-        "product": {
-          "name": "pkg:golang/stdlib@v1.26.11",
-          "product_id": "pkg-golang-stdlib-v1-26-11",
-          "product_identification_helper": {
-            "purl": "pkg:golang/stdlib@v1.26.11"
-          }
-        }
-      },
-      {
-        "category": "product_name",
         "name": "pkg:golang/stdlib@v1.26.10",
         "product": {
           "name": "pkg:golang/stdlib@v1.26.10",
           "product_id": "pkg-golang-stdlib-v1-26-10",
           "product_identification_helper": {
             "purl": "pkg:golang/stdlib@v1.26.10"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:golang/stdlib@v1.26.11",
+        "product": {
+          "name": "pkg:golang/stdlib@v1.26.11",
+          "product_id": "pkg-golang-stdlib-v1-26-11",
+          "product_identification_helper": {
+            "purl": "pkg:golang/stdlib@v1.26.11"
           }
         }
       },
@@ -2336,19 +2341,19 @@
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "pkg:golang/stdlib@v1.26.11 as a component of pkg:golang/github.com/jet/kube-webhook-certgen",
-          "product_id": "pkg-golang-stdlib-v1-26-11-in-pkg-golang-github-com-jet-kube-webhook-certgen"
+          "name": "pkg:golang/stdlib@v1.26.10 as a component of pkg:golang/github.com/jet/kube-webhook-certgen",
+          "product_id": "pkg-golang-stdlib-v1-26-10-in-pkg-golang-github-com-jet-kube-webhook-certgen"
         },
-        "product_reference": "pkg-golang-stdlib-v1-26-11",
+        "product_reference": "pkg-golang-stdlib-v1-26-10",
         "relates_to_product_reference": "pkg-golang-github-com-jet-kube-webhook-certgen"
       },
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "pkg:golang/stdlib@v1.26.10 as a component of pkg:golang/github.com/jet/kube-webhook-certgen",
-          "product_id": "pkg-golang-stdlib-v1-26-10-in-pkg-golang-github-com-jet-kube-webhook-certgen"
+          "name": "pkg:golang/stdlib@v1.26.11 as a component of pkg:golang/github.com/jet/kube-webhook-certgen",
+          "product_id": "pkg-golang-stdlib-v1-26-11-in-pkg-golang-github-com-jet-kube-webhook-certgen"
         },
-        "product_reference": "pkg-golang-stdlib-v1-26-10",
+        "product_reference": "pkg-golang-stdlib-v1-26-11",
         "relates_to_product_reference": "pkg-golang-github-com-jet-kube-webhook-certgen"
       },
       {
@@ -12483,6 +12488,12 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-golang-stdlib-v1-26-10-in-pkg-golang-github-com-jet-kube-webhook-certgen"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-golang-stdlib-v1-26-11-in-pkg-golang-github-com-jet-kube-webhook-certgen"
           ]
         }
@@ -12500,12 +12511,17 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97047 in pkg:golang/stdlib@v1.26.10 as a subcomponent of pkg:golang/github.com/jet/kube-webhook-certgen. It does not assert the status of pkg:golang/stdlib@v1.26.10 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97047 in pkg:golang/stdlib@v1.26.11 as a subcomponent of pkg:golang/github.com/jet/kube-webhook-certgen. It does not assert the status of pkg:golang/stdlib@v1.26.11 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-golang-golang-org-2Fx-2Fnet-v0-60-0-in-pkg-golang-github-com-jet-kube-webhook-certgen",
+          "pkg-golang-stdlib-v1-26-10-in-pkg-golang-github-com-jet-kube-webhook-certgen",
           "pkg-golang-stdlib-v1-26-11-in-pkg-golang-github-com-jet-kube-webhook-certgen"
         ]
       },
@@ -12515,6 +12531,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-golang-org-2Fx-2Fnet-v0-60-0-in-pkg-golang-github-com-jet-kube-webhook-certgen"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-10-in-pkg-golang-github-com-jet-kube-webhook-certgen"
           ]
         },
         {

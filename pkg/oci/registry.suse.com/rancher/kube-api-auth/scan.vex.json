@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/kube-api-auth?repository_url=registry.suse.com%2Francher%2Fkube-api-auth",
     "tracking": {
-      "current_release_date": "2026-12-09T01:08:16Z",
+      "current_release_date": "2026-12-12T01:48:06Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -33,10 +33,15 @@
           "date": "2026-12-09T01:08:16Z",
           "number": "3",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-12T01:48:06Z",
+          "number": "4",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -150,6 +155,28 @@
             "purl": "pkg:oci/kube-api-auth?repository_url=registry.suse.com%2Francher%2Fkube-api-auth"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libgcc_s1",
+        "product": {
+          "name": "pkg:rpm/suse/libgcc_s1",
+          "product_id": "pkg-rpm-suse-libgcc-s1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libgcc_s1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libstdc++6",
+        "product": {
+          "name": "pkg:rpm/suse/libstdc++6",
+          "product_id": "pkg-rpm-suse-libstdc--6",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libstdc++6"
+          }
+        }
       }
     ],
     "relationships": [
@@ -241,6 +268,24 @@
           "product_id": "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-kube-api-auth-repository-url-registry-suse-com-2Francher-2Fkube-api-auth"
         },
         "product_reference": "pkg-rpm-suse-libpcre2-8-0",
+        "relates_to_product_reference": "pkg-oci-kube-api-auth-repository-url-registry-suse-com-2Francher-2Fkube-api-auth"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libgcc_s1 as a component of pkg:oci/kube-api-auth?repository_url=registry.suse.com%2Francher%2Fkube-api-auth",
+          "product_id": "pkg-rpm-suse-libgcc-s1-in-pkg-oci-kube-api-auth-repository-url-registry-suse-com-2Francher-2Fkube-api-auth"
+        },
+        "product_reference": "pkg-rpm-suse-libgcc-s1",
+        "relates_to_product_reference": "pkg-oci-kube-api-auth-repository-url-registry-suse-com-2Francher-2Fkube-api-auth"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libstdc++6 as a component of pkg:oci/kube-api-auth?repository_url=registry.suse.com%2Francher%2Fkube-api-auth",
+          "product_id": "pkg-rpm-suse-libstdc--6-in-pkg-oci-kube-api-auth-repository-url-registry-suse-com-2Francher-2Fkube-api-auth"
+        },
+        "product_reference": "pkg-rpm-suse-libstdc--6",
         "relates_to_product_reference": "pkg-oci-kube-api-auth-repository-url-registry-suse-com-2Francher-2Fkube-api-auth"
       }
     ]
@@ -782,6 +827,60 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-kube-api-auth-repository-url-registry-suse-com-2Francher-2Fkube-api-auth"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libgcc-s1-in-pkg-oci-kube-api-auth-repository-url-registry-suse-com-2Francher-2Fkube-api-auth"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libstdc--6-in-pkg-oci-kube-api-auth-repository-url-registry-suse-com-2Francher-2Fkube-api-auth"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5694-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "All CVEs in this gcc update are in libstdc++ only; this runtime library ships no vulnerable code. This statement concerns SUSE-SU-2026:5694-1 in pkg:rpm/suse/libgcc_s1 as a subcomponent of pkg:oci/kube-api-auth?repository_url=registry.suse.com%2Francher%2Fkube-api-auth. It does not assert the status of pkg:rpm/suse/libgcc_s1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Entrypoint binary does not link libstdc++; only zypper/ncurses tooling does. This statement concerns SUSE-SU-2026:5694-1 in pkg:rpm/suse/libstdc++6 as a subcomponent of pkg:oci/kube-api-auth?repository_url=registry.suse.com%2Francher%2Fkube-api-auth. It does not assert the status of pkg:rpm/suse/libstdc++6 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libgcc-s1-in-pkg-oci-kube-api-auth-repository-url-registry-suse-com-2Francher-2Fkube-api-auth",
+          "pkg-rpm-suse-libstdc--6-in-pkg-oci-kube-api-auth-repository-url-registry-suse-com-2Francher-2Fkube-api-auth"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libgcc-s1-in-pkg-oci-kube-api-auth-repository-url-registry-suse-com-2Francher-2Fkube-api-auth"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libstdc--6-in-pkg-oci-kube-api-auth-repository-url-registry-suse-com-2Francher-2Fkube-api-auth"
           ]
         }
       ]
