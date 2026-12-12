@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Flonghornio%2Fsupport-bundle-kit",
     "tracking": {
-      "current_release_date": "2026-12-02T12:40:30Z",
+      "current_release_date": "2026-12-12T01:48:06Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -48,10 +48,15 @@
           "date": "2026-12-02T12:40:30Z",
           "number": "6",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-12T01:48:06Z",
+          "number": "7",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -506,6 +511,39 @@
             "purl": "pkg:rpm/suse/libtirpc3"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libsystemd0",
+        "product": {
+          "name": "pkg:rpm/suse/libsystemd0",
+          "product_id": "pkg-rpm-suse-libsystemd0",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libsystemd0"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libudev1",
+        "product": {
+          "name": "pkg:rpm/suse/libudev1",
+          "product_id": "pkg-rpm-suse-libudev1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libudev1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libgcc_s1",
+        "product": {
+          "name": "pkg:rpm/suse/libgcc_s1",
+          "product_id": "pkg-rpm-suse-libgcc-s1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libgcc_s1"
+          }
+        }
       }
     ],
     "relationships": [
@@ -894,6 +932,33 @@
           "product_id": "pkg-rpm-suse-libtirpc3-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
         },
         "product_reference": "pkg-rpm-suse-libtirpc3",
+        "relates_to_product_reference": "pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libsystemd0 as a component of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Flonghornio%2Fsupport-bundle-kit",
+          "product_id": "pkg-rpm-suse-libsystemd0-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+        },
+        "product_reference": "pkg-rpm-suse-libsystemd0",
+        "relates_to_product_reference": "pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libudev1 as a component of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Flonghornio%2Fsupport-bundle-kit",
+          "product_id": "pkg-rpm-suse-libudev1-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+        },
+        "product_reference": "pkg-rpm-suse-libudev1",
+        "relates_to_product_reference": "pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libgcc_s1 as a component of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Flonghornio%2Fsupport-bundle-kit",
+          "product_id": "pkg-rpm-suse-libgcc-s1-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+        },
+        "product_reference": "pkg-rpm-suse-libgcc-s1",
         "relates_to_product_reference": "pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
       }
     ]
@@ -3217,6 +3282,96 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libtirpc3-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libsystemd0-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libudev1-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5690-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "CVE-2026-15059 is in the systemd manager seccomp sandbox; libudev1/libsystemd0 lack that code. This statement concerns SUSE-SU-2026:5690-1 in pkg:rpm/suse/libsystemd0 as a subcomponent of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Flonghornio%2Fsupport-bundle-kit. It does not assert the status of pkg:rpm/suse/libsystemd0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "CVE-2026-15059 is in the systemd manager seccomp sandbox; libudev1/libsystemd0 lack that code. This statement concerns SUSE-SU-2026:5690-1 in pkg:rpm/suse/libudev1 as a subcomponent of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Flonghornio%2Fsupport-bundle-kit. It does not assert the status of pkg:rpm/suse/libudev1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libsystemd0-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit",
+          "pkg-rpm-suse-libudev1-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libsystemd0-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libudev1-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libgcc-s1-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5694-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "All CVEs in this gcc update are in libstdc++ only; this runtime library ships no vulnerable code. This statement concerns SUSE-SU-2026:5694-1 in pkg:rpm/suse/libgcc_s1 as a subcomponent of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Flonghornio%2Fsupport-bundle-kit. It does not assert the status of pkg:rpm/suse/libgcc_s1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libgcc-s1-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libgcc-s1-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
           ]
         }
       ]
