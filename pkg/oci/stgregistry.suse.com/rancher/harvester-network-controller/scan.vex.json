@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/harvester-network-controller?repository_url=stgregistry.suse.com%2Francher%2Fharvester-network-controller",
     "tracking": {
-      "current_release_date": "2026-12-12T01:48:06Z",
+      "current_release_date": "2026-12-13T14:29:00Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -53,10 +53,15 @@
           "date": "2026-12-12T01:48:06Z",
           "number": "7",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-13T14:29:00Z",
+          "number": "8",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "7"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -602,6 +607,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/libxml2-2",
+        "product": {
+          "name": "pkg:rpm/suse/libxml2-2",
+          "product_id": "pkg-rpm-suse-libxml2-2",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libxml2-2"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/libudev1",
         "product": {
           "name": "pkg:rpm/suse/libudev1",
@@ -619,6 +635,17 @@
           "product_id": "pkg-rpm-suse-libgcc-s1",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/libgcc_s1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libstdc++6",
+        "product": {
+          "name": "pkg:rpm/suse/libstdc++6",
+          "product_id": "pkg-rpm-suse-libstdc--6",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libstdc++6"
           }
         }
       }
@@ -1149,6 +1176,15 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:rpm/suse/libxml2-2 as a component of pkg:oci/harvester-network-controller?repository_url=stgregistry.suse.com%2Francher%2Fharvester-network-controller",
+          "product_id": "pkg-rpm-suse-libxml2-2-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+        },
+        "product_reference": "pkg-rpm-suse-libxml2-2",
+        "relates_to_product_reference": "pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:rpm/suse/libudev1 as a component of pkg:oci/harvester-network-controller?repository_url=stgregistry.suse.com%2Francher%2Fharvester-network-controller",
           "product_id": "pkg-rpm-suse-libudev1-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
         },
@@ -1162,6 +1198,15 @@
           "product_id": "pkg-rpm-suse-libgcc-s1-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
         },
         "product_reference": "pkg-rpm-suse-libgcc-s1",
+        "relates_to_product_reference": "pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libstdc++6 as a component of pkg:oci/harvester-network-controller?repository_url=stgregistry.suse.com%2Francher%2Fharvester-network-controller",
+          "product_id": "pkg-rpm-suse-libstdc--6-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+        },
+        "product_reference": "pkg-rpm-suse-libstdc--6",
         "relates_to_product_reference": "pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
       }
     ]
@@ -4194,6 +4239,42 @@
     {
       "flags": [
         {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libxml2-2-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5679-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libxml2 only linked by the package manager stack. This statement concerns SUSE-SU-2026:5679-1 in pkg:rpm/suse/libxml2-2 as a subcomponent of pkg:oci/harvester-network-controller?repository_url=stgregistry.suse.com%2Francher%2Fharvester-network-controller. It does not assert the status of pkg:rpm/suse/libxml2-2 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libxml2-2-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libxml2-2-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
           "label": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libudev1-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
@@ -4234,6 +4315,12 @@
           "product_ids": [
             "pkg-rpm-suse-libgcc-s1-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libstdc--6-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+          ]
         }
       ],
       "ids": [
@@ -4246,11 +4333,16 @@
         {
           "category": "description",
           "text": "All CVEs in this gcc update are in libstdc++ only; this runtime library ships no vulnerable code. This statement concerns SUSE-SU-2026:5694-1 in pkg:rpm/suse/libgcc_s1 as a subcomponent of pkg:oci/harvester-network-controller?repository_url=stgregistry.suse.com%2Francher%2Fharvester-network-controller. It does not assert the status of pkg:rpm/suse/libgcc_s1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No C++ runtime consumer; STL code paths of the advisory are never built or linked here. This statement concerns SUSE-SU-2026:5694-1 in pkg:rpm/suse/libstdc++6 as a subcomponent of pkg:oci/harvester-network-controller?repository_url=stgregistry.suse.com%2Francher%2Fharvester-network-controller. It does not assert the status of pkg:rpm/suse/libstdc++6 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
-          "pkg-rpm-suse-libgcc-s1-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+          "pkg-rpm-suse-libgcc-s1-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller",
+          "pkg-rpm-suse-libstdc--6-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
         ]
       },
       "threats": [
@@ -4259,6 +4351,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libgcc-s1-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libstdc--6-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
           ]
         }
       ]
