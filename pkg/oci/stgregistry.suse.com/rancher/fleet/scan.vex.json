@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/fleet?repository_url=stgregistry.suse.com%2Francher%2Ffleet",
     "tracking": {
-      "current_release_date": "2026-12-13T14:29:00Z",
+      "current_release_date": "2026-12-14T16:10:02Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -53,10 +53,15 @@
           "date": "2026-12-13T14:29:00Z",
           "number": "7",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-14T16:10:02Z",
+          "number": "8",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "7"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -599,6 +604,17 @@
             "purl": "pkg:rpm/suse/libstdc++6"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/git-core",
+        "product": {
+          "name": "pkg:rpm/suse/git-core",
+          "product_id": "pkg-rpm-suse-git-core",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/git-core"
+          }
+        }
       }
     ],
     "relationships": [
@@ -1104,6 +1120,24 @@
           "product_id": "pkg-rpm-suse-libstdc--6-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
         },
         "product_reference": "pkg-rpm-suse-libstdc--6",
+        "relates_to_product_reference": "pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libsqlite3-0 as a component of pkg:oci/fleet?repository_url=stgregistry.suse.com%2Francher%2Ffleet",
+          "product_id": "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
+        },
+        "product_reference": "pkg-rpm-suse-libsqlite3-0",
+        "relates_to_product_reference": "pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/git-core as a component of pkg:oci/fleet?repository_url=stgregistry.suse.com%2Francher%2Ffleet",
+          "product_id": "pkg-rpm-suse-git-core-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
+        },
+        "product_reference": "pkg-rpm-suse-git-core",
         "relates_to_product_reference": "pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
       }
     ]
@@ -4570,6 +4604,78 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-openssh-clients-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssh-common-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssh-fips-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5676-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "fleetcontroller uses the Go x/crypto/ssh client; the OpenSSH client binaries are never executed. This statement concerns SUSE-SU-2026:5676-1 in pkg:rpm/suse/openssh-clients as a subcomponent of pkg:oci/fleet?repository_url=stgregistry.suse.com%2Francher%2Ffleet. It does not assert the status of pkg:rpm/suse/openssh-clients when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "fleetcontroller uses the Go x/crypto/ssh client; the OpenSSH client binaries are never executed. This statement concerns SUSE-SU-2026:5676-1 in pkg:rpm/suse/openssh-common as a subcomponent of pkg:oci/fleet?repository_url=stgregistry.suse.com%2Francher%2Ffleet. It does not assert the status of pkg:rpm/suse/openssh-common when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "fleetcontroller uses the Go x/crypto/ssh client; the OpenSSH client binaries are never executed. This statement concerns SUSE-SU-2026:5676-1 in pkg:rpm/suse/openssh-fips as a subcomponent of pkg:oci/fleet?repository_url=stgregistry.suse.com%2Francher%2Ffleet. It does not assert the status of pkg:rpm/suse/openssh-fips when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-openssh-clients-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet",
+          "pkg-rpm-suse-openssh-common-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet",
+          "pkg-rpm-suse-openssh-fips-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssh-clients-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssh-common-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssh-fips-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-libxml2-2-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
           ]
         }
@@ -4687,6 +4793,78 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libstdc--6-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5728-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "fleetcontroller is a static Go binary and never loads libsqlite3 or parses untrusted SQL. This statement concerns SUSE-SU-2026:5728-1 in pkg:rpm/suse/libsqlite3-0 as a subcomponent of pkg:oci/fleet?repository_url=stgregistry.suse.com%2Francher%2Ffleet. It does not assert the status of pkg:rpm/suse/libsqlite3-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-git-core-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5740-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "fleetcontroller is a static Go binary using the pure-Go go-git library; the git CLI is never executed. This statement concerns SUSE-SU-2026:5740-1 in pkg:rpm/suse/git-core as a subcomponent of pkg:oci/fleet?repository_url=stgregistry.suse.com%2Francher%2Ffleet. It does not assert the status of pkg:rpm/suse/git-core when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-git-core-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-git-core-in-pkg-oci-fleet-repository-url-stgregistry-suse-com-2Francher-2Ffleet"
           ]
         }
       ]
