@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/ui-plugin-catalog?repository_url=stgregistry.suse.com%2Francher%2Fui-plugin-catalog",
     "tracking": {
-      "current_release_date": "2026-12-14T12:30:02Z",
+      "current_release_date": "2026-12-14T19:49:38Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -43,10 +43,15 @@
           "date": "2026-12-14T12:30:02Z",
           "number": "5",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-14T19:49:38Z",
+          "number": "6",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -424,6 +429,28 @@
             "purl": "pkg:rpm/suse/libstdc++6"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libsqlite3-0",
+        "product": {
+          "name": "pkg:rpm/suse/libsqlite3-0",
+          "product_id": "pkg-rpm-suse-libsqlite3-0",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libsqlite3-0"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/nginx",
+        "product": {
+          "name": "pkg:rpm/suse/nginx",
+          "product_id": "pkg-rpm-suse-nginx",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/nginx"
+          }
+        }
       }
     ],
     "relationships": [
@@ -740,6 +767,24 @@
           "product_id": "pkg-rpm-suse-libstdc--6-in-pkg-oci-ui-plugin-catalog-repository-url-stgregistry-suse-com-2Francher-2Fui-plugin-catalog"
         },
         "product_reference": "pkg-rpm-suse-libstdc--6",
+        "relates_to_product_reference": "pkg-oci-ui-plugin-catalog-repository-url-stgregistry-suse-com-2Francher-2Fui-plugin-catalog"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libsqlite3-0 as a component of pkg:oci/ui-plugin-catalog?repository_url=stgregistry.suse.com%2Francher%2Fui-plugin-catalog",
+          "product_id": "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-ui-plugin-catalog-repository-url-stgregistry-suse-com-2Francher-2Fui-plugin-catalog"
+        },
+        "product_reference": "pkg-rpm-suse-libsqlite3-0",
+        "relates_to_product_reference": "pkg-oci-ui-plugin-catalog-repository-url-stgregistry-suse-com-2Francher-2Fui-plugin-catalog"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/nginx as a component of pkg:oci/ui-plugin-catalog?repository_url=stgregistry.suse.com%2Francher%2Fui-plugin-catalog",
+          "product_id": "pkg-rpm-suse-nginx-in-pkg-oci-ui-plugin-catalog-repository-url-stgregistry-suse-com-2Francher-2Fui-plugin-catalog"
+        },
+        "product_reference": "pkg-rpm-suse-nginx",
         "relates_to_product_reference": "pkg-oci-ui-plugin-catalog-repository-url-stgregistry-suse-com-2Francher-2Fui-plugin-catalog"
       }
     ]
@@ -2289,6 +2334,78 @@
           "details": "vulnerable_code_cannot_be_controlled_by_adversary",
           "product_ids": [
             "pkg-rpm-suse-libstdc--6-in-pkg-oci-ui-plugin-catalog-repository-url-stgregistry-suse-com-2Francher-2Fui-plugin-catalog"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-ui-plugin-catalog-repository-url-stgregistry-suse-com-2Francher-2Fui-plugin-catalog"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5728-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Only libzypp links libsqlite3; image runs nginx serving static files, zypper never invoked; sqlite3 CLI not installed. This statement concerns SUSE-SU-2026:5728-1 in pkg:rpm/suse/libsqlite3-0 as a subcomponent of pkg:oci/ui-plugin-catalog?repository_url=stgregistry.suse.com%2Francher%2Fui-plugin-catalog. It does not assert the status of pkg:rpm/suse/libsqlite3-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-ui-plugin-catalog-repository-url-stgregistry-suse-com-2Francher-2Fui-plugin-catalog"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-ui-plugin-catalog-repository-url-stgregistry-suse-com-2Francher-2Fui-plugin-catalog"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-nginx-in-pkg-oci-ui-plugin-catalog-repository-url-stgregistry-suse-com-2Francher-2Fui-plugin-catalog"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5774-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Static file server config: no alias/rewrite, no variables in directives, no aio/subrequests; fixed code paths not reachable. This statement concerns SUSE-SU-2026:5774-1 in pkg:rpm/suse/nginx as a subcomponent of pkg:oci/ui-plugin-catalog?repository_url=stgregistry.suse.com%2Francher%2Fui-plugin-catalog. It does not assert the status of pkg:rpm/suse/nginx when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-nginx-in-pkg-oci-ui-plugin-catalog-repository-url-stgregistry-suse-com-2Francher-2Fui-plugin-catalog"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-nginx-in-pkg-oci-ui-plugin-catalog-repository-url-stgregistry-suse-com-2Francher-2Fui-plugin-catalog"
           ]
         }
       ]
