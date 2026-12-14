@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/harvester-network-controller?repository_url=stgregistry.suse.com%2Francher%2Fharvester-network-controller",
     "tracking": {
-      "current_release_date": "2026-12-13T14:29:00Z",
+      "current_release_date": "2026-12-14T11:59:08Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -58,10 +58,15 @@
           "date": "2026-12-13T14:29:00Z",
           "number": "8",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-14T11:59:08Z",
+          "number": "9",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "8"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -393,6 +398,17 @@
           "product_id": "pkg-rpm-suse-libpcre2-8-0",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/libpcre2-8-0"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libcurl-mini4",
+        "product": {
+          "name": "pkg:rpm/suse/libcurl-mini4",
+          "product_id": "pkg-rpm-suse-libcurl-mini4",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libcurl-mini4"
           }
         }
       },
@@ -910,6 +926,15 @@
           "product_id": "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
         },
         "product_reference": "pkg-rpm-suse-libpcre2-8-0",
+        "relates_to_product_reference": "pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libcurl-mini4 as a component of pkg:oci/harvester-network-controller?repository_url=stgregistry.suse.com%2Francher%2Fharvester-network-controller",
+          "product_id": "pkg-rpm-suse-libcurl-mini4-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+        },
+        "product_reference": "pkg-rpm-suse-libcurl-mini4",
         "relates_to_product_reference": "pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
       },
       {
@@ -2738,6 +2763,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libcurl-mini4-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25173-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libcurl/curl is an incidental base-image dependency and is never invoked by this Go-only entrypoint. This statement concerns SUSE-SU-2026:25173-1 in pkg:rpm/suse/libcurl-mini4 as a subcomponent of pkg:oci/harvester-network-controller?repository_url=stgregistry.suse.com%2Francher%2Fharvester-network-controller. It does not assert the status of pkg:rpm/suse/libcurl-mini4 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libcurl-mini4-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libcurl-mini4-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
           ]
         }
       ]
