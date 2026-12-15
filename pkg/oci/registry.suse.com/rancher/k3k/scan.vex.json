@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/k3k?repository_url=registry.suse.com%2Francher%2Fk3k",
     "tracking": {
-      "current_release_date": "2026-12-14T11:59:08Z",
+      "current_release_date": "2026-12-15T12:49:40Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -43,10 +43,15 @@
           "date": "2026-12-14T11:59:08Z",
           "number": "5",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-15T12:49:40Z",
+          "number": "6",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -97,6 +102,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/curl",
+        "product": {
+          "name": "pkg:rpm/suse/curl",
+          "product_id": "pkg-rpm-suse-curl",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/curl"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/libcurl-mini4",
         "product": {
           "name": "pkg:rpm/suse/libcurl-mini4",
@@ -133,6 +149,15 @@
           "product_id": "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-k3k-repository-url-registry-suse-com-2Francher-2Fk3k"
         },
         "product_reference": "pkg-rpm-suse-libpcre2-8-0",
+        "relates_to_product_reference": "pkg-oci-k3k-repository-url-registry-suse-com-2Francher-2Fk3k"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/curl as a component of pkg:oci/k3k?repository_url=registry.suse.com%2Francher%2Fk3k",
+          "product_id": "pkg-rpm-suse-curl-in-pkg-oci-k3k-repository-url-registry-suse-com-2Francher-2Fk3k"
+        },
+        "product_reference": "pkg-rpm-suse-curl",
         "relates_to_product_reference": "pkg-oci-k3k-repository-url-registry-suse-com-2Francher-2Fk3k"
       },
       {
@@ -332,6 +357,12 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-curl-in-pkg-oci-k3k-repository-url-registry-suse-com-2Francher-2Fk3k"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-libcurl-mini4-in-pkg-oci-k3k-repository-url-registry-suse-com-2Francher-2Fk3k"
           ]
         }
@@ -345,15 +376,27 @@
       "notes": [
         {
           "category": "description",
+          "text": "curl is an incidental CLI in the base image; the Go controller entrypoint never invokes it. This statement concerns SUSE-SU-2026:25173-1 in pkg:rpm/suse/curl as a subcomponent of pkg:oci/k3k?repository_url=registry.suse.com%2Francher%2Fk3k. It does not assert the status of pkg:rpm/suse/curl when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "libcurl/curl is an incidental base-image dependency and is never invoked by this Go-only entrypoint. This statement concerns SUSE-SU-2026:25173-1 in pkg:rpm/suse/libcurl-mini4 as a subcomponent of pkg:oci/k3k?repository_url=registry.suse.com%2Francher%2Fk3k. It does not assert the status of pkg:rpm/suse/libcurl-mini4 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
+          "pkg-rpm-suse-curl-in-pkg-oci-k3k-repository-url-registry-suse-com-2Francher-2Fk3k",
           "pkg-rpm-suse-libcurl-mini4-in-pkg-oci-k3k-repository-url-registry-suse-com-2Francher-2Fk3k"
         ]
       },
       "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-curl-in-pkg-oci-k3k-repository-url-registry-suse-com-2Francher-2Fk3k"
+          ]
+        },
         {
           "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",

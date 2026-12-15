@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/backing-image-manager?repository_url=index.docker.io%2Flonghornio%2Fbacking-image-manager",
     "tracking": {
-      "current_release_date": "2026-12-14T11:59:08Z",
+      "current_release_date": "2026-12-15T12:49:40Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -108,10 +108,15 @@
           "date": "2026-12-14T11:59:08Z",
           "number": "18",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-15T12:49:40Z",
+          "number": "19",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "18"
+      "version": "19"
     }
   },
   "product_tree": {
@@ -2140,6 +2145,15 @@
           "product_id": "pkg-rpm-suse-libstdc--6-in-pkg-oci-backing-image-manager-repository-url-index-docker-io-2Flonghornio-2Fbacking-image-manager"
         },
         "product_reference": "pkg-rpm-suse-libstdc--6",
+        "relates_to_product_reference": "pkg-oci-backing-image-manager-repository-url-index-docker-io-2Flonghornio-2Fbacking-image-manager"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libzypp as a component of pkg:oci/backing-image-manager?repository_url=index.docker.io%2Flonghornio%2Fbacking-image-manager",
+          "product_id": "pkg-rpm-suse-libzypp-in-pkg-oci-backing-image-manager-repository-url-index-docker-io-2Flonghornio-2Fbacking-image-manager"
+        },
+        "product_reference": "pkg-rpm-suse-libzypp",
         "relates_to_product_reference": "pkg-oci-backing-image-manager-repository-url-index-docker-io-2Flonghornio-2Fbacking-image-manager"
       }
     ]
@@ -8603,6 +8617,114 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libstdc--6-in-pkg-oci-backing-image-manager-repository-url-index-docker-io-2Flonghornio-2Fbacking-image-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-backing-image-manager-repository-url-index-docker-io-2Flonghornio-2Fbacking-image-manager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5728-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libsqlite3 only pulled in by rpm/gpg2 tooling; not linked or used by the service entrypoint. This statement concerns SUSE-SU-2026:5728-1 in pkg:rpm/suse/libsqlite3-0 as a subcomponent of pkg:oci/backing-image-manager?repository_url=index.docker.io%2Flonghornio%2Fbacking-image-manager. It does not assert the status of pkg:rpm/suse/libsqlite3-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-backing-image-manager-repository-url-index-docker-io-2Flonghornio-2Fbacking-image-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-backing-image-manager-repository-url-index-docker-io-2Flonghornio-2Fbacking-image-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsolv-tools-base-in-pkg-oci-backing-image-manager-repository-url-index-docker-io-2Flonghornio-2Fbacking-image-manager"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzypp-in-pkg-oci-backing-image-manager-repository-url-index-docker-io-2Flonghornio-2Fbacking-image-manager"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-zypper-in-pkg-oci-backing-image-manager-repository-url-index-docker-io-2Flonghornio-2Fbacking-image-manager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5827-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Package manager stack only used at build time; never invoked by the container entrypoint. This statement concerns SUSE-SU-2026:5827-1 in pkg:rpm/suse/libsolv-tools-base as a subcomponent of pkg:oci/backing-image-manager?repository_url=index.docker.io%2Flonghornio%2Fbacking-image-manager. It does not assert the status of pkg:rpm/suse/libsolv-tools-base when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Package manager stack only used at build time; never invoked by the container entrypoint. This statement concerns SUSE-SU-2026:5827-1 in pkg:rpm/suse/libzypp as a subcomponent of pkg:oci/backing-image-manager?repository_url=index.docker.io%2Flonghornio%2Fbacking-image-manager. It does not assert the status of pkg:rpm/suse/libzypp when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Package manager stack only used at build time; never invoked by the container entrypoint. This statement concerns SUSE-SU-2026:5827-1 in pkg:rpm/suse/zypper as a subcomponent of pkg:oci/backing-image-manager?repository_url=index.docker.io%2Flonghornio%2Fbacking-image-manager. It does not assert the status of pkg:rpm/suse/zypper when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libsolv-tools-base-in-pkg-oci-backing-image-manager-repository-url-index-docker-io-2Flonghornio-2Fbacking-image-manager",
+          "pkg-rpm-suse-libzypp-in-pkg-oci-backing-image-manager-repository-url-index-docker-io-2Flonghornio-2Fbacking-image-manager",
+          "pkg-rpm-suse-zypper-in-pkg-oci-backing-image-manager-repository-url-index-docker-io-2Flonghornio-2Fbacking-image-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsolv-tools-base-in-pkg-oci-backing-image-manager-repository-url-index-docker-io-2Flonghornio-2Fbacking-image-manager"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzypp-in-pkg-oci-backing-image-manager-repository-url-index-docker-io-2Flonghornio-2Fbacking-image-manager"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-zypper-in-pkg-oci-backing-image-manager-repository-url-index-docker-io-2Flonghornio-2Fbacking-image-manager"
           ]
         }
       ]

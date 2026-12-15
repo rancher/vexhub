@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/longhorn-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-manager",
     "tracking": {
-      "current_release_date": "2026-12-14T11:59:08Z",
+      "current_release_date": "2026-12-15T12:49:40Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -48,10 +48,15 @@
           "date": "2026-12-14T11:59:08Z",
           "number": "6",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-15T12:49:40Z",
+          "number": "7",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -319,6 +324,17 @@
             "purl": "pkg:rpm/suse/libstdc++6"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libsqlite3-0",
+        "product": {
+          "name": "pkg:rpm/suse/libsqlite3-0",
+          "product_id": "pkg-rpm-suse-libsqlite3-0",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libsqlite3-0"
+          }
+        }
       }
     ],
     "relationships": [
@@ -527,6 +543,15 @@
           "product_id": "pkg-rpm-suse-libstdc--6-in-pkg-oci-longhorn-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-manager"
         },
         "product_reference": "pkg-rpm-suse-libstdc--6",
+        "relates_to_product_reference": "pkg-oci-longhorn-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-manager"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libsqlite3-0 as a component of pkg:oci/longhorn-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-manager",
+          "product_id": "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-longhorn-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-manager"
+        },
+        "product_reference": "pkg-rpm-suse-libsqlite3-0",
         "relates_to_product_reference": "pkg-oci-longhorn-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-manager"
       }
     ]
@@ -1158,6 +1183,42 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libstdc--6-in-pkg-oci-longhorn-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-longhorn-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-manager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5728-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libsqlite3 only pulled in by rpm/gpg2 tooling; not linked or used by the service entrypoint. This statement concerns SUSE-SU-2026:5728-1 in pkg:rpm/suse/libsqlite3-0 as a subcomponent of pkg:oci/longhorn-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-manager. It does not assert the status of pkg:rpm/suse/libsqlite3-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-longhorn-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-longhorn-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-manager"
           ]
         }
       ]
