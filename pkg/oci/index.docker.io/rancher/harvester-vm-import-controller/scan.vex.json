@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/harvester-vm-import-controller?repository_url=index.docker.io%2Francher%2Fharvester-vm-import-controller",
     "tracking": {
-      "current_release_date": "2026-12-14T11:59:08Z",
+      "current_release_date": "2026-12-15T12:49:40Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -83,10 +83,15 @@
           "date": "2026-12-14T11:59:08Z",
           "number": "13",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-15T12:49:40Z",
+          "number": "14",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "13"
+      "version": "14"
     }
   },
   "product_tree": {
@@ -4946,6 +4951,12 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-curl-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-libcurl-mini4-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller"
           ]
         }
@@ -4959,15 +4970,27 @@
       "notes": [
         {
           "category": "description",
+          "text": "curl is an incidental CLI in the base image; the Go controller entrypoint never invokes it. This statement concerns SUSE-SU-2026:25173-1 in pkg:rpm/suse/curl as a subcomponent of pkg:oci/harvester-vm-import-controller?repository_url=index.docker.io%2Francher%2Fharvester-vm-import-controller. It does not assert the status of pkg:rpm/suse/curl when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "libcurl/curl is an incidental base-image dependency and is never invoked by this Go-only entrypoint. This statement concerns SUSE-SU-2026:25173-1 in pkg:rpm/suse/libcurl-mini4 as a subcomponent of pkg:oci/harvester-vm-import-controller?repository_url=index.docker.io%2Francher%2Fharvester-vm-import-controller. It does not assert the status of pkg:rpm/suse/libcurl-mini4 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
+          "pkg-rpm-suse-curl-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller",
           "pkg-rpm-suse-libcurl-mini4-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller"
         ]
       },
       "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-curl-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller"
+          ]
+        },
         {
           "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",

@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/longhorn-ui?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-ui",
     "tracking": {
-      "current_release_date": "2026-12-12T01:48:06Z",
+      "current_release_date": "2026-12-15T12:49:40Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -33,10 +33,15 @@
           "date": "2026-12-12T01:48:06Z",
           "number": "3",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-15T12:49:40Z",
+          "number": "4",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -76,12 +81,45 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/libexpat1",
+        "product": {
+          "name": "pkg:rpm/suse/libexpat1",
+          "product_id": "pkg-rpm-suse-libexpat1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libexpat1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libxml2-2",
+        "product": {
+          "name": "pkg:rpm/suse/libxml2-2",
+          "product_id": "pkg-rpm-suse-libxml2-2",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libxml2-2"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/libgcc_s1",
         "product": {
           "name": "pkg:rpm/suse/libgcc_s1",
           "product_id": "pkg-rpm-suse-libgcc-s1",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/libgcc_s1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libstdc++6",
+        "product": {
+          "name": "pkg:rpm/suse/libstdc++6",
+          "product_id": "pkg-rpm-suse-libstdc--6",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libstdc++6"
           }
         }
       }
@@ -108,10 +146,37 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:rpm/suse/libexpat1 as a component of pkg:oci/longhorn-ui?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-ui",
+          "product_id": "pkg-rpm-suse-libexpat1-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+        },
+        "product_reference": "pkg-rpm-suse-libexpat1",
+        "relates_to_product_reference": "pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libxml2-2 as a component of pkg:oci/longhorn-ui?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-ui",
+          "product_id": "pkg-rpm-suse-libxml2-2-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+        },
+        "product_reference": "pkg-rpm-suse-libxml2-2",
+        "relates_to_product_reference": "pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:rpm/suse/libgcc_s1 as a component of pkg:oci/longhorn-ui?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-ui",
           "product_id": "pkg-rpm-suse-libgcc-s1-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
         },
         "product_reference": "pkg-rpm-suse-libgcc-s1",
+        "relates_to_product_reference": "pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libstdc++6 as a component of pkg:oci/longhorn-ui?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-ui",
+          "product_id": "pkg-rpm-suse-libstdc--6-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+        },
+        "product_reference": "pkg-rpm-suse-libstdc--6",
         "relates_to_product_reference": "pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
       }
     ]
@@ -192,9 +257,87 @@
     {
       "flags": [
         {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libexpat1-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5641-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libexpat only reachable via dbus/fontconfig tooling that the container entrypoint never runs. This statement concerns SUSE-SU-2026:5641-1 in pkg:rpm/suse/libexpat1 as a subcomponent of pkg:oci/longhorn-ui?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-ui. It does not assert the status of pkg:rpm/suse/libexpat1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libexpat1-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libexpat1-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libxml2-2-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5679-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libxml2 only used by zypper/xslt tooling; nginx XSLT module is disabled and the app does not link it. This statement concerns SUSE-SU-2026:5679-1 in pkg:rpm/suse/libxml2-2 as a subcomponent of pkg:oci/longhorn-ui?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-ui. It does not assert the status of pkg:rpm/suse/libxml2-2 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libxml2-2-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libxml2-2-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
           "label": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libgcc-s1-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libstdc--6-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
           ]
         }
       ],
@@ -208,11 +351,16 @@
         {
           "category": "description",
           "text": "All CVEs in this gcc update are in libstdc++ only; this runtime library ships no vulnerable code. This statement concerns SUSE-SU-2026:5694-1 in pkg:rpm/suse/libgcc_s1 as a subcomponent of pkg:oci/longhorn-ui?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-ui. It does not assert the status of pkg:rpm/suse/libgcc_s1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Runtime is a Go binary or nginx; libstdc++ is only used by unused C++ tooling in the image. This statement concerns SUSE-SU-2026:5694-1 in pkg:rpm/suse/libstdc++6 as a subcomponent of pkg:oci/longhorn-ui?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-ui. It does not assert the status of pkg:rpm/suse/libstdc++6 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
-          "pkg-rpm-suse-libgcc-s1-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+          "pkg-rpm-suse-libgcc-s1-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui",
+          "pkg-rpm-suse-libstdc--6-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
         ]
       },
       "threats": [
@@ -221,6 +369,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libgcc-s1-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libstdc--6-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
           ]
         }
       ]
