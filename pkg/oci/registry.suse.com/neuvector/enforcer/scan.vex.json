@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/enforcer?repository_url=registry.suse.com%2Fneuvector%2Fenforcer",
     "tracking": {
-      "current_release_date": "2026-12-15T12:49:40Z",
+      "current_release_date": "2026-12-15T19:33:54Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -68,10 +68,15 @@
           "date": "2026-12-15T12:49:40Z",
           "number": "10",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-15T19:33:54Z",
+          "number": "11",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "10"
+      "version": "11"
     }
   },
   "product_tree": {
@@ -408,6 +413,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/libexpat1",
+        "product": {
+          "name": "pkg:rpm/suse/libexpat1",
+          "product_id": "pkg-rpm-suse-libexpat1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libexpat1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/libstdc++6-devel-gcc7",
         "product": {
           "name": "pkg:rpm/suse/libstdc++6-devel-gcc7",
@@ -469,6 +485,17 @@
           "product_id": "pkg-rpm-suse-libgcc-s1",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/libgcc_s1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libstdc++6",
+        "product": {
+          "name": "pkg:rpm/suse/libstdc++6",
+          "product_id": "pkg-rpm-suse-libstdc--6",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libstdc++6"
           }
         }
       },
@@ -758,6 +785,15 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:rpm/suse/libexpat1 as a component of pkg:oci/enforcer?repository_url=registry.suse.com%2Fneuvector%2Fenforcer",
+          "product_id": "pkg-rpm-suse-libexpat1-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+        },
+        "product_reference": "pkg-rpm-suse-libexpat1",
+        "relates_to_product_reference": "pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:rpm/suse/libstdc++6-devel-gcc7 as a component of pkg:oci/enforcer?repository_url=registry.suse.com%2Fneuvector%2Fenforcer",
           "product_id": "pkg-rpm-suse-libstdc--6-devel-gcc7-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
         },
@@ -816,6 +852,15 @@
           "product_id": "pkg-rpm-suse-libgcc-s1-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
         },
         "product_reference": "pkg-rpm-suse-libgcc-s1",
+        "relates_to_product_reference": "pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libstdc++6 as a component of pkg:oci/enforcer?repository_url=registry.suse.com%2Fneuvector%2Fenforcer",
+          "product_id": "pkg-rpm-suse-libstdc--6-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+        },
+        "product_reference": "pkg-rpm-suse-libstdc--6",
         "relates_to_product_reference": "pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
       },
       {
@@ -1969,6 +2014,42 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-libexpat1-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5641-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No XML parsing at runtime; libexpat is absent from the entrypoint dependency closure. This statement concerns SUSE-SU-2026:5641-1 in pkg:rpm/suse/libexpat1 as a subcomponent of pkg:oci/enforcer?repository_url=registry.suse.com%2Fneuvector%2Fenforcer. It does not assert the status of pkg:rpm/suse/libexpat1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libexpat1-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libexpat1-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-libstdc--6-devel-gcc7-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
           ]
         }
@@ -2133,6 +2214,12 @@
           "product_ids": [
             "pkg-rpm-suse-libgcc-s1-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libstdc--6-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+          ]
         }
       ],
       "ids": [
@@ -2145,11 +2232,16 @@
         {
           "category": "description",
           "text": "All CVEs in this gcc update are in libstdc++ only; this runtime library ships no vulnerable code. This statement concerns SUSE-SU-2026:5694-1 in pkg:rpm/suse/libgcc_s1 as a subcomponent of pkg:oci/enforcer?repository_url=registry.suse.com%2Fneuvector%2Fenforcer. It does not assert the status of pkg:rpm/suse/libgcc_s1 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Entrypoint binaries are static Go; no C++ runtime is linked or loaded at execution time. This statement concerns SUSE-SU-2026:5694-1 in pkg:rpm/suse/libstdc++6 as a subcomponent of pkg:oci/enforcer?repository_url=registry.suse.com%2Fneuvector%2Fenforcer. It does not assert the status of pkg:rpm/suse/libstdc++6 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
-          "pkg-rpm-suse-libgcc-s1-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+          "pkg-rpm-suse-libgcc-s1-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer",
+          "pkg-rpm-suse-libstdc--6-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
         ]
       },
       "threats": [
@@ -2158,6 +2250,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libgcc-s1-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libstdc--6-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
           ]
         }
       ]

@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/harvester-vm-import-controller?repository_url=index.docker.io%2Francher%2Fharvester-vm-import-controller",
     "tracking": {
-      "current_release_date": "2026-12-15T12:49:40Z",
+      "current_release_date": "2026-12-15T19:33:54Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -88,10 +88,15 @@
           "date": "2026-12-15T12:49:40Z",
           "number": "14",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-15T19:33:54Z",
+          "number": "15",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "14"
+      "version": "15"
     }
   },
   "product_tree": {
@@ -4429,7 +4434,19 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-qemu-img-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-qemu-pr-helper-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-qemu-tools-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller"
           ]
         }
       ],
@@ -4442,12 +4459,22 @@
       "notes": [
         {
           "category": "description",
+          "text": "QEMU tooling and virtiofsd daemon are not started by the controller entrypoint. This statement concerns SUSE-SU-2026:24877-1 in pkg:rpm/suse/qemu-img as a subcomponent of pkg:oci/harvester-vm-import-controller?repository_url=index.docker.io%2Francher%2Fharvester-vm-import-controller. It does not assert the status of pkg:rpm/suse/qemu-img when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "QEMU PR helper binary not invoked by Go-based VM import K8s controller. This statement concerns SUSE-SU-2026:24877-1 in pkg:rpm/suse/qemu-pr-helper as a subcomponent of pkg:oci/harvester-vm-import-controller?repository_url=index.docker.io%2Francher%2Fharvester-vm-import-controller. It does not assert the status of pkg:rpm/suse/qemu-pr-helper when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "QEMU tooling and virtiofsd daemon are not started by the controller entrypoint. This statement concerns SUSE-SU-2026:24877-1 in pkg:rpm/suse/qemu-tools as a subcomponent of pkg:oci/harvester-vm-import-controller?repository_url=index.docker.io%2Francher%2Fharvester-vm-import-controller. It does not assert the status of pkg:rpm/suse/qemu-tools when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
-          "pkg-rpm-suse-qemu-pr-helper-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller"
+          "pkg-rpm-suse-qemu-img-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller",
+          "pkg-rpm-suse-qemu-pr-helper-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller",
+          "pkg-rpm-suse-qemu-tools-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller"
         ]
       },
       "threats": [
@@ -4455,7 +4482,21 @@
           "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-qemu-img-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-qemu-pr-helper-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-qemu-tools-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller"
           ]
         }
       ]
@@ -4942,6 +4983,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-python313-base-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-virtiofsd-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25171-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "QEMU tooling and virtiofsd daemon are not started by the controller entrypoint. This statement concerns SUSE-SU-2026:25171-1 in pkg:rpm/suse/virtiofsd as a subcomponent of pkg:oci/harvester-vm-import-controller?repository_url=index.docker.io%2Francher%2Fharvester-vm-import-controller. It does not assert the status of pkg:rpm/suse/virtiofsd when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-virtiofsd-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-virtiofsd-in-pkg-oci-harvester-vm-import-controller-repository-url-index-docker-io-2Francher-2Fharvester-vm-import-controller"
           ]
         }
       ]
