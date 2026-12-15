@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/longhorn-instance-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-instance-manager",
     "tracking": {
-      "current_release_date": "2026-12-14T11:59:08Z",
+      "current_release_date": "2026-12-15T19:33:54Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -53,10 +53,15 @@
           "date": "2026-12-14T11:59:08Z",
           "number": "7",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-15T19:33:54Z",
+          "number": "8",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "7"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -69,6 +74,28 @@
           "product_id": "pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager",
           "product_identification_helper": {
             "purl": "pkg:oci/longhorn-instance-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-instance-manager"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:pypi/cryptography@46.0.5",
+        "product": {
+          "name": "pkg:pypi/cryptography@46.0.5",
+          "product_id": "pkg-pypi-cryptography-46-0-5",
+          "product_identification_helper": {
+            "purl": "pkg:pypi/cryptography@46.0.5"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:pypi/setuptools@82.0.0",
+        "product": {
+          "name": "pkg:pypi/setuptools@82.0.0",
+          "product_id": "pkg-pypi-setuptools-82-0-0",
+          "product_identification_helper": {
+            "purl": "pkg:pypi/setuptools@82.0.0"
           }
         }
       },
@@ -313,9 +340,38 @@
             "purl": "pkg:rpm/suse/libstdc++6"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libsqlite3-0",
+        "product": {
+          "name": "pkg:rpm/suse/libsqlite3-0",
+          "product_id": "pkg-rpm-suse-libsqlite3-0",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libsqlite3-0"
+          }
+        }
       }
     ],
     "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:pypi/cryptography@46.0.5 as a component of pkg:oci/longhorn-instance-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-instance-manager",
+          "product_id": "pkg-pypi-cryptography-46-0-5-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+        },
+        "product_reference": "pkg-pypi-cryptography-46-0-5",
+        "relates_to_product_reference": "pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:pypi/setuptools@82.0.0 as a component of pkg:oci/longhorn-instance-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-instance-manager",
+          "product_id": "pkg-pypi-setuptools-82-0-0-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+        },
+        "product_reference": "pkg-pypi-setuptools-82-0-0",
+        "relates_to_product_reference": "pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+      },
       {
         "category": "default_component_of",
         "full_product_name": {
@@ -513,10 +569,210 @@
         },
         "product_reference": "pkg-rpm-suse-libstdc--6",
         "relates_to_product_reference": "pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libsqlite3-0 as a component of pkg:oci/longhorn-instance-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-instance-manager",
+          "product_id": "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+        },
+        "product_reference": "pkg-rpm-suse-libsqlite3-0",
+        "relates_to_product_reference": "pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
       }
     ]
   },
   "vulnerabilities": [
+    {
+      "cve": "CVE-2026-39892",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-pypi-cryptography-46-0-5-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Python packages are incidental; the entrypoint is a Go binary that never runs Python. This statement concerns CVE-2026-39892 in pkg:pypi/cryptography@46.0.5 as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-instance-manager. It does not assert the status of pkg:pypi/cryptography@46.0.5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-pypi-cryptography-46-0-5-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-pypi-cryptography-46-0-5-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-59890",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-pypi-setuptools-82-0-0-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Python packages are incidental; the entrypoint is a Go binary that never runs Python. This statement concerns CVE-2026-59890 in pkg:pypi/setuptools@82.0.0 as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-instance-manager. It does not assert the status of pkg:pypi/setuptools@82.0.0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-pypi-setuptools-82-0-0-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-pypi-setuptools-82-0-0-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-69247",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-pypi-cryptography-46-0-5-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Python packages are incidental; the entrypoint is a Go binary that never runs Python. This statement concerns CVE-2026-69247 in pkg:pypi/cryptography@46.0.5 as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-instance-manager. It does not assert the status of pkg:pypi/cryptography@46.0.5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-pypi-cryptography-46-0-5-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-pypi-cryptography-46-0-5-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-69248",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-pypi-cryptography-46-0-5-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Python packages are incidental; the entrypoint is a Go binary that never runs Python. This statement concerns CVE-2026-69248 in pkg:pypi/cryptography@46.0.5 as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-instance-manager. It does not assert the status of pkg:pypi/cryptography@46.0.5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-pypi-cryptography-46-0-5-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-pypi-cryptography-46-0-5-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-69249",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-pypi-cryptography-46-0-5-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Python packages are incidental; the entrypoint is a Go binary that never runs Python. This statement concerns CVE-2026-69249 in pkg:pypi/cryptography@46.0.5 as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-instance-manager. It does not assert the status of pkg:pypi/cryptography@46.0.5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-pypi-cryptography-46-0-5-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-pypi-cryptography-46-0-5-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-pypi-cryptography-46-0-5-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "GHSA",
+          "text": "GHSA-537c-gmf6-5ccf"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Python packages are incidental; the entrypoint is a Go binary that never runs Python. This statement concerns GHSA-537c-gmf6-5ccf in pkg:pypi/cryptography@46.0.5 as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-instance-manager. It does not assert the status of pkg:pypi/cryptography@46.0.5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-pypi-cryptography-46-0-5-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-pypi-cryptography-46-0-5-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+          ]
+        }
+      ]
+    },
     {
       "flags": [
         {
@@ -1089,6 +1345,42 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libstdc--6-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5728-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No SQLite database is opened at runtime; the library is never loaded by the entrypoint. This statement concerns SUSE-SU-2026:5728-1 in pkg:rpm/suse/libsqlite3-0 as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-instance-manager. It does not assert the status of pkg:rpm/suse/libsqlite3-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-longhorn-instance-manager-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-instance-manager"
           ]
         }
       ]

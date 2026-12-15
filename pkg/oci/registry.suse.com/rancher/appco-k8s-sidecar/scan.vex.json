@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/appco-k8s-sidecar?repository_url=registry.suse.com%2Francher%2Fappco-k8s-sidecar",
     "tracking": {
-      "current_release_date": "2026-12-13T14:29:00Z",
+      "current_release_date": "2026-12-15T19:33:54Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -48,10 +48,15 @@
           "date": "2026-12-13T14:29:00Z",
           "number": "6",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-15T19:33:54Z",
+          "number": "7",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -425,6 +430,15 @@
           "product_id": "pkg-rpm-suse-libstdc--6-in-pkg-oci-appco-k8s-sidecar-repository-url-registry-suse-com-2Francher-2Fappco-k8s-sidecar"
         },
         "product_reference": "pkg-rpm-suse-libstdc--6",
+        "relates_to_product_reference": "pkg-oci-appco-k8s-sidecar-repository-url-registry-suse-com-2Francher-2Fappco-k8s-sidecar"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libsqlite3-0 as a component of pkg:oci/appco-k8s-sidecar?repository_url=registry.suse.com%2Francher%2Fappco-k8s-sidecar",
+          "product_id": "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-appco-k8s-sidecar-repository-url-registry-suse-com-2Francher-2Fappco-k8s-sidecar"
+        },
+        "product_reference": "pkg-rpm-suse-libsqlite3-0",
         "relates_to_product_reference": "pkg-oci-appco-k8s-sidecar-repository-url-registry-suse-com-2Francher-2Fappco-k8s-sidecar"
       }
     ]
@@ -1249,6 +1263,42 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libstdc--6-in-pkg-oci-appco-k8s-sidecar-repository-url-registry-suse-com-2Francher-2Fappco-k8s-sidecar"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-appco-k8s-sidecar-repository-url-registry-suse-com-2Francher-2Fappco-k8s-sidecar"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5728-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No SQLite database is opened at runtime; the library is never loaded by the entrypoint. This statement concerns SUSE-SU-2026:5728-1 in pkg:rpm/suse/libsqlite3-0 as a subcomponent of pkg:oci/appco-k8s-sidecar?repository_url=registry.suse.com%2Francher%2Fappco-k8s-sidecar. It does not assert the status of pkg:rpm/suse/libsqlite3-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-appco-k8s-sidecar-repository-url-registry-suse-com-2Francher-2Fappco-k8s-sidecar"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-appco-k8s-sidecar-repository-url-registry-suse-com-2Francher-2Fappco-k8s-sidecar"
           ]
         }
       ]
