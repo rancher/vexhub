@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/fluent-bit?repository_url=stgregistry.suse.com%2Francher%2Ffluent-bit",
     "tracking": {
-      "current_release_date": "2026-12-15T12:49:40Z",
+      "current_release_date": "2026-12-16T14:23:24Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -53,10 +53,15 @@
           "date": "2026-12-15T12:49:40Z",
           "number": "7",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-16T14:23:24Z",
+          "number": "8",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "7"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -643,6 +648,39 @@
             "purl": "pkg:rpm/suse/zypper"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/glibc-devel",
+        "product": {
+          "name": "pkg:rpm/suse/glibc-devel",
+          "product_id": "pkg-rpm-suse-glibc-devel",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/glibc-devel"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libgpgme11",
+        "product": {
+          "name": "pkg:rpm/suse/libgpgme11",
+          "product_id": "pkg-rpm-suse-libgpgme11",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libgpgme11"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libopenssl-3-devel",
+        "product": {
+          "name": "pkg:rpm/suse/libopenssl-3-devel",
+          "product_id": "pkg-rpm-suse-libopenssl-3-devel",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libopenssl-3-devel"
+          }
+        }
       }
     ],
     "relationships": [
@@ -1112,6 +1150,33 @@
           "product_id": "pkg-rpm-suse-zypper-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
         },
         "product_reference": "pkg-rpm-suse-zypper",
+        "relates_to_product_reference": "pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/glibc-devel as a component of pkg:oci/fluent-bit?repository_url=stgregistry.suse.com%2Francher%2Ffluent-bit",
+          "product_id": "pkg-rpm-suse-glibc-devel-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+        },
+        "product_reference": "pkg-rpm-suse-glibc-devel",
+        "relates_to_product_reference": "pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libgpgme11 as a component of pkg:oci/fluent-bit?repository_url=stgregistry.suse.com%2Francher%2Ffluent-bit",
+          "product_id": "pkg-rpm-suse-libgpgme11-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+        },
+        "product_reference": "pkg-rpm-suse-libgpgme11",
+        "relates_to_product_reference": "pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libopenssl-3-devel as a component of pkg:oci/fluent-bit?repository_url=stgregistry.suse.com%2Francher%2Ffluent-bit",
+          "product_id": "pkg-rpm-suse-libopenssl-3-devel-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+        },
+        "product_reference": "pkg-rpm-suse-libopenssl-3-devel",
         "relates_to_product_reference": "pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
       }
     ]
@@ -2337,6 +2402,114 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-zypper-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-devel-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5830-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Development headers only; the package ships no executable code run at container runtime. This statement concerns SUSE-SU-2026:5830-1 in pkg:rpm/suse/glibc-devel as a subcomponent of pkg:oci/fluent-bit?repository_url=stgregistry.suse.com%2Francher%2Ffluent-bit. It does not assert the status of pkg:rpm/suse/glibc-devel when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-glibc-devel-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-devel-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libgpgme11-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5840-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libgpgme is only linked by libzypp package management. This statement concerns SUSE-SU-2026:5840-1 in pkg:rpm/suse/libgpgme11 as a subcomponent of pkg:oci/fluent-bit?repository_url=stgregistry.suse.com%2Francher%2Ffluent-bit. It does not assert the status of pkg:rpm/suse/libgpgme11 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libgpgme11-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libgpgme11-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-devel-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5946-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Development headers only; the package ships no executable code run at container runtime. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl-3-devel as a subcomponent of pkg:oci/fluent-bit?repository_url=stgregistry.suse.com%2Francher%2Ffluent-bit. It does not assert the status of pkg:rpm/suse/libopenssl-3-devel when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libopenssl-3-devel-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-devel-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
           ]
         }
       ]
