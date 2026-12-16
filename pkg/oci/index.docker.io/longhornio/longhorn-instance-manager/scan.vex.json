@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/longhorn-instance-manager?repository_url=index.docker.io%2Flonghornio%2Flonghorn-instance-manager",
     "tracking": {
-      "current_release_date": "2026-12-15T12:49:40Z",
+      "current_release_date": "2026-12-16T01:29:57Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -113,10 +113,15 @@
           "date": "2026-12-15T12:49:40Z",
           "number": "19",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-16T01:29:57Z",
+          "number": "20",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "19"
+      "version": "20"
     }
   },
   "product_tree": {
@@ -1374,6 +1379,28 @@
             "purl": "pkg:rpm/suse/libstdc++6"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libgpgme11",
+        "product": {
+          "name": "pkg:rpm/suse/libgpgme11",
+          "product_id": "pkg-rpm-suse-libgpgme11",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libgpgme11"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libzstd1",
+        "product": {
+          "name": "pkg:rpm/suse/libzstd1",
+          "product_id": "pkg-rpm-suse-libzstd1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libzstd1"
+          }
+        }
       }
     ],
     "relationships": [
@@ -2590,6 +2617,24 @@
           "product_id": "pkg-rpm-suse-libstdc--6-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
         },
         "product_reference": "pkg-rpm-suse-libstdc--6",
+        "relates_to_product_reference": "pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libgpgme11 as a component of pkg:oci/longhorn-instance-manager?repository_url=index.docker.io%2Flonghornio%2Flonghorn-instance-manager",
+          "product_id": "pkg-rpm-suse-libgpgme11-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+        },
+        "product_reference": "pkg-rpm-suse-libgpgme11",
+        "relates_to_product_reference": "pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libzstd1 as a component of pkg:oci/longhorn-instance-manager?repository_url=index.docker.io%2Flonghornio%2Flonghorn-instance-manager",
+          "product_id": "pkg-rpm-suse-libzstd1-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+        },
+        "product_reference": "pkg-rpm-suse-libzstd1",
         "relates_to_product_reference": "pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
       }
     ]
@@ -10442,6 +10487,204 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-zypper-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-devel-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5830-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "gettext flaw needs attacker-controlled LANGUAGE env var; env is operator-set in the pod. This statement concerns SUSE-SU-2026:5830-1 in pkg:rpm/suse/glibc as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=index.docker.io%2Flonghornio%2Flonghorn-instance-manager. It does not assert the status of pkg:rpm/suse/glibc when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Development/header package; no runtime component of the image loads or executes it. This statement concerns SUSE-SU-2026:5830-1 in pkg:rpm/suse/glibc-devel as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=index.docker.io%2Flonghornio%2Flonghorn-instance-manager. It does not assert the status of pkg:rpm/suse/glibc-devel when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-glibc-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager",
+          "pkg-rpm-suse-glibc-devel-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-devel-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libgpgme11-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5840-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "gpgme is an incidental RPM dependency; no GPG operation runs in the container entrypoint. This statement concerns SUSE-SU-2026:5840-1 in pkg:rpm/suse/libgpgme11 as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=index.docker.io%2Flonghornio%2Flonghorn-instance-manager. It does not assert the status of pkg:rpm/suse/libgpgme11 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libgpgme11-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libgpgme11-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libexpat1-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5921-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libexpat is not in the runtime link closure of the entrypoint and no XML is parsed. This statement concerns SUSE-SU-2026:5921-1 in pkg:rpm/suse/libexpat1 as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=index.docker.io%2Flonghornio%2Flonghorn-instance-manager. It does not assert the status of pkg:rpm/suse/libexpat1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libexpat1-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libexpat1-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-devel-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5946-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Development/header package; no runtime component of the image loads or executes it. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl-3-devel as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=index.docker.io%2Flonghornio%2Flonghorn-instance-manager. It does not assert the status of pkg:rpm/suse/libopenssl-3-devel when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libopenssl-3-devel-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-devel-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5956-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libzstd is not in the runtime link closure of the image entrypoint. This statement concerns SUSE-SU-2026:5956-1 in pkg:rpm/suse/libzstd1 as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=index.docker.io%2Flonghornio%2Flonghorn-instance-manager. It does not assert the status of pkg:rpm/suse/libzstd1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libzstd1-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-longhorn-instance-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-instance-manager"
           ]
         }
       ]
