@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/fleet?repository_url=index.docker.io%2Francher%2Ffleet",
     "tracking": {
-      "current_release_date": "2026-12-15T12:49:40Z",
+      "current_release_date": "2026-12-16T14:23:24Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -78,10 +78,15 @@
           "date": "2026-12-15T12:49:40Z",
           "number": "12",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-16T14:23:24Z",
+          "number": "13",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "12"
+      "version": "13"
     }
   },
   "product_tree": {
@@ -657,6 +662,17 @@
             "purl": "pkg:rpm/suse/zypper"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libgpgme11",
+        "product": {
+          "name": "pkg:rpm/suse/libgpgme11",
+          "product_id": "pkg-rpm-suse-libgpgme11",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libgpgme11"
+          }
+        }
       }
     ],
     "relationships": [
@@ -1207,6 +1223,15 @@
           "product_id": "pkg-rpm-suse-zypper-in-pkg-oci-fleet-repository-url-index-docker-io-2Francher-2Ffleet"
         },
         "product_reference": "pkg-rpm-suse-zypper",
+        "relates_to_product_reference": "pkg-oci-fleet-repository-url-index-docker-io-2Francher-2Ffleet"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libgpgme11 as a component of pkg:oci/fleet?repository_url=index.docker.io%2Francher%2Ffleet",
+          "product_id": "pkg-rpm-suse-libgpgme11-in-pkg-oci-fleet-repository-url-index-docker-io-2Francher-2Ffleet"
+        },
+        "product_reference": "pkg-rpm-suse-libgpgme11",
         "relates_to_product_reference": "pkg-oci-fleet-repository-url-index-docker-io-2Francher-2Ffleet"
       }
     ]
@@ -5006,6 +5031,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-zypper-in-pkg-oci-fleet-repository-url-index-docker-io-2Francher-2Ffleet"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libgpgme11-in-pkg-oci-fleet-repository-url-index-docker-io-2Francher-2Ffleet"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5840-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libgpgme is only linked by libzypp package management. This statement concerns SUSE-SU-2026:5840-1 in pkg:rpm/suse/libgpgme11 as a subcomponent of pkg:oci/fleet?repository_url=index.docker.io%2Francher%2Ffleet. It does not assert the status of pkg:rpm/suse/libgpgme11 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libgpgme11-in-pkg-oci-fleet-repository-url-index-docker-io-2Francher-2Ffleet"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libgpgme11-in-pkg-oci-fleet-repository-url-index-docker-io-2Francher-2Ffleet"
           ]
         }
       ]
