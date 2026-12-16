@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Flonghornio%2Fsupport-bundle-kit",
     "tracking": {
-      "current_release_date": "2026-12-16T14:23:24Z",
+      "current_release_date": "2026-12-16T20:16:02Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -68,10 +68,15 @@
           "date": "2026-12-16T14:23:24Z",
           "number": "10",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-16T20:16:02Z",
+          "number": "11",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "10"
+      "version": "11"
     }
   },
   "product_tree": {
@@ -573,12 +578,34 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/glibc",
+        "product": {
+          "name": "pkg:rpm/suse/glibc",
+          "product_id": "pkg-rpm-suse-glibc",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/glibc"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/libgpgme11",
         "product": {
           "name": "pkg:rpm/suse/libgpgme11",
           "product_id": "pkg-rpm-suse-libgpgme11",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/libgpgme11"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libzstd1",
+        "product": {
+          "name": "pkg:rpm/suse/libzstd1",
+          "product_id": "pkg-rpm-suse-libzstd1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libzstd1"
           }
         }
       }
@@ -1055,10 +1082,28 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:rpm/suse/glibc as a component of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Flonghornio%2Fsupport-bundle-kit",
+          "product_id": "pkg-rpm-suse-glibc-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+        },
+        "product_reference": "pkg-rpm-suse-glibc",
+        "relates_to_product_reference": "pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:rpm/suse/libgpgme11 as a component of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Flonghornio%2Fsupport-bundle-kit",
           "product_id": "pkg-rpm-suse-libgpgme11-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
         },
         "product_reference": "pkg-rpm-suse-libgpgme11",
+        "relates_to_product_reference": "pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libzstd1 as a component of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Flonghornio%2Fsupport-bundle-kit",
+          "product_id": "pkg-rpm-suse-libzstd1-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+        },
+        "product_reference": "pkg-rpm-suse-libzstd1",
         "relates_to_product_reference": "pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
       }
     ]
@@ -3641,6 +3686,42 @@
     {
       "flags": [
         {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5830-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No sshd/login trust boundary; LANGUAGE env is set by the orchestrator. This statement concerns SUSE-SU-2026:5830-1 in pkg:rpm/suse/glibc as a subcomponent of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Flonghornio%2Fsupport-bundle-kit. It does not assert the status of pkg:rpm/suse/glibc when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-glibc-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libgpgme11-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
@@ -3670,6 +3751,114 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libgpgme11-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5946-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "FIPS provider module implements neither QUIC nor AES-GCM-SIV; CVE-2026-88822/88823 code is absent. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl-3-fips-provider as a subcomponent of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Flonghornio%2Fsupport-bundle-kit. It does not assert the status of pkg:rpm/suse/libopenssl-3-fips-provider when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "OpenSSL 3.2.3 predates the affected 3.5.0-3.5.10 and 4.x code; QUIC auto peer detect not present. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Flonghornio%2Fsupport-bundle-kit. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "openssl CLI does not use QUIC auto peer detection nor multi-chunk AES-GCM-SIV AAD updates. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Flonghornio%2Fsupport-bundle-kit. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit",
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit",
+          "pkg-rpm-suse-openssl-3-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5956-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libzstd is only linked by zypper/rpm/systemd tooling. This statement concerns SUSE-SU-2026:5956-1 in pkg:rpm/suse/libzstd1 as a subcomponent of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Flonghornio%2Fsupport-bundle-kit. It does not assert the status of pkg:rpm/suse/libzstd1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libzstd1-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Flonghornio-2Fsupport-bundle-kit"
           ]
         }
       ]

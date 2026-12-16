@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/longhorn-instance-manager?repository_url=stgregistry.suse.com%2Flonghornio%2Flonghorn-instance-manager",
     "tracking": {
-      "current_release_date": "2026-12-16T01:29:57Z",
+      "current_release_date": "2026-12-16T20:16:02Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -83,10 +83,15 @@
           "date": "2026-12-16T01:29:57Z",
           "number": "13",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-16T20:16:02Z",
+          "number": "14",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "13"
+      "version": "14"
     }
   },
   "product_tree": {
@@ -10589,6 +10594,24 @@
           "product_ids": [
             "pkg-rpm-suse-libopenssl-3-devel-in-pkg-oci-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Flonghornio-2Flonghorn-instance-manager"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Flonghornio-2Flonghorn-instance-manager"
+          ]
         }
       ],
       "ids": [
@@ -10601,11 +10624,26 @@
         {
           "category": "description",
           "text": "Development/header package; no runtime component of the image loads or executes it. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl-3-devel as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=stgregistry.suse.com%2Flonghornio%2Flonghorn-instance-manager. It does not assert the status of pkg:rpm/suse/libopenssl-3-devel when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "FIPS provider module implements neither QUIC nor AES-GCM-SIV; CVE-2026-88822/88823 code is absent. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl-3-fips-provider as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=stgregistry.suse.com%2Flonghornio%2Flonghorn-instance-manager. It does not assert the status of pkg:rpm/suse/libopenssl-3-fips-provider when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "OpenSSL 3.2.3 predates the affected 3.5.0-3.5.10 and 4.x code; QUIC auto peer detect not present. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=stgregistry.suse.com%2Flonghornio%2Flonghorn-instance-manager. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "openssl CLI does not use QUIC auto peer detection nor multi-chunk AES-GCM-SIV AAD updates. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/longhorn-instance-manager?repository_url=stgregistry.suse.com%2Flonghornio%2Flonghorn-instance-manager. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
-          "pkg-rpm-suse-libopenssl-3-devel-in-pkg-oci-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Flonghornio-2Flonghorn-instance-manager"
+          "pkg-rpm-suse-libopenssl-3-devel-in-pkg-oci-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Flonghornio-2Flonghorn-instance-manager",
+          "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Flonghornio-2Flonghorn-instance-manager",
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Flonghornio-2Flonghorn-instance-manager",
+          "pkg-rpm-suse-openssl-3-in-pkg-oci-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Flonghornio-2Flonghorn-instance-manager"
         ]
       },
       "threats": [
@@ -10614,6 +10652,27 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libopenssl-3-devel-in-pkg-oci-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Flonghornio-2Flonghorn-instance-manager"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-longhorn-instance-manager-repository-url-stgregistry-suse-com-2Flonghornio-2Flonghorn-instance-manager"
           ]
         }
       ]
