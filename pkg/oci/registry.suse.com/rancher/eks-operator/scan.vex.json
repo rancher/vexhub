@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/eks-operator?repository_url=registry.suse.com%2Francher%2Feks-operator",
     "tracking": {
-      "current_release_date": "2026-12-13T14:29:00Z",
+      "current_release_date": "2026-12-16T20:16:02Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -48,10 +48,15 @@
           "date": "2026-12-13T14:29:00Z",
           "number": "6",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-16T20:16:02Z",
+          "number": "7",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -198,6 +203,15 @@
           "product_id": "pkg-rpm-suse-libstdc--6-in-pkg-oci-eks-operator-repository-url-registry-suse-com-2Francher-2Feks-operator"
         },
         "product_reference": "pkg-rpm-suse-libstdc--6",
+        "relates_to_product_reference": "pkg-oci-eks-operator-repository-url-registry-suse-com-2Francher-2Feks-operator"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/glibc as a component of pkg:oci/eks-operator?repository_url=registry.suse.com%2Francher%2Feks-operator",
+          "product_id": "pkg-rpm-suse-glibc-in-pkg-oci-eks-operator-repository-url-registry-suse-com-2Francher-2Feks-operator"
+        },
+        "product_reference": "pkg-rpm-suse-glibc",
         "relates_to_product_reference": "pkg-oci-eks-operator-repository-url-registry-suse-com-2Francher-2Feks-operator"
       }
     ]
@@ -487,6 +501,42 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libstdc--6-in-pkg-oci-eks-operator-repository-url-registry-suse-com-2Francher-2Feks-operator"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-eks-operator-repository-url-registry-suse-com-2Francher-2Feks-operator"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5830-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No sshd/login trust boundary; LANGUAGE env is set by the orchestrator. This statement concerns SUSE-SU-2026:5830-1 in pkg:rpm/suse/glibc as a subcomponent of pkg:oci/eks-operator?repository_url=registry.suse.com%2Francher%2Feks-operator. It does not assert the status of pkg:rpm/suse/glibc when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-glibc-in-pkg-oci-eks-operator-repository-url-registry-suse-com-2Francher-2Feks-operator"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-eks-operator-repository-url-registry-suse-com-2Francher-2Feks-operator"
           ]
         }
       ]
