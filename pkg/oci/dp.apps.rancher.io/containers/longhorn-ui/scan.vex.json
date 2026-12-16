@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/longhorn-ui?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-ui",
     "tracking": {
-      "current_release_date": "2026-12-15T12:49:40Z",
+      "current_release_date": "2026-12-16T01:29:57Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -38,10 +38,15 @@
           "date": "2026-12-15T12:49:40Z",
           "number": "4",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-16T01:29:57Z",
+          "number": "5",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -122,6 +127,17 @@
             "purl": "pkg:rpm/suse/libstdc++6"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/glibc",
+        "product": {
+          "name": "pkg:rpm/suse/glibc",
+          "product_id": "pkg-rpm-suse-glibc",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/glibc"
+          }
+        }
       }
     ],
     "relationships": [
@@ -177,6 +193,15 @@
           "product_id": "pkg-rpm-suse-libstdc--6-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
         },
         "product_reference": "pkg-rpm-suse-libstdc--6",
+        "relates_to_product_reference": "pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/glibc as a component of pkg:oci/longhorn-ui?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-ui",
+          "product_id": "pkg-rpm-suse-glibc-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+        },
+        "product_reference": "pkg-rpm-suse-glibc",
         "relates_to_product_reference": "pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
       }
     ]
@@ -376,6 +401,78 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libstdc--6-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5830-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "gettext flaw needs attacker-controlled LANGUAGE env var; env is operator-set in the pod. This statement concerns SUSE-SU-2026:5830-1 in pkg:rpm/suse/glibc as a subcomponent of pkg:oci/longhorn-ui?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-ui. It does not assert the status of pkg:rpm/suse/glibc when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-glibc-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libexpat1-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5921-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libexpat is not in the runtime link closure of the entrypoint and no XML is parsed. This statement concerns SUSE-SU-2026:5921-1 in pkg:rpm/suse/libexpat1 as a subcomponent of pkg:oci/longhorn-ui?repository_url=dp.apps.rancher.io%2Fcontainers%2Flonghorn-ui. It does not assert the status of pkg:rpm/suse/libexpat1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libexpat1-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libexpat1-in-pkg-oci-longhorn-ui-repository-url-dp-apps-rancher-io-2Fcontainers-2Flonghorn-ui"
           ]
         }
       ]
