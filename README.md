@@ -33,7 +33,7 @@ SUSE's Rancher Prime VEX reports are distributed in three formats:
   [`rancher.openvex.json.gz`]. Deprecated, switch to the CSAF-VEX report if you
   use the standalone version.
 
-#### Note
+## Note
 
 The standalone OpenVEX report, while it is still updated together with the
 CSAF-VEX version, is considered deprecated. This means that at some point in
