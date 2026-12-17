@@ -1,6 +1,6 @@
 # SUSE Cloud Native VEX Hub repository
 
-SUSE Cloud Natives's VEX Hub repository contains a collection of [VEX]
+The SUSE Cloud Native VEX Hub repository contains a collection of [VEX]
 (Vulnerability-Exploitability eXchange) related reports for Rancher Prime,
 Rancher community, RKE2, K3s, Virtualization (Harvester), Storage (Longhorn),
 Observability (StackState) and other container and cloud native products from
