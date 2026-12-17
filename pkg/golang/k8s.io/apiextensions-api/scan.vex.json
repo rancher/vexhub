@@ -1,0 +1,476 @@
+{
+  "document": {
+    "category": "csaf_vex",
+    "csaf_version": "2.0",
+    "lang": "en",
+    "publisher": {
+      "category": "vendor",
+      "name": "Rancher Security team",
+      "namespace": "https://github.com/rancher"
+    },
+    "title": "Rancher VEX report for pkg:golang/k8s.io/apiextensions-api",
+    "tracking": {
+      "current_release_date": "2026-12-17T03:45:34Z",
+      "generator": {
+        "engine": {
+          "name": "rancher/image-scanning"
+        }
+      },
+      "id": "pkg:golang/k8s.io/apiextensions-api",
+      "initial_release_date": "2026-12-17T03:45:34Z",
+      "revision_history": [
+        {
+          "date": "2026-12-17T03:45:34Z",
+          "number": "1",
+          "summary": "CSAF-VEX report made by SUSE Rancher for pkg:golang/k8s.io/apiextensions-api"
+        }
+      ],
+      "status": "final",
+      "version": "1"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "category": "product_name",
+        "name": "pkg:golang/k8s.io/apiextensions-api",
+        "product": {
+          "name": "pkg:golang/k8s.io/apiextensions-api",
+          "product_id": "pkg-golang-k8s-io-apiextensions-api",
+          "product_identification_helper": {
+            "purl": "pkg:golang/k8s.io/apiextensions-api"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:golang/stdlib@v1.27.0",
+        "product": {
+          "name": "pkg:golang/stdlib@v1.27.0",
+          "product_id": "pkg-golang-stdlib-v1-27-0",
+          "product_identification_helper": {
+            "purl": "pkg:golang/stdlib@v1.27.0"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:golang/k8s.io/apiextensions-api@v1.38.0-k3s1",
+        "product": {
+          "name": "pkg:golang/k8s.io/apiextensions-api@v1.38.0-k3s1",
+          "product_id": "pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1",
+          "product_identification_helper": {
+            "purl": "pkg:golang/k8s.io/apiextensions-api@v1.38.0-k3s1"
+          }
+        }
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:golang/stdlib@v1.27.0 as a component of pkg:golang/k8s.io/apiextensions-api",
+          "product_id": "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api"
+        },
+        "product_reference": "pkg-golang-stdlib-v1-27-0",
+        "relates_to_product_reference": "pkg-golang-k8s-io-apiextensions-api"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:golang/stdlib@v1.27.0 as a component of pkg:golang/k8s.io/apiextensions-api@v1.38.0-k3s1",
+          "product_id": "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+        },
+        "product_reference": "pkg-golang-stdlib-v1-27-0",
+        "relates_to_product_reference": "pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-56857",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "GO",
+          "text": "GO-2026-6604"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-56857 in pkg:golang/stdlib@v1.27.0 as a subcomponent of pkg:golang/k8s.io/apiextensions-api. It does not assert the status of pkg:golang/stdlib@v1.27.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-56857 in pkg:golang/stdlib@v1.27.0 as a subcomponent of pkg:golang/k8s.io/apiextensions-api@v1.38.0-k3s1. It does not assert the status of pkg:golang/stdlib@v1.27.0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api",
+          "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-78663",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "GO",
+          "text": "GO-2026-6612"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-78663 in pkg:golang/stdlib@v1.27.0 as a subcomponent of pkg:golang/k8s.io/apiextensions-api. It does not assert the status of pkg:golang/stdlib@v1.27.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-78663 in pkg:golang/stdlib@v1.27.0 as a subcomponent of pkg:golang/k8s.io/apiextensions-api@v1.38.0-k3s1. It does not assert the status of pkg:golang/stdlib@v1.27.0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api",
+          "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-78667",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "GO",
+          "text": "GO-2026-6609"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-78667 in pkg:golang/stdlib@v1.27.0 as a subcomponent of pkg:golang/k8s.io/apiextensions-api. It does not assert the status of pkg:golang/stdlib@v1.27.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-78667 in pkg:golang/stdlib@v1.27.0 as a subcomponent of pkg:golang/k8s.io/apiextensions-api@v1.38.0-k3s1. It does not assert the status of pkg:golang/stdlib@v1.27.0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api",
+          "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-94448",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "GO",
+          "text": "GO-2026-6599"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-94448 in pkg:golang/stdlib@v1.27.0 as a subcomponent of pkg:golang/k8s.io/apiextensions-api. It does not assert the status of pkg:golang/stdlib@v1.27.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-94448 in pkg:golang/stdlib@v1.27.0 as a subcomponent of pkg:golang/k8s.io/apiextensions-api@v1.38.0-k3s1. It does not assert the status of pkg:golang/stdlib@v1.27.0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api",
+          "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-97030",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "GO",
+          "text": "GO-2026-6600"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97030 in pkg:golang/stdlib@v1.27.0 as a subcomponent of pkg:golang/k8s.io/apiextensions-api. It does not assert the status of pkg:golang/stdlib@v1.27.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97030 in pkg:golang/stdlib@v1.27.0 as a subcomponent of pkg:golang/k8s.io/apiextensions-api@v1.38.0-k3s1. It does not assert the status of pkg:golang/stdlib@v1.27.0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api",
+          "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-97048",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "GO",
+          "text": "GO-2026-7037"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97048 in pkg:golang/stdlib@v1.27.0 as a subcomponent of pkg:golang/k8s.io/apiextensions-api. It does not assert the status of pkg:golang/stdlib@v1.27.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97048 in pkg:golang/stdlib@v1.27.0 as a subcomponent of pkg:golang/k8s.io/apiextensions-api@v1.38.0-k3s1. It does not assert the status of pkg:golang/stdlib@v1.27.0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api",
+          "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-97049",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "GO",
+          "text": "GO-2026-7039"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97049 in pkg:golang/stdlib@v1.27.0 as a subcomponent of pkg:golang/k8s.io/apiextensions-api. It does not assert the status of pkg:golang/stdlib@v1.27.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97049 in pkg:golang/stdlib@v1.27.0 as a subcomponent of pkg:golang/k8s.io/apiextensions-api@v1.38.0-k3s1. It does not assert the status of pkg:golang/stdlib@v1.27.0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api",
+          "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-api-v1-38-0-k3s1"
+          ]
+        }
+      ]
+    }
+  ]
+}

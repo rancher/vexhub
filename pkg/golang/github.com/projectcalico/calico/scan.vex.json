@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:golang/github.com/projectcalico/calico",
     "tracking": {
-      "current_release_date": "2026-12-11T07:06:10Z",
+      "current_release_date": "2026-12-17T03:45:34Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -58,10 +58,15 @@
           "date": "2026-12-11T07:06:10Z",
           "number": "8",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-17T03:45:34Z",
+          "number": "9",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "8"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -1647,6 +1652,17 @@
           "product_id": "pkg-golang-google-golang-org-grpc-v1-82-1",
           "product_identification_helper": {
             "purl": "pkg:golang/google.golang.org/grpc@v1.82.1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:golang/stdlib@v1.27.4",
+        "product": {
+          "name": "pkg:golang/stdlib@v1.27.4",
+          "product_id": "pkg-golang-stdlib-v1-27-4",
+          "product_identification_helper": {
+            "purl": "pkg:golang/stdlib@v1.27.4"
           }
         }
       },
@@ -3651,6 +3667,24 @@
         },
         "product_reference": "pkg-golang-google-golang-org-grpc-v1-82-1",
         "relates_to_product_reference": "pkg-golang-github-com-projectcalico-calico-v3-32-1"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:golang/stdlib@v1.27.4 as a component of pkg:golang/github.com/projectcalico/calico",
+          "product_id": "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico"
+        },
+        "product_reference": "pkg-golang-stdlib-v1-27-4",
+        "relates_to_product_reference": "pkg-golang-github-com-projectcalico-calico"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:golang/stdlib@v1.27.4 as a component of pkg:golang/github.com/projectcalico/calico@v3.33.1",
+          "product_id": "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
+        },
+        "product_reference": "pkg-golang-stdlib-v1-27-4",
+        "relates_to_product_reference": "pkg-golang-github-com-projectcalico-calico-v3-33-1"
       },
       {
         "category": "default_component_of",
@@ -37794,9 +37828,21 @@
           ]
         },
         {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-25-12-in-pkg-golang-github-com-projectcalico-calico"
+          ]
+        },
+        {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-25-14-in-pkg-golang-github-com-projectcalico-calico"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico"
           ]
         },
         {
@@ -37809,6 +37855,12 @@
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
           ]
         }
       ],
@@ -37833,7 +37885,15 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97044 in pkg:golang/stdlib@v1.25.12 as a subcomponent of pkg:golang/github.com/projectcalico/calico. It does not assert the status of pkg:golang/stdlib@v1.25.12 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97044 in pkg:golang/stdlib@v1.25.14 as a subcomponent of pkg:golang/github.com/projectcalico/calico. It does not assert the status of pkg:golang/stdlib@v1.25.14 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97044 in pkg:golang/stdlib@v1.27.4 as a subcomponent of pkg:golang/github.com/projectcalico/calico. It does not assert the status of pkg:golang/stdlib@v1.27.4 when used independently or in other products."
         },
         {
           "category": "description",
@@ -37842,6 +37902,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97044 in pkg:golang/stdlib@v1.25.11 as a subcomponent of pkg:golang/github.com/projectcalico/calico@v3.32.1. It does not assert the status of pkg:golang/stdlib@v1.25.11 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97044 in pkg:golang/stdlib@v1.27.4 as a subcomponent of pkg:golang/github.com/projectcalico/calico@v3.33.1. It does not assert the status of pkg:golang/stdlib@v1.27.4 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -37849,9 +37913,12 @@
           "pkg-golang-golang-org-2Fx-2Fnet-v0-56-0-in-pkg-golang-github-com-projectcalico-calico",
           "pkg-golang-golang-org-2Fx-2Fnet-v0-58-0-in-pkg-golang-github-com-projectcalico-calico",
           "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico",
+          "pkg-golang-stdlib-v1-25-12-in-pkg-golang-github-com-projectcalico-calico",
           "pkg-golang-stdlib-v1-25-14-in-pkg-golang-github-com-projectcalico-calico",
+          "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico",
           "pkg-golang-golang-org-2Fx-2Fnet-v0-56-0-in-pkg-golang-github-com-projectcalico-calico-v3-32-1",
-          "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
+          "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1",
+          "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
         ]
       },
       "threats": [
@@ -37878,9 +37945,23 @@
         },
         {
           "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-25-12-in-pkg-golang-github-com-projectcalico-calico"
+          ]
+        },
+        {
+          "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-25-14-in-pkg-golang-github-com-projectcalico-calico"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico"
           ]
         },
         {
@@ -37895,6 +37976,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
           ]
         }
       ]
@@ -38012,6 +38100,12 @@
           ]
         },
         {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico"
+          ]
+        },
+        {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-golang-org-2Fx-2Fnet-v0-56-0-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
@@ -38027,6 +38121,12 @@
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-25-12-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
           ]
         }
       ],
@@ -38063,6 +38163,10 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97047 in pkg:golang/stdlib@v1.27.4 as a subcomponent of pkg:golang/github.com/projectcalico/calico. It does not assert the status of pkg:golang/stdlib@v1.27.4 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97047 in pkg:golang/golang.org%2Fx%2Fnet@v0.56.0 as a subcomponent of pkg:golang/github.com/projectcalico/calico@v3.32.1. It does not assert the status of pkg:golang/golang.org%2Fx%2Fnet@v0.56.0 when used independently or in other products."
         },
         {
@@ -38072,6 +38176,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97047 in pkg:golang/stdlib@v1.25.12 as a subcomponent of pkg:golang/github.com/projectcalico/calico@v3.32.1. It does not assert the status of pkg:golang/stdlib@v1.25.12 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97047 in pkg:golang/stdlib@v1.27.4 as a subcomponent of pkg:golang/github.com/projectcalico/calico@v3.33.1. It does not assert the status of pkg:golang/stdlib@v1.27.4 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -38082,9 +38190,11 @@
           "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico",
           "pkg-golang-stdlib-v1-25-12-in-pkg-golang-github-com-projectcalico-calico",
           "pkg-golang-stdlib-v1-25-14-in-pkg-golang-github-com-projectcalico-calico",
+          "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico",
           "pkg-golang-golang-org-2Fx-2Fnet-v0-56-0-in-pkg-golang-github-com-projectcalico-calico-v3-32-1",
           "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1",
-          "pkg-golang-stdlib-v1-25-12-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
+          "pkg-golang-stdlib-v1-25-12-in-pkg-golang-github-com-projectcalico-calico-v3-32-1",
+          "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
         ]
       },
       "threats": [
@@ -38132,6 +38242,13 @@
         },
         {
           "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico"
+          ]
+        },
+        {
+          "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-golang-org-2Fx-2Fnet-v0-56-0-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
@@ -38149,6 +38266,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-25-12-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
           ]
         }
       ]
@@ -38175,9 +38299,21 @@
           ]
         },
         {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico"
+          ]
+        },
+        {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
           ]
         }
       ],
@@ -38202,7 +38338,15 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97048 in pkg:golang/stdlib@v1.27.4 as a subcomponent of pkg:golang/github.com/projectcalico/calico. It does not assert the status of pkg:golang/stdlib@v1.27.4 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97048 in pkg:golang/stdlib@v1.25.11 as a subcomponent of pkg:golang/github.com/projectcalico/calico@v3.32.1. It does not assert the status of pkg:golang/stdlib@v1.25.11 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97048 in pkg:golang/stdlib@v1.27.4 as a subcomponent of pkg:golang/github.com/projectcalico/calico@v3.33.1. It does not assert the status of pkg:golang/stdlib@v1.27.4 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -38210,7 +38354,9 @@
           "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico",
           "pkg-golang-stdlib-v1-25-12-in-pkg-golang-github-com-projectcalico-calico",
           "pkg-golang-stdlib-v1-25-14-in-pkg-golang-github-com-projectcalico-calico",
-          "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
+          "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico",
+          "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1",
+          "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
         ]
       },
       "threats": [
@@ -38237,9 +38383,23 @@
         },
         {
           "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico"
+          ]
+        },
+        {
+          "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
           ]
         }
       ]
@@ -38266,9 +38426,21 @@
           ]
         },
         {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico"
+          ]
+        },
+        {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
           ]
         }
       ],
@@ -38293,7 +38465,15 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97049 in pkg:golang/stdlib@v1.27.4 as a subcomponent of pkg:golang/github.com/projectcalico/calico. It does not assert the status of pkg:golang/stdlib@v1.27.4 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97049 in pkg:golang/stdlib@v1.25.11 as a subcomponent of pkg:golang/github.com/projectcalico/calico@v3.32.1. It does not assert the status of pkg:golang/stdlib@v1.25.11 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97049 in pkg:golang/stdlib@v1.27.4 as a subcomponent of pkg:golang/github.com/projectcalico/calico@v3.33.1. It does not assert the status of pkg:golang/stdlib@v1.27.4 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -38301,7 +38481,9 @@
           "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico",
           "pkg-golang-stdlib-v1-25-12-in-pkg-golang-github-com-projectcalico-calico",
           "pkg-golang-stdlib-v1-25-14-in-pkg-golang-github-com-projectcalico-calico",
-          "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
+          "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico",
+          "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1",
+          "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
         ]
       },
       "threats": [
@@ -38328,9 +38510,23 @@
         },
         {
           "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico"
+          ]
+        },
+        {
+          "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
           ]
         }
       ]
@@ -38359,6 +38555,12 @@
         {
           "label": "vulnerable_code_not_present",
           "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
             "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
           ]
         },
@@ -38366,6 +38568,12 @@
           "label": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-25-12-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
           ]
         }
       ],
@@ -38390,11 +38598,19 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97050 in pkg:golang/stdlib@v1.27.4 as a subcomponent of pkg:golang/github.com/projectcalico/calico. It does not assert the status of pkg:golang/stdlib@v1.27.4 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97050 in pkg:golang/stdlib@v1.25.11 as a subcomponent of pkg:golang/github.com/projectcalico/calico@v3.32.1. It does not assert the status of pkg:golang/stdlib@v1.25.11 when used independently or in other products."
         },
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97050 in pkg:golang/stdlib@v1.25.12 as a subcomponent of pkg:golang/github.com/projectcalico/calico@v3.32.1. It does not assert the status of pkg:golang/stdlib@v1.25.12 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97050 in pkg:golang/stdlib@v1.27.4 as a subcomponent of pkg:golang/github.com/projectcalico/calico@v3.33.1. It does not assert the status of pkg:golang/stdlib@v1.27.4 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -38402,8 +38618,10 @@
           "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico",
           "pkg-golang-stdlib-v1-25-12-in-pkg-golang-github-com-projectcalico-calico",
           "pkg-golang-stdlib-v1-25-14-in-pkg-golang-github-com-projectcalico-calico",
+          "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico",
           "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1",
-          "pkg-golang-stdlib-v1-25-12-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
+          "pkg-golang-stdlib-v1-25-12-in-pkg-golang-github-com-projectcalico-calico-v3-32-1",
+          "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
         ]
       },
       "threats": [
@@ -38432,6 +38650,13 @@
           "category": "impact",
           "details": "vulnerable_code_not_present",
           "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
             "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
           ]
         },
@@ -38440,6 +38665,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-25-12-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
           ]
         }
       ]
@@ -38454,15 +38686,33 @@
           ]
         },
         {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-25-12-in-pkg-golang-github-com-projectcalico-calico"
+          ]
+        },
+        {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-25-14-in-pkg-golang-github-com-projectcalico-calico"
           ]
         },
         {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico"
+          ]
+        },
+        {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
           ]
         }
       ],
@@ -38479,18 +38729,33 @@
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97053 in pkg:golang/stdlib@v1.25.12 as a subcomponent of pkg:golang/github.com/projectcalico/calico. It does not assert the status of pkg:golang/stdlib@v1.25.12 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97053 in pkg:golang/stdlib@v1.25.14 as a subcomponent of pkg:golang/github.com/projectcalico/calico. It does not assert the status of pkg:golang/stdlib@v1.25.14 when used independently or in other products."
         },
         {
           "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97053 in pkg:golang/stdlib@v1.27.4 as a subcomponent of pkg:golang/github.com/projectcalico/calico. It does not assert the status of pkg:golang/stdlib@v1.27.4 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97053 in pkg:golang/stdlib@v1.25.11 as a subcomponent of pkg:golang/github.com/projectcalico/calico@v3.32.1. It does not assert the status of pkg:golang/stdlib@v1.25.11 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97053 in pkg:golang/stdlib@v1.27.4 as a subcomponent of pkg:golang/github.com/projectcalico/calico@v3.33.1. It does not assert the status of pkg:golang/stdlib@v1.27.4 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico",
+          "pkg-golang-stdlib-v1-25-12-in-pkg-golang-github-com-projectcalico-calico",
           "pkg-golang-stdlib-v1-25-14-in-pkg-golang-github-com-projectcalico-calico",
-          "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
+          "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico",
+          "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1",
+          "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
         ]
       },
       "threats": [
@@ -38503,6 +38768,13 @@
         },
         {
           "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-25-12-in-pkg-golang-github-com-projectcalico-calico"
+          ]
+        },
+        {
+          "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-25-14-in-pkg-golang-github-com-projectcalico-calico"
@@ -38510,9 +38782,23 @@
         },
         {
           "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico"
+          ]
+        },
+        {
+          "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-25-11-in-pkg-golang-github-com-projectcalico-calico-v3-32-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-4-in-pkg-golang-github-com-projectcalico-calico-v3-33-1"
           ]
         }
       ]

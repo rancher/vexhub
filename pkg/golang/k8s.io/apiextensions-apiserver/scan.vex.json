@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:golang/k8s.io/apiextensions-apiserver",
     "tracking": {
-      "current_release_date": "2026-12-11T07:06:10Z",
+      "current_release_date": "2026-12-17T03:45:34Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -63,10 +63,15 @@
           "date": "2026-12-11T07:06:10Z",
           "number": "9",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-17T03:45:34Z",
+          "number": "10",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "9"
+      "version": "10"
     }
   },
   "product_tree": {
@@ -2752,6 +2757,28 @@
           "product_id": "pkg-golang-stdlib-v1-26-8",
           "product_identification_helper": {
             "purl": "pkg:golang/stdlib@v1.26.8"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:golang/stdlib@v1.27.0",
+        "product": {
+          "name": "pkg:golang/stdlib@v1.27.0",
+          "product_id": "pkg-golang-stdlib-v1-27-0",
+          "product_identification_helper": {
+            "purl": "pkg:golang/stdlib@v1.27.0"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:golang/k8s.io/apiextensions-apiserver@v1.38.0-k3s1",
+        "product": {
+          "name": "pkg:golang/k8s.io/apiextensions-apiserver@v1.38.0-k3s1",
+          "product_id": "pkg-golang-k8s-io-apiextensions-apiserver-v1-38-0-k3s1",
+          "product_identification_helper": {
+            "purl": "pkg:golang/k8s.io/apiextensions-apiserver@v1.38.0-k3s1"
           }
         }
       },
@@ -10326,6 +10353,15 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:golang/stdlib@v1.27.0 as a component of pkg:golang/k8s.io/apiextensions-apiserver",
+          "product_id": "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-apiserver"
+        },
+        "product_reference": "pkg-golang-stdlib-v1-27-0",
+        "relates_to_product_reference": "pkg-golang-k8s-io-apiextensions-apiserver"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:golang/stdlib@v1.26.8 as a component of pkg:golang/k8s.io/apiextensions-apiserver@v1.34.12",
           "product_id": "pkg-golang-stdlib-v1-26-8-in-pkg-golang-k8s-io-apiextensions-apiserver-v1-34-12"
         },
@@ -10358,6 +10394,15 @@
         },
         "product_reference": "pkg-golang-stdlib-v1-26-8",
         "relates_to_product_reference": "pkg-golang-k8s-io-apiextensions-apiserver-v1-37-1"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:golang/stdlib@v1.27.0 as a component of pkg:golang/k8s.io/apiextensions-apiserver@v1.38.0-k3s1",
+          "product_id": "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-apiserver-v1-38-0-k3s1"
+        },
+        "product_reference": "pkg-golang-stdlib-v1-27-0",
+        "relates_to_product_reference": "pkg-golang-k8s-io-apiextensions-apiserver-v1-38-0-k3s1"
       },
       {
         "category": "default_component_of",
@@ -85935,6 +85980,12 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-apiserver"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-golang-stdlib-v1-24-0-in-pkg-golang-k8s-io-apiextensions-apiserver-v1-33-13-k3s2"
           ]
         },
@@ -86117,6 +86168,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-k8s-io-apiextensions-apiserver-v1-37-4-k3s1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-apiserver-v1-38-0-k3s1"
+          ]
         }
       ],
       "ids": [
@@ -86153,6 +86210,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-56857 in pkg:golang/stdlib@v1.26.8 as a subcomponent of pkg:golang/k8s.io/apiextensions-apiserver. It does not assert the status of pkg:golang/stdlib@v1.26.8 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-56857 in pkg:golang/stdlib@v1.27.0 as a subcomponent of pkg:golang/k8s.io/apiextensions-apiserver. It does not assert the status of pkg:golang/stdlib@v1.27.0 when used independently or in other products."
         },
         {
           "category": "description",
@@ -86277,6 +86338,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-56857 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/k8s.io/apiextensions-apiserver@v1.37.4-k3s1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-56857 in pkg:golang/stdlib@v1.27.0 as a subcomponent of pkg:golang/k8s.io/apiextensions-apiserver@v1.38.0-k3s1. It does not assert the status of pkg:golang/stdlib@v1.27.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -86288,6 +86353,7 @@
           "pkg-golang-stdlib-v1-26-4-in-pkg-golang-k8s-io-apiextensions-apiserver",
           "pkg-golang-stdlib-v1-26-5-in-pkg-golang-k8s-io-apiextensions-apiserver",
           "pkg-golang-stdlib-v1-26-8-in-pkg-golang-k8s-io-apiextensions-apiserver",
+          "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-apiserver",
           "pkg-golang-stdlib-v1-24-0-in-pkg-golang-k8s-io-apiextensions-apiserver-v1-33-13-k3s2",
           "pkg-golang-stdlib-v1-24-0-in-pkg-golang-k8s-io-apiextensions-apiserver-v1-34-10-k3s1",
           "pkg-golang-stdlib-v1-25-0-in-pkg-golang-k8s-io-apiextensions-apiserver-v1-34-11-k3s1",
@@ -86318,7 +86384,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-k8s-io-apiextensions-apiserver-v1-37-1-k3s1",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-k8s-io-apiextensions-apiserver-v1-37-2-k3s1",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-k8s-io-apiextensions-apiserver-v1-37-3-k3s1",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-k8s-io-apiextensions-apiserver-v1-37-4-k3s1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-k8s-io-apiextensions-apiserver-v1-37-4-k3s1",
+          "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-apiserver-v1-38-0-k3s1"
         ]
       },
       "threats": [
@@ -86369,6 +86436,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-8-in-pkg-golang-k8s-io-apiextensions-apiserver"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-apiserver"
           ]
         },
         {
@@ -86586,6 +86660,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-k8s-io-apiextensions-apiserver-v1-37-4-k3s1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-27-0-in-pkg-golang-k8s-io-apiextensions-apiserver-v1-38-0-k3s1"
           ]
         }
       ]
