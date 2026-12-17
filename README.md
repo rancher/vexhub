@@ -118,7 +118,7 @@ Verify that Trivy's local VEX Hub database was properly downloaded.
 
 ```
 > trivy vex repo download
-2026-12-17T13:09:31Z	INFO	[vex] Updating repository...	repo="default" url="https://github.com/rancher/vexhub"
+2026-12-17T13:09:31Z	INFO	[vex] Updating repository...	repo="rancher-vexhub" url="https://github.com/rancher/vexhub"
 ```
 
 Then pass the `--vex repo --show-suppressed` parameters to Trivy.
