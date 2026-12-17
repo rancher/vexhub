@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn",
     "tracking": {
-      "current_release_date": "2026-12-15T19:33:54Z",
+      "current_release_date": "2026-12-17T20:48:44Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -93,10 +93,15 @@
           "date": "2026-12-15T19:33:54Z",
           "number": "15",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-17T20:48:44Z",
+          "number": "16",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "15"
+      "version": "16"
     }
   },
   "product_tree": {
@@ -11182,6 +11187,55 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-deb-ubuntu-python3-12-minimal-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-150246",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-login-defs-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-passwd-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "usermod/passwd are never invoked by the entrypoint; the flaw needs a local privileged caller. This statement concerns CVE-2026-150246 in pkg:deb/ubuntu/login.defs as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/login.defs when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "usermod/passwd are never invoked by the entrypoint; the flaw needs a local privileged caller. This statement concerns CVE-2026-150246 in pkg:deb/ubuntu/passwd as a subcomponent of pkg:oci/kube-ovn?repository_url=stgregistry.suse.com%2Fkubeovn%2Fkube-ovn. It does not assert the status of pkg:deb/ubuntu/passwd when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-login-defs-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn",
+          "pkg-deb-ubuntu-passwd-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-login-defs-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-passwd-in-pkg-oci-kube-ovn-repository-url-stgregistry-suse-com-2Fkubeovn-2Fkube-ovn"
           ]
         }
       ]

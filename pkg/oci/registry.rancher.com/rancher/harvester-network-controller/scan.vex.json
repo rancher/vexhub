@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/harvester-network-controller?repository_url=registry.rancher.com%2Francher%2Fharvester-network-controller",
     "tracking": {
-      "current_release_date": "2026-12-16T14:23:24Z",
+      "current_release_date": "2026-12-17T20:48:44Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -93,10 +93,15 @@
           "date": "2026-12-16T14:23:24Z",
           "number": "15",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-17T20:48:44Z",
+          "number": "16",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "15"
+      "version": "16"
     }
   },
   "product_tree": {
@@ -749,6 +754,17 @@
             "purl": "pkg:rpm/suse/libgpgme11"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libzstd1",
+        "product": {
+          "name": "pkg:rpm/suse/libzstd1",
+          "product_id": "pkg-rpm-suse-libzstd1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libzstd1"
+          }
+        }
       }
     ],
     "relationships": [
@@ -1362,6 +1378,15 @@
           "product_id": "pkg-rpm-suse-libgpgme11-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
         },
         "product_reference": "pkg-rpm-suse-libgpgme11",
+        "relates_to_product_reference": "pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libzstd1 as a component of pkg:oci/harvester-network-controller?repository_url=registry.rancher.com%2Francher%2Fharvester-network-controller",
+          "product_id": "pkg-rpm-suse-libzstd1-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
+        },
+        "product_reference": "pkg-rpm-suse-libzstd1",
         "relates_to_product_reference": "pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
       }
     ]
@@ -4790,6 +4815,42 @@
     {
       "flags": [
         {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5830-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "The gettext flaw needs an attacker-controlled LANGUAGE env var. This statement concerns SUSE-SU-2026:5830-1 in pkg:rpm/suse/glibc as a subcomponent of pkg:oci/harvester-network-controller?repository_url=registry.rancher.com%2Francher%2Fharvester-network-controller. It does not assert the status of pkg:rpm/suse/glibc when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-glibc-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libgpgme11-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
@@ -4819,6 +4880,114 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libgpgme11-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5946-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Entrypoint is a static Go binary using crypto/tls; libopenssl QUIC and Suite B code is never executed. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl-3-fips-provider as a subcomponent of pkg:oci/harvester-network-controller?repository_url=registry.rancher.com%2Francher%2Fharvester-network-controller. It does not assert the status of pkg:rpm/suse/libopenssl-3-fips-provider when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Entrypoint is a static Go binary using crypto/tls; libopenssl QUIC and Suite B code is never executed. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/harvester-network-controller?repository_url=registry.rancher.com%2Francher%2Fharvester-network-controller. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Entrypoint is a static Go binary using crypto/tls; libopenssl QUIC and Suite B code is never executed. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/harvester-network-controller?repository_url=registry.rancher.com%2Francher%2Fharvester-network-controller. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller",
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller",
+          "pkg-rpm-suse-openssl-3-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5956-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "zstd is an incidental dependency; the entrypoint never performs zstd decompression of untrusted data. This statement concerns SUSE-SU-2026:5956-1 in pkg:rpm/suse/libzstd1 as a subcomponent of pkg:oci/harvester-network-controller?repository_url=registry.rancher.com%2Francher%2Fharvester-network-controller. It does not assert the status of pkg:rpm/suse/libzstd1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libzstd1-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-harvester-network-controller-repository-url-registry-rancher-com-2Francher-2Fharvester-network-controller"
           ]
         }
       ]

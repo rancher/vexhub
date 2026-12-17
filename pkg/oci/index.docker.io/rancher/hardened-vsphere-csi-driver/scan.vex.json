@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/hardened-vsphere-csi-driver?repository_url=index.docker.io%2Francher%2Fhardened-vsphere-csi-driver",
     "tracking": {
-      "current_release_date": "2026-12-15T19:33:54Z",
+      "current_release_date": "2026-12-17T20:48:44Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -48,10 +48,15 @@
           "date": "2026-12-15T19:33:54Z",
           "number": "6",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-17T20:48:44Z",
+          "number": "7",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -187,6 +192,28 @@
             "purl": "pkg:rpm/suse/python3-base"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libsqlite3-0",
+        "product": {
+          "name": "pkg:rpm/suse/libsqlite3-0",
+          "product_id": "pkg-rpm-suse-libsqlite3-0",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libsqlite3-0"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/krb5",
+        "product": {
+          "name": "pkg:rpm/suse/krb5",
+          "product_id": "pkg-rpm-suse-krb5",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/krb5"
+          }
+        }
       }
     ],
     "relationships": [
@@ -305,6 +332,24 @@
           "product_id": "pkg-rpm-suse-python313-base-in-pkg-oci-hardened-vsphere-csi-driver-repository-url-index-docker-io-2Francher-2Fhardened-vsphere-csi-driver"
         },
         "product_reference": "pkg-rpm-suse-python313-base",
+        "relates_to_product_reference": "pkg-oci-hardened-vsphere-csi-driver-repository-url-index-docker-io-2Francher-2Fhardened-vsphere-csi-driver"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libsqlite3-0 as a component of pkg:oci/hardened-vsphere-csi-driver?repository_url=index.docker.io%2Francher%2Fhardened-vsphere-csi-driver",
+          "product_id": "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-hardened-vsphere-csi-driver-repository-url-index-docker-io-2Francher-2Fhardened-vsphere-csi-driver"
+        },
+        "product_reference": "pkg-rpm-suse-libsqlite3-0",
+        "relates_to_product_reference": "pkg-oci-hardened-vsphere-csi-driver-repository-url-index-docker-io-2Francher-2Fhardened-vsphere-csi-driver"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/krb5 as a component of pkg:oci/hardened-vsphere-csi-driver?repository_url=index.docker.io%2Francher%2Fhardened-vsphere-csi-driver",
+          "product_id": "pkg-rpm-suse-krb5-in-pkg-oci-hardened-vsphere-csi-driver-repository-url-index-docker-io-2Francher-2Fhardened-vsphere-csi-driver"
+        },
+        "product_reference": "pkg-rpm-suse-krb5",
         "relates_to_product_reference": "pkg-oci-hardened-vsphere-csi-driver-repository-url-index-docker-io-2Francher-2Fhardened-vsphere-csi-driver"
       }
     ]
@@ -810,6 +855,114 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-python313-base-in-pkg-oci-hardened-vsphere-csi-driver-repository-url-index-docker-io-2Francher-2Fhardened-vsphere-csi-driver"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-hardened-vsphere-csi-driver-repository-url-index-docker-io-2Francher-2Fhardened-vsphere-csi-driver"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25345-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libsqlite3 is an incidental dependency; the entrypoint opens no SQLite database at runtime. This statement concerns SUSE-SU-2026:25345-1 in pkg:rpm/suse/libsqlite3-0 as a subcomponent of pkg:oci/hardened-vsphere-csi-driver?repository_url=index.docker.io%2Francher%2Fhardened-vsphere-csi-driver. It does not assert the status of pkg:rpm/suse/libsqlite3-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-hardened-vsphere-csi-driver-repository-url-index-docker-io-2Francher-2Fhardened-vsphere-csi-driver"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-hardened-vsphere-csi-driver-repository-url-index-docker-io-2Francher-2Fhardened-vsphere-csi-driver"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-hardened-vsphere-csi-driver-repository-url-index-docker-io-2Francher-2Fhardened-vsphere-csi-driver"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25416-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Only krb5 client libs are shipped; the vulnerable KDC/kadmind/kpropd services are never executed. This statement concerns SUSE-SU-2026:25416-1 in pkg:rpm/suse/krb5 as a subcomponent of pkg:oci/hardened-vsphere-csi-driver?repository_url=index.docker.io%2Francher%2Fhardened-vsphere-csi-driver. It does not assert the status of pkg:rpm/suse/krb5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-krb5-in-pkg-oci-hardened-vsphere-csi-driver-repository-url-index-docker-io-2Francher-2Fhardened-vsphere-csi-driver"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-hardened-vsphere-csi-driver-repository-url-index-docker-io-2Francher-2Fhardened-vsphere-csi-driver"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-hardened-vsphere-csi-driver-repository-url-index-docker-io-2Francher-2Fhardened-vsphere-csi-driver"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25443-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Entrypoint is a static Go binary using crypto/tls; libopenssl QUIC and Suite B code is never executed. This statement concerns SUSE-SU-2026:25443-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/hardened-vsphere-csi-driver?repository_url=index.docker.io%2Francher%2Fhardened-vsphere-csi-driver. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-hardened-vsphere-csi-driver-repository-url-index-docker-io-2Francher-2Fhardened-vsphere-csi-driver"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-hardened-vsphere-csi-driver-repository-url-index-docker-io-2Francher-2Fhardened-vsphere-csi-driver"
           ]
         }
       ]

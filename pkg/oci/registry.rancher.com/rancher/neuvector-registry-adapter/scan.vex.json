@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/neuvector-registry-adapter?repository_url=registry.rancher.com%2Francher%2Fneuvector-registry-adapter",
     "tracking": {
-      "current_release_date": "2026-12-15T19:33:54Z",
+      "current_release_date": "2026-12-17T20:48:44Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -38,10 +38,15 @@
           "date": "2026-12-15T19:33:54Z",
           "number": "4",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-17T20:48:44Z",
+          "number": "5",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "5"
     }
   },
   "product_tree": {
@@ -111,6 +116,28 @@
             "purl": "pkg:rpm/suse/libstdc++6"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/glibc",
+        "product": {
+          "name": "pkg:rpm/suse/glibc",
+          "product_id": "pkg-rpm-suse-glibc",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/glibc"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libopenssl3",
+        "product": {
+          "name": "pkg:rpm/suse/libopenssl3",
+          "product_id": "pkg-rpm-suse-libopenssl3",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libopenssl3"
+          }
+        }
       }
     ],
     "relationships": [
@@ -157,6 +184,24 @@
           "product_id": "pkg-rpm-suse-libstdc--6-in-pkg-oci-neuvector-registry-adapter-repository-url-registry-rancher-com-2Francher-2Fneuvector-registry-adapter"
         },
         "product_reference": "pkg-rpm-suse-libstdc--6",
+        "relates_to_product_reference": "pkg-oci-neuvector-registry-adapter-repository-url-registry-rancher-com-2Francher-2Fneuvector-registry-adapter"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/glibc as a component of pkg:oci/neuvector-registry-adapter?repository_url=registry.rancher.com%2Francher%2Fneuvector-registry-adapter",
+          "product_id": "pkg-rpm-suse-glibc-in-pkg-oci-neuvector-registry-adapter-repository-url-registry-rancher-com-2Francher-2Fneuvector-registry-adapter"
+        },
+        "product_reference": "pkg-rpm-suse-glibc",
+        "relates_to_product_reference": "pkg-oci-neuvector-registry-adapter-repository-url-registry-rancher-com-2Francher-2Fneuvector-registry-adapter"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libopenssl3 as a component of pkg:oci/neuvector-registry-adapter?repository_url=registry.rancher.com%2Francher%2Fneuvector-registry-adapter",
+          "product_id": "pkg-rpm-suse-libopenssl3-in-pkg-oci-neuvector-registry-adapter-repository-url-registry-rancher-com-2Francher-2Fneuvector-registry-adapter"
+        },
+        "product_reference": "pkg-rpm-suse-libopenssl3",
         "relates_to_product_reference": "pkg-oci-neuvector-registry-adapter-repository-url-registry-rancher-com-2Francher-2Fneuvector-registry-adapter"
       }
     ]
@@ -320,6 +365,96 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libstdc--6-in-pkg-oci-neuvector-registry-adapter-repository-url-registry-rancher-com-2Francher-2Fneuvector-registry-adapter"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-neuvector-registry-adapter-repository-url-registry-rancher-com-2Francher-2Fneuvector-registry-adapter"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5830-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "The gettext flaw needs an attacker-controlled LANGUAGE env var. This statement concerns SUSE-SU-2026:5830-1 in pkg:rpm/suse/glibc as a subcomponent of pkg:oci/neuvector-registry-adapter?repository_url=registry.rancher.com%2Francher%2Fneuvector-registry-adapter. It does not assert the status of pkg:rpm/suse/glibc when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-glibc-in-pkg-oci-neuvector-registry-adapter-repository-url-registry-rancher-com-2Francher-2Fneuvector-registry-adapter"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-neuvector-registry-adapter-repository-url-registry-rancher-com-2Francher-2Fneuvector-registry-adapter"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-neuvector-registry-adapter-repository-url-registry-rancher-com-2Francher-2Fneuvector-registry-adapter"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-neuvector-registry-adapter-repository-url-registry-rancher-com-2Francher-2Fneuvector-registry-adapter"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5946-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Entrypoint is a static Go binary using crypto/tls; libopenssl QUIC and Suite B code is never executed. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/neuvector-registry-adapter?repository_url=registry.rancher.com%2Francher%2Fneuvector-registry-adapter. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Entrypoint is a static Go binary using crypto/tls; libopenssl QUIC and Suite B code is never executed. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/neuvector-registry-adapter?repository_url=registry.rancher.com%2Francher%2Fneuvector-registry-adapter. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-neuvector-registry-adapter-repository-url-registry-rancher-com-2Francher-2Fneuvector-registry-adapter",
+          "pkg-rpm-suse-openssl-3-in-pkg-oci-neuvector-registry-adapter-repository-url-registry-rancher-com-2Francher-2Fneuvector-registry-adapter"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-neuvector-registry-adapter-repository-url-registry-rancher-com-2Francher-2Fneuvector-registry-adapter"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-neuvector-registry-adapter-repository-url-registry-rancher-com-2Francher-2Fneuvector-registry-adapter"
           ]
         }
       ]

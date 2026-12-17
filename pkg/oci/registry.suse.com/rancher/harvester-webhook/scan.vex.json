@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/harvester-webhook?repository_url=registry.suse.com%2Francher%2Fharvester-webhook",
     "tracking": {
-      "current_release_date": "2026-12-16T14:23:24Z",
+      "current_release_date": "2026-12-17T20:48:44Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -43,10 +43,15 @@
           "date": "2026-12-16T14:23:24Z",
           "number": "5",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-17T20:48:44Z",
+          "number": "6",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -625,6 +630,39 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/krb5",
+        "product": {
+          "name": "pkg:rpm/suse/krb5",
+          "product_id": "pkg-rpm-suse-krb5",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/krb5"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libgpgme11",
+        "product": {
+          "name": "pkg:rpm/suse/libgpgme11",
+          "product_id": "pkg-rpm-suse-libgpgme11",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libgpgme11"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libzstd1",
+        "product": {
+          "name": "pkg:rpm/suse/libzstd1",
+          "product_id": "pkg-rpm-suse-libzstd1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libzstd1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/perl-base",
         "product": {
           "name": "pkg:rpm/suse/perl-base",
@@ -1149,6 +1187,33 @@
           "product_id": "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
         },
         "product_reference": "pkg-rpm-suse-libsqlite3-0",
+        "relates_to_product_reference": "pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/krb5 as a component of pkg:oci/harvester-webhook?repository_url=registry.suse.com%2Francher%2Fharvester-webhook",
+          "product_id": "pkg-rpm-suse-krb5-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+        },
+        "product_reference": "pkg-rpm-suse-krb5",
+        "relates_to_product_reference": "pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libgpgme11 as a component of pkg:oci/harvester-webhook?repository_url=registry.suse.com%2Francher%2Fharvester-webhook",
+          "product_id": "pkg-rpm-suse-libgpgme11-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+        },
+        "product_reference": "pkg-rpm-suse-libgpgme11",
+        "relates_to_product_reference": "pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libzstd1 as a component of pkg:oci/harvester-webhook?repository_url=registry.suse.com%2Francher%2Fharvester-webhook",
+          "product_id": "pkg-rpm-suse-libzstd1-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+        },
+        "product_reference": "pkg-rpm-suse-libzstd1",
         "relates_to_product_reference": "pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
       },
       {
@@ -4246,6 +4311,222 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25416-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Only krb5 client libs are shipped; the vulnerable KDC/kadmind/kpropd services are never executed. This statement concerns SUSE-SU-2026:25416-1 in pkg:rpm/suse/krb5 as a subcomponent of pkg:oci/harvester-webhook?repository_url=registry.suse.com%2Francher%2Fharvester-webhook. It does not assert the status of pkg:rpm/suse/krb5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-krb5-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libgpgme11-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25439-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libgpgme is an incidental rpm/zypper dependency; no OpenPGP data is parsed at container runtime. This statement concerns SUSE-SU-2026:25439-1 in pkg:rpm/suse/libgpgme11 as a subcomponent of pkg:oci/harvester-webhook?repository_url=registry.suse.com%2Francher%2Fharvester-webhook. It does not assert the status of pkg:rpm/suse/libgpgme11 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libgpgme11-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libgpgme11-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25443-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Entrypoint is a static Go binary using crypto/tls; libopenssl QUIC and Suite B code is never executed. This statement concerns SUSE-SU-2026:25443-1 in pkg:rpm/suse/libopenssl-3-fips-provider as a subcomponent of pkg:oci/harvester-webhook?repository_url=registry.suse.com%2Francher%2Fharvester-webhook. It does not assert the status of pkg:rpm/suse/libopenssl-3-fips-provider when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Entrypoint is a static Go binary using crypto/tls; libopenssl QUIC and Suite B code is never executed. This statement concerns SUSE-SU-2026:25443-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/harvester-webhook?repository_url=registry.suse.com%2Francher%2Fharvester-webhook. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Entrypoint is a static Go binary using crypto/tls; libopenssl QUIC and Suite B code is never executed. This statement concerns SUSE-SU-2026:25443-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/harvester-webhook?repository_url=registry.suse.com%2Francher%2Fharvester-webhook. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook",
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook",
+          "pkg-rpm-suse-openssl-3-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-rpm-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25445-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "rpm is a build-time package-management dependency only and is never executed at container runtime. This statement concerns SUSE-SU-2026:25445-1 in pkg:rpm/suse/rpm as a subcomponent of pkg:oci/harvester-webhook?repository_url=registry.suse.com%2Francher%2Fharvester-webhook. It does not assert the status of pkg:rpm/suse/rpm when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-rpm-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-rpm-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25450-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "zstd is an incidental dependency; the entrypoint never performs zstd decompression of untrusted data. This statement concerns SUSE-SU-2026:25450-1 in pkg:rpm/suse/libzstd1 as a subcomponent of pkg:oci/harvester-webhook?repository_url=registry.suse.com%2Francher%2Fharvester-webhook. It does not assert the status of pkg:rpm/suse/libzstd1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libzstd1-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-harvester-webhook-repository-url-registry-suse-com-2Francher-2Fharvester-webhook"
           ]
         }
       ]

@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/klipper-helm?repository_url=stgregistry.suse.com%2Francher%2Fklipper-helm",
     "tracking": {
-      "current_release_date": "2026-12-02T12:40:30Z",
+      "current_release_date": "2026-12-17T20:48:44Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -28,10 +28,15 @@
           "date": "2026-12-02T12:40:30Z",
           "number": "2",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-17T20:48:44Z",
+          "number": "3",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "3"
     }
   },
   "product_tree": {
@@ -702,6 +707,55 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-apk-alpine-libssl3-in-pkg-oci-klipper-helm-repository-url-stgregistry-suse-com-rancher-klipper-helm"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-38753",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-busybox-in-pkg-oci-klipper-helm-repository-url-stgregistry-suse-com-2Francher-2Fklipper-helm"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-busybox-binsh-in-pkg-oci-klipper-helm-repository-url-stgregistry-suse-com-2Francher-2Fklipper-helm"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Image entrypoint never runs the busybox awk applet. This statement concerns CVE-2026-38753 in pkg:apk/alpine/busybox as a subcomponent of pkg:oci/klipper-helm?repository_url=stgregistry.suse.com%2Francher%2Fklipper-helm. It does not assert the status of pkg:apk/alpine/busybox when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Image entrypoint never runs the busybox awk applet. This statement concerns CVE-2026-38753 in pkg:apk/alpine/busybox-binsh as a subcomponent of pkg:oci/klipper-helm?repository_url=stgregistry.suse.com%2Francher%2Fklipper-helm. It does not assert the status of pkg:apk/alpine/busybox-binsh when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-apk-alpine-busybox-in-pkg-oci-klipper-helm-repository-url-stgregistry-suse-com-2Francher-2Fklipper-helm",
+          "pkg-apk-alpine-busybox-binsh-in-pkg-oci-klipper-helm-repository-url-stgregistry-suse-com-2Francher-2Fklipper-helm"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-busybox-in-pkg-oci-klipper-helm-repository-url-stgregistry-suse-com-2Francher-2Fklipper-helm"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-busybox-binsh-in-pkg-oci-klipper-helm-repository-url-stgregistry-suse-com-2Francher-2Fklipper-helm"
           ]
         }
       ]

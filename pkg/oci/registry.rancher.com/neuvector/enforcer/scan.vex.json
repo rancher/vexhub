@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/enforcer?repository_url=registry.rancher.com%2Fneuvector%2Fenforcer",
     "tracking": {
-      "current_release_date": "2026-12-16T20:16:02Z",
+      "current_release_date": "2026-12-17T20:48:44Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -83,10 +83,15 @@
           "date": "2026-12-16T20:16:02Z",
           "number": "13",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-17T20:48:44Z",
+          "number": "14",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "13"
+      "version": "14"
     }
   },
   "product_tree": {
@@ -544,6 +549,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/libopenssl3",
+        "product": {
+          "name": "pkg:rpm/suse/libopenssl3",
+          "product_id": "pkg-rpm-suse-libopenssl3",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libopenssl3"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/openssl-3",
         "product": {
           "name": "pkg:rpm/suse/openssl-3",
@@ -942,6 +958,15 @@
           "product_id": "pkg-rpm-suse-libgpgme11-in-pkg-oci-enforcer-repository-url-registry-rancher-com-2Fneuvector-2Fenforcer"
         },
         "product_reference": "pkg-rpm-suse-libgpgme11",
+        "relates_to_product_reference": "pkg-oci-enforcer-repository-url-registry-rancher-com-2Fneuvector-2Fenforcer"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libopenssl3 as a component of pkg:oci/enforcer?repository_url=registry.rancher.com%2Fneuvector%2Fenforcer",
+          "product_id": "pkg-rpm-suse-libopenssl3-in-pkg-oci-enforcer-repository-url-registry-rancher-com-2Fneuvector-2Fenforcer"
+        },
+        "product_reference": "pkg-rpm-suse-libopenssl3",
         "relates_to_product_reference": "pkg-oci-enforcer-repository-url-registry-rancher-com-2Fneuvector-2Fenforcer"
       },
       {
@@ -2518,6 +2543,12 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-enforcer-repository-url-registry-rancher-com-2Fneuvector-2Fenforcer"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-openssl-3-in-pkg-oci-enforcer-repository-url-registry-rancher-com-2Fneuvector-2Fenforcer"
           ]
         }
@@ -2531,15 +2562,27 @@
       "notes": [
         {
           "category": "description",
+          "text": "Entrypoint is a static Go binary using crypto/tls; libopenssl QUIC and Suite B code is never executed. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/enforcer?repository_url=registry.rancher.com%2Fneuvector%2Fenforcer. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "openssl CLI does not use QUIC auto peer detection nor multi-chunk AES-GCM-SIV AAD updates. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/enforcer?repository_url=registry.rancher.com%2Fneuvector%2Fenforcer. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-enforcer-repository-url-registry-rancher-com-2Fneuvector-2Fenforcer",
           "pkg-rpm-suse-openssl-3-in-pkg-oci-enforcer-repository-url-registry-rancher-com-2Fneuvector-2Fenforcer"
         ]
       },
       "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-enforcer-repository-url-registry-rancher-com-2Fneuvector-2Fenforcer"
+          ]
+        },
         {
           "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",

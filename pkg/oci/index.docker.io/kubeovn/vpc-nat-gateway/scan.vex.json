@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/vpc-nat-gateway?repository_url=index.docker.io%2Fkubeovn%2Fvpc-nat-gateway",
     "tracking": {
-      "current_release_date": "2026-12-03T11:42:16Z",
+      "current_release_date": "2026-12-17T20:48:44Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -48,10 +48,15 @@
           "date": "2026-12-03T11:42:16Z",
           "number": "6",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-17T20:48:44Z",
+          "number": "7",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -1323,6 +1328,104 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-apk-alpine-libssl3-in-pkg-oci-vpc-nat-gateway-repository-url-index-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-38753",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-busybox-in-pkg-oci-vpc-nat-gateway-repository-url-index-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-busybox-binsh-in-pkg-oci-vpc-nat-gateway-repository-url-index-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-apk-alpine-ssl-client-in-pkg-oci-vpc-nat-gateway-repository-url-index-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Image entrypoint never runs the busybox awk applet. This statement concerns CVE-2026-38753 in pkg:apk/alpine/busybox as a subcomponent of pkg:oci/vpc-nat-gateway?repository_url=index.docker.io%2Fkubeovn%2Fvpc-nat-gateway. It does not assert the status of pkg:apk/alpine/busybox when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Image entrypoint never runs the busybox awk applet. This statement concerns CVE-2026-38753 in pkg:apk/alpine/busybox-binsh as a subcomponent of pkg:oci/vpc-nat-gateway?repository_url=index.docker.io%2Fkubeovn%2Fvpc-nat-gateway. It does not assert the status of pkg:apk/alpine/busybox-binsh when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "ssl_client is a standalone musl binary; it does not embed the vulnerable busybox awk/ash applet code. This statement concerns CVE-2026-38753 in pkg:apk/alpine/ssl_client as a subcomponent of pkg:oci/vpc-nat-gateway?repository_url=index.docker.io%2Fkubeovn%2Fvpc-nat-gateway. It does not assert the status of pkg:apk/alpine/ssl_client when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-apk-alpine-busybox-in-pkg-oci-vpc-nat-gateway-repository-url-index-docker-io-2Fkubeovn-2Fvpc-nat-gateway",
+          "pkg-apk-alpine-busybox-binsh-in-pkg-oci-vpc-nat-gateway-repository-url-index-docker-io-2Fkubeovn-2Fvpc-nat-gateway",
+          "pkg-apk-alpine-ssl-client-in-pkg-oci-vpc-nat-gateway-repository-url-index-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-busybox-in-pkg-oci-vpc-nat-gateway-repository-url-index-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-busybox-binsh-in-pkg-oci-vpc-nat-gateway-repository-url-index-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-apk-alpine-ssl-client-in-pkg-oci-vpc-nat-gateway-repository-url-index-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-38754",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-apk-alpine-ssl-client-in-pkg-oci-vpc-nat-gateway-repository-url-index-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "ssl_client is a standalone musl binary; it does not embed the vulnerable busybox awk/ash applet code. This statement concerns CVE-2026-38754 in pkg:apk/alpine/ssl_client as a subcomponent of pkg:oci/vpc-nat-gateway?repository_url=index.docker.io%2Fkubeovn%2Fvpc-nat-gateway. It does not assert the status of pkg:apk/alpine/ssl_client when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-apk-alpine-ssl-client-in-pkg-oci-vpc-nat-gateway-repository-url-index-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-apk-alpine-ssl-client-in-pkg-oci-vpc-nat-gateway-repository-url-index-docker-io-2Fkubeovn-2Fvpc-nat-gateway"
           ]
         }
       ]
