@@ -33,7 +33,7 @@ SUSE's Rancher Prime VEX reports are distributed in three formats:
   [`rancher.openvex.json.gz`]. Deprecated, switch to the CSAF-VEX report if you
   use the standalone version.
 
-## Note
+#### Note
 
 The standalone OpenVEX report, while it is still updated together with the
 CSAF-VEX version, is considered deprecated. This means that at some point in
@@ -55,13 +55,13 @@ The following instructions are specific to [Trivy].
 
 Trivy has some limitations when using CSAF-VEX reports that can make it miss
 CVEs that are VEXed, thus showing them as still affected. At the present time
-SUSE has contributed [5 improvements][trivy-prs] (pull requests) to upstream Trivy to allow
-it to fully consume CSAF-VEX reports, including when using with SBOM reports and
-to allow the re-score of vulnerabilities based on CSAF-VEX reports (this is
-supported by the CSAF-VEX specification). We constantly monitor the improvements
-while they are being reviewed by the Trivy team. Internally we use a locally
-patched version of Trivy, with those improvements, when scanning our images and
-presenting the results in our public [CVE portal].
+SUSE has contributed [5 improvements][trivy-prs] (pull requests) to upstream
+Trivy to allow it to fully consume CSAF-VEX reports, including when using with
+SBOM reports and to allow the re-score of vulnerabilities based on CSAF-VEX
+reports (this is supported by the CSAF-VEX specification). We constantly monitor
+the improvements while they are being reviewed by the Trivy maintainers.
+Internally we use a locally patched version of Trivy, with those improvements,
+when scanning our images and presenting the results in our public [CVE portal].
 
 ## Standalone Reports
 
@@ -143,9 +143,9 @@ Suppressed Vulnerabilities (Total: 1)
 **Note:** when using Trivy's VEX Hub repository feature, your Trivy might
 already be configured to use Trivy's default VEX Hub repository that will point
 to `https://github.com/aquasecurity/vexhub` instead. The SUSE Cloud Native
-Security team **strongly recommends** that when scanning SUSE's images to only
-use the VEX reports provided here, because we cannot attest VEX reports from
-third-parties.
+Product Security team **strongly recommends** that when scanning SUSE's images
+to only use the VEX reports provided here, because we cannot attest VEX reports
+from third-parties.
 
 ## Use in Air-gap Environments
 
