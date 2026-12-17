@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/harvester-node-disk-manager?repository_url=stgregistry.suse.com%2Francher%2Fharvester-node-disk-manager",
     "tracking": {
-      "current_release_date": "2026-12-16T14:23:24Z",
+      "current_release_date": "2026-12-17T20:48:44Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -28,10 +28,15 @@
           "date": "2026-12-16T14:23:24Z",
           "number": "2",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-17T20:48:44Z",
+          "number": "3",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "3"
     }
   },
   "product_tree": {
@@ -566,6 +571,28 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/libgpgme11",
+        "product": {
+          "name": "pkg:rpm/suse/libgpgme11",
+          "product_id": "pkg-rpm-suse-libgpgme11",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libgpgme11"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libzstd1",
+        "product": {
+          "name": "pkg:rpm/suse/libzstd1",
+          "product_id": "pkg-rpm-suse-libzstd1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libzstd1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/perl-base",
         "product": {
           "name": "pkg:rpm/suse/perl-base",
@@ -1025,6 +1052,24 @@
           "product_id": "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
         },
         "product_reference": "pkg-rpm-suse-libsqlite3-0",
+        "relates_to_product_reference": "pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libgpgme11 as a component of pkg:oci/harvester-node-disk-manager?repository_url=stgregistry.suse.com%2Francher%2Fharvester-node-disk-manager",
+          "product_id": "pkg-rpm-suse-libgpgme11-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+        },
+        "product_reference": "pkg-rpm-suse-libgpgme11",
+        "relates_to_product_reference": "pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libzstd1 as a component of pkg:oci/harvester-node-disk-manager?repository_url=stgregistry.suse.com%2Francher%2Fharvester-node-disk-manager",
+          "product_id": "pkg-rpm-suse-libzstd1-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+        },
+        "product_reference": "pkg-rpm-suse-libzstd1",
         "relates_to_product_reference": "pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
       },
       {
@@ -3609,6 +3654,186 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libgpgme11-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25439-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libgpgme is an incidental rpm/zypper dependency; no OpenPGP data is parsed at container runtime. This statement concerns SUSE-SU-2026:25439-1 in pkg:rpm/suse/libgpgme11 as a subcomponent of pkg:oci/harvester-node-disk-manager?repository_url=stgregistry.suse.com%2Francher%2Fharvester-node-disk-manager. It does not assert the status of pkg:rpm/suse/libgpgme11 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libgpgme11-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libgpgme11-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25443-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Entrypoint is a static Go binary using crypto/tls; libopenssl QUIC and Suite B code is never executed. This statement concerns SUSE-SU-2026:25443-1 in pkg:rpm/suse/libopenssl-3-fips-provider as a subcomponent of pkg:oci/harvester-node-disk-manager?repository_url=stgregistry.suse.com%2Francher%2Fharvester-node-disk-manager. It does not assert the status of pkg:rpm/suse/libopenssl-3-fips-provider when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Entrypoint is a static Go binary using crypto/tls; libopenssl QUIC and Suite B code is never executed. This statement concerns SUSE-SU-2026:25443-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/harvester-node-disk-manager?repository_url=stgregistry.suse.com%2Francher%2Fharvester-node-disk-manager. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Entrypoint is a static Go binary using crypto/tls; libopenssl QUIC and Suite B code is never executed. This statement concerns SUSE-SU-2026:25443-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/harvester-node-disk-manager?repository_url=stgregistry.suse.com%2Francher%2Fharvester-node-disk-manager. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager",
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager",
+          "pkg-rpm-suse-openssl-3-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-rpm-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25445-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "rpm is a build-time package-management dependency only and is never executed at container runtime. This statement concerns SUSE-SU-2026:25445-1 in pkg:rpm/suse/rpm as a subcomponent of pkg:oci/harvester-node-disk-manager?repository_url=stgregistry.suse.com%2Francher%2Fharvester-node-disk-manager. It does not assert the status of pkg:rpm/suse/rpm when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-rpm-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-rpm-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25450-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "zstd is an incidental dependency; the entrypoint never performs zstd decompression of untrusted data. This statement concerns SUSE-SU-2026:25450-1 in pkg:rpm/suse/libzstd1 as a subcomponent of pkg:oci/harvester-node-disk-manager?repository_url=stgregistry.suse.com%2Francher%2Fharvester-node-disk-manager. It does not assert the status of pkg:rpm/suse/libzstd1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libzstd1-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-harvester-node-disk-manager-repository-url-stgregistry-suse-com-2Francher-2Fharvester-node-disk-manager"
           ]
         }
       ]

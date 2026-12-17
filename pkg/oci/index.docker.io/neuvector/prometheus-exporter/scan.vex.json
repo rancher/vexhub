@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/prometheus-exporter?repository_url=index.docker.io%2Fneuvector%2Fprometheus-exporter",
     "tracking": {
-      "current_release_date": "2026-12-13T14:29:00Z",
+      "current_release_date": "2026-12-17T20:48:44Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -43,10 +43,15 @@
           "date": "2026-12-13T14:29:00Z",
           "number": "5",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-17T20:48:44Z",
+          "number": "6",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -136,6 +141,17 @@
           "product_id": "pkg-rpm-suse-libexpat1",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/libexpat1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libsqlite3-0",
+        "product": {
+          "name": "pkg:rpm/suse/libsqlite3-0",
+          "product_id": "pkg-rpm-suse-libsqlite3-0",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libsqlite3-0"
           }
         }
       },
@@ -281,6 +297,15 @@
           "product_id": "pkg-rpm-suse-libexpat1-in-pkg-oci-prometheus-exporter-repository-url-index-docker-io-2Fneuvector-2Fprometheus-exporter"
         },
         "product_reference": "pkg-rpm-suse-libexpat1",
+        "relates_to_product_reference": "pkg-oci-prometheus-exporter-repository-url-index-docker-io-2Fneuvector-2Fprometheus-exporter"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libsqlite3-0 as a component of pkg:oci/prometheus-exporter?repository_url=index.docker.io%2Fneuvector%2Fprometheus-exporter",
+          "product_id": "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-prometheus-exporter-repository-url-index-docker-io-2Fneuvector-2Fprometheus-exporter"
+        },
+        "product_reference": "pkg-rpm-suse-libsqlite3-0",
         "relates_to_product_reference": "pkg-oci-prometheus-exporter-repository-url-index-docker-io-2Fneuvector-2Fprometheus-exporter"
       },
       {
@@ -597,6 +622,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libexpat1-in-pkg-oci-prometheus-exporter-repository-url-index-docker-io-2Fneuvector-2Fprometheus-exporter"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-prometheus-exporter-repository-url-index-docker-io-2Fneuvector-2Fprometheus-exporter"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25275-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libsqlite3 is an incidental dependency; the entrypoint opens no SQLite database at runtime. This statement concerns SUSE-SU-2026:25275-1 in pkg:rpm/suse/libsqlite3-0 as a subcomponent of pkg:oci/prometheus-exporter?repository_url=index.docker.io%2Fneuvector%2Fprometheus-exporter. It does not assert the status of pkg:rpm/suse/libsqlite3-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-prometheus-exporter-repository-url-index-docker-io-2Fneuvector-2Fprometheus-exporter"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-prometheus-exporter-repository-url-index-docker-io-2Fneuvector-2Fprometheus-exporter"
           ]
         }
       ]
