@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:golang/github.com/harvester/harvester-cloud-provider",
     "tracking": {
-      "current_release_date": "2026-12-15T09:19:12Z",
+      "current_release_date": "2026-12-18T07:19:51Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -53,10 +53,15 @@
           "date": "2026-12-15T09:19:12Z",
           "number": "7",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-18T07:19:51Z",
+          "number": "8",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "7"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -234,6 +239,17 @@
           "product_id": "pkg-golang-github-com-rancher-norman-v0-0-0-20221205184727-32ef2e185b99",
           "product_identification_helper": {
             "purl": "pkg:golang/github.com/rancher/norman@v0.0.0-20221205184727-32ef2e185b99"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:golang/github.com%2Francher%2Fsteve@v0.5.6",
+        "product": {
+          "name": "pkg:golang/github.com%2Francher%2Fsteve@v0.5.6",
+          "product_id": "pkg-golang-github-com-2Francher-2Fsteve-v0-5-6",
+          "product_identification_helper": {
+            "purl": "pkg:golang/github.com%2Francher%2Fsteve@v0.5.6"
           }
         }
       },
@@ -1577,6 +1593,24 @@
         },
         "product_reference": "pkg-golang-github-com-rancher-norman-v0-0-0-20221205184727-32ef2e185b99",
         "relates_to_product_reference": "pkg-golang-github-com-harvester-harvester-cloud-provider-v0-2-4"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:golang/github.com%2Francher%2Fsteve@v0.5.6 as a component of pkg:golang/github.com/harvester/harvester-cloud-provider",
+          "product_id": "pkg-golang-github-com-2Francher-2Fsteve-v0-5-6-in-pkg-golang-github-com-harvester-harvester-cloud-provider"
+        },
+        "product_reference": "pkg-golang-github-com-2Francher-2Fsteve-v0-5-6",
+        "relates_to_product_reference": "pkg-golang-github-com-harvester-harvester-cloud-provider"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:golang/github.com%2Francher%2Fsteve@v0.5.6 as a component of pkg:golang/github.com/harvester/harvester-cloud-provider@v0.2.5",
+          "product_id": "pkg-golang-github-com-2Francher-2Fsteve-v0-5-6-in-pkg-golang-github-com-harvester-harvester-cloud-provider-v0-2-5"
+        },
+        "product_reference": "pkg-golang-github-com-2Francher-2Fsteve-v0-5-6",
+        "relates_to_product_reference": "pkg-golang-github-com-harvester-harvester-cloud-provider-v0-2-5"
       },
       {
         "category": "default_component_of",
@@ -4211,6 +4245,65 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-github-com-rancher-norman-v0-0-0-20221205184727-32ef2e185b99-in-pkg-golang-github-com-harvester-harvester-cloud-provider-v0-2-4"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2023-32198",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-github-com-2Francher-2Fsteve-v0-5-6-in-pkg-golang-github-com-harvester-harvester-cloud-provider"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-github-com-2Francher-2Fsteve-v0-5-6-in-pkg-golang-github-com-harvester-harvester-cloud-provider-v0-2-5"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "GO",
+          "text": "GO-2025-3648"
+        },
+        {
+          "system_name": "GHSA",
+          "text": "GHSA-95fc-g4gj-mqmx"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2023-32198 in pkg:golang/github.com%2Francher%2Fsteve@v0.5.6 as a subcomponent of pkg:golang/github.com/harvester/harvester-cloud-provider. It does not assert the status of pkg:golang/github.com%2Francher%2Fsteve@v0.5.6 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2023-32198 in pkg:golang/github.com%2Francher%2Fsteve@v0.5.6 as a subcomponent of pkg:golang/github.com/harvester/harvester-cloud-provider@v0.2.5. It does not assert the status of pkg:golang/github.com%2Francher%2Fsteve@v0.5.6 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-golang-github-com-2Francher-2Fsteve-v0-5-6-in-pkg-golang-github-com-harvester-harvester-cloud-provider",
+          "pkg-golang-github-com-2Francher-2Fsteve-v0-5-6-in-pkg-golang-github-com-harvester-harvester-cloud-provider-v0-2-5"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-github-com-2Francher-2Fsteve-v0-5-6-in-pkg-golang-github-com-harvester-harvester-cloud-provider"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-github-com-2Francher-2Fsteve-v0-5-6-in-pkg-golang-github-com-harvester-harvester-cloud-provider-v0-2-5"
           ]
         }
       ]
