@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:golang/github.com/kserve/kserve",
     "tracking": {
-      "current_release_date": "2026-12-11T07:06:10Z",
+      "current_release_date": "2026-12-18T07:19:51Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -43,10 +43,15 @@
           "date": "2026-12-11T07:06:10Z",
           "number": "5",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-18T07:19:51Z",
+          "number": "6",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -226,6 +231,17 @@
             "purl": "pkg:golang/stdlib@v1.26.8"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:golang/github.com%2Fgo-openapi%2Fswag%2Fyamlutils@v0.26.0",
+        "product": {
+          "name": "pkg:golang/github.com%2Fgo-openapi%2Fswag%2Fyamlutils@v0.26.0",
+          "product_id": "pkg-golang-github-com-2Fgo-openapi-2Fswag-2Fyamlutils-v0-26-0",
+          "product_identification_helper": {
+            "purl": "pkg:golang/github.com%2Fgo-openapi%2Fswag%2Fyamlutils@v0.26.0"
+          }
+        }
       }
     ],
     "relationships": [
@@ -362,6 +378,15 @@
           "product_id": "pkg-golang-stdlib-v1-26-8-in-pkg-golang-github-com-kserve-kserve"
         },
         "product_reference": "pkg-golang-stdlib-v1-26-8",
+        "relates_to_product_reference": "pkg-golang-github-com-kserve-kserve"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:golang/github.com%2Fgo-openapi%2Fswag%2Fyamlutils@v0.26.0 as a component of pkg:golang/github.com/kserve/kserve",
+          "product_id": "pkg-golang-github-com-2Fgo-openapi-2Fswag-2Fyamlutils-v0-26-0-in-pkg-golang-github-com-kserve-kserve"
+        },
+        "product_reference": "pkg-golang-github-com-2Fgo-openapi-2Fswag-2Fyamlutils-v0-26-0",
         "relates_to_product_reference": "pkg-golang-github-com-kserve-kserve"
       }
     ]
@@ -2131,6 +2156,47 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-8-in-pkg-golang-github-com-kserve-kserve"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-85280",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-github-com-2Fgo-openapi-2Fswag-2Fyamlutils-v0-26-0-in-pkg-golang-github-com-kserve-kserve"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "GO",
+          "text": "GO-2026-7138"
+        },
+        {
+          "system_name": "GHSA",
+          "text": "GHSA-hwp8-w8pv-xq8f"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-85280 in pkg:golang/github.com%2Fgo-openapi%2Fswag%2Fyamlutils@v0.26.0 as a subcomponent of pkg:golang/github.com/kserve/kserve. It does not assert the status of pkg:golang/github.com%2Fgo-openapi%2Fswag%2Fyamlutils@v0.26.0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-golang-github-com-2Fgo-openapi-2Fswag-2Fyamlutils-v0-26-0-in-pkg-golang-github-com-kserve-kserve"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-github-com-2Fgo-openapi-2Fswag-2Fyamlutils-v0-26-0-in-pkg-golang-github-com-kserve-kserve"
           ]
         }
       ]

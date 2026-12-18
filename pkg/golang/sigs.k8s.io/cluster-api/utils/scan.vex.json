@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:golang/sigs.k8s.io/cluster-api/utils",
     "tracking": {
-      "current_release_date": "2026-12-11T07:06:10Z",
+      "current_release_date": "2026-12-18T07:19:51Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -33,10 +33,15 @@
           "date": "2026-12-11T07:06:10Z",
           "number": "3",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-18T07:19:51Z",
+          "number": "4",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "3"
+      "version": "4"
     }
   },
   "product_tree": {
@@ -98,6 +103,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1",
+        "product": {
+          "name": "pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1",
+          "product_id": "pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1",
+          "product_identification_helper": {
+            "purl": "pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:golang/golang.org%2Fx%2Fnet@v0.60.0",
         "product": {
           "name": "pkg:golang/golang.org%2Fx%2Fnet@v0.60.0",
@@ -144,6 +160,15 @@
         },
         "product_reference": "pkg-golang-stdlib-v1-26-0",
         "relates_to_product_reference": "pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:golang/stdlib@v1.26.0 as a component of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1",
+          "product_id": "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+        },
+        "product_reference": "pkg-golang-stdlib-v1-26-0",
+        "relates_to_product_reference": "pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
       },
       {
         "category": "default_component_of",
@@ -210,6 +235,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -234,6 +265,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-27139 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-27139 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -241,7 +276,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -271,6 +307,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]
@@ -301,6 +344,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -325,6 +374,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-27142 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-27142 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -332,7 +385,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -362,6 +416,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]
@@ -392,6 +453,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -416,6 +483,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-32282 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-32282 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -423,7 +494,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -453,6 +525,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]
@@ -483,6 +562,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -507,6 +592,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-32288 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-32288 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -514,7 +603,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -544,6 +634,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]
@@ -574,6 +671,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -598,6 +701,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-32289 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-32289 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -605,7 +712,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -635,6 +743,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]
@@ -665,6 +780,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -689,6 +810,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-33811 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-33811 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -696,7 +821,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -726,6 +852,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]
@@ -756,6 +889,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -780,6 +919,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-39820 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-39820 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -787,7 +930,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -817,6 +961,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]
@@ -847,6 +998,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -871,6 +1028,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-39822 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-39822 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -878,7 +1039,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -908,6 +1070,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]
@@ -938,6 +1107,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -962,6 +1137,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-39823 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-39823 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -969,7 +1148,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -999,6 +1179,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]
@@ -1029,6 +1216,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -1053,6 +1246,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-39825 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-39825 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -1060,7 +1257,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -1090,6 +1288,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]
@@ -1120,6 +1325,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -1144,6 +1355,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-39826 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-39826 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -1151,7 +1366,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -1181,6 +1397,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]
@@ -1211,6 +1434,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -1235,6 +1464,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-42499 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-42499 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -1242,7 +1475,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -1272,6 +1506,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]
@@ -1302,6 +1543,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -1326,6 +1573,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-46600 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-46600 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -1333,7 +1584,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -1363,6 +1615,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]
@@ -1393,6 +1652,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -1417,6 +1682,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-56857 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-56857 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -1424,7 +1693,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -1454,6 +1724,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]
@@ -1484,6 +1761,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -1508,6 +1791,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-56858 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-56858 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -1515,7 +1802,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -1545,6 +1833,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]
@@ -1575,6 +1870,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -1599,6 +1900,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-56859 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-56859 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -1606,7 +1911,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -1636,6 +1942,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]
@@ -1757,6 +2070,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -1781,6 +2100,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-78667 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-78667 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -1788,7 +2111,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -1818,6 +2142,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]
@@ -1848,6 +2179,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -1872,6 +2209,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-94448 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-94448 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -1879,7 +2220,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -1909,6 +2251,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]
@@ -1939,6 +2288,12 @@
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
+          ]
         }
       ],
       "ids": [
@@ -1963,6 +2318,10 @@
         {
           "category": "description",
           "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97030 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.0-rc.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-97030 in pkg:golang/stdlib@v1.26.0 as a subcomponent of pkg:golang/sigs.k8s.io/cluster-api/utils@v1.15.1. It does not assert the status of pkg:golang/stdlib@v1.26.0 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -1970,7 +2329,8 @@
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0",
           "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-0",
-          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1",
+          "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
         ]
       },
       "threats": [
@@ -2000,6 +2360,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-0-rc-1"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-stdlib-v1-26-0-in-pkg-golang-sigs-k8s-io-cluster-api-utils-v1-15-1"
           ]
         }
       ]

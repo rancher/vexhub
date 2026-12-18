@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:golang/github.com/kubernetes-csi/external-provisioner/v6",
     "tracking": {
-      "current_release_date": "2026-12-17T03:45:34Z",
+      "current_release_date": "2026-12-18T07:19:51Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -63,10 +63,15 @@
           "date": "2026-12-17T03:45:34Z",
           "number": "9",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-18T07:19:51Z",
+          "number": "10",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "9"
+      "version": "10"
     }
   },
   "product_tree": {
@@ -431,6 +436,17 @@
           "product_id": "pkg-golang-google-golang-org-grpc-v1-82-1",
           "product_identification_helper": {
             "purl": "pkg:golang/google.golang.org/grpc@v1.82.1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:golang/github.com%2Fgo-openapi%2Fswag%2Fyamlutils@v0.26.0",
+        "product": {
+          "name": "pkg:golang/github.com%2Fgo-openapi%2Fswag%2Fyamlutils@v0.26.0",
+          "product_id": "pkg-golang-github-com-2Fgo-openapi-2Fswag-2Fyamlutils-v0-26-0",
+          "product_identification_helper": {
+            "purl": "pkg:golang/github.com%2Fgo-openapi%2Fswag%2Fyamlutils@v0.26.0"
           }
         }
       }
@@ -849,6 +865,15 @@
         },
         "product_reference": "pkg-golang-google-golang-org-grpc-v1-82-1",
         "relates_to_product_reference": "pkg-golang-github-com-kubernetes-csi-external-provisioner-v6-v6-3-0-20260901"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:golang/github.com%2Fgo-openapi%2Fswag%2Fyamlutils@v0.26.0 as a component of pkg:golang/github.com/kubernetes-csi/external-provisioner/v6",
+          "product_id": "pkg-golang-github-com-2Fgo-openapi-2Fswag-2Fyamlutils-v0-26-0-in-pkg-golang-github-com-kubernetes-csi-external-provisioner-v6"
+        },
+        "product_reference": "pkg-golang-github-com-2Fgo-openapi-2Fswag-2Fyamlutils-v0-26-0",
+        "relates_to_product_reference": "pkg-golang-github-com-kubernetes-csi-external-provisioner-v6"
       }
     ]
   },
@@ -4143,6 +4168,47 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-google-golang-org-grpc-v1-82-1-in-pkg-golang-github-com-kubernetes-csi-external-provisioner-v6-v6-3-0-20260901"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-85280",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-github-com-2Fgo-openapi-2Fswag-2Fyamlutils-v0-26-0-in-pkg-golang-github-com-kubernetes-csi-external-provisioner-v6"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "GO",
+          "text": "GO-2026-7138"
+        },
+        {
+          "system_name": "GHSA",
+          "text": "GHSA-hwp8-w8pv-xq8f"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Govulncheck determined that the vulnerable code isn't called. This statement concerns CVE-2026-85280 in pkg:golang/github.com%2Fgo-openapi%2Fswag%2Fyamlutils@v0.26.0 as a subcomponent of pkg:golang/github.com/kubernetes-csi/external-provisioner/v6. It does not assert the status of pkg:golang/github.com%2Fgo-openapi%2Fswag%2Fyamlutils@v0.26.0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-golang-github-com-2Fgo-openapi-2Fswag-2Fyamlutils-v0-26-0-in-pkg-golang-github-com-kubernetes-csi-external-provisioner-v6"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-github-com-2Fgo-openapi-2Fswag-2Fyamlutils-v0-26-0-in-pkg-golang-github-com-kubernetes-csi-external-provisioner-v6"
           ]
         }
       ]
