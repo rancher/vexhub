@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/longhorn-manager?repository_url=index.docker.io%2Flonghornio%2Flonghorn-manager",
     "tracking": {
-      "current_release_date": "2026-12-16T01:29:57Z",
+      "current_release_date": "2026-12-19T01:39:44Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -93,10 +93,15 @@
           "date": "2026-12-16T01:29:57Z",
           "number": "15",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-19T01:39:44Z",
+          "number": "16",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "15"
+      "version": "16"
     }
   },
   "product_tree": {
@@ -1765,6 +1770,15 @@
           "product_id": "pkg-rpm-suse-libzstd1-in-pkg-oci-longhorn-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-manager"
         },
         "product_reference": "pkg-rpm-suse-libzstd1",
+        "relates_to_product_reference": "pkg-oci-longhorn-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-manager"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/samba-client-libs as a component of pkg:oci/longhorn-manager?repository_url=index.docker.io%2Flonghornio%2Flonghorn-manager",
+          "product_id": "pkg-rpm-suse-samba-client-libs-in-pkg-oci-longhorn-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-manager"
+        },
+        "product_reference": "pkg-rpm-suse-samba-client-libs",
         "relates_to_product_reference": "pkg-oci-longhorn-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-manager"
       }
     ]
@@ -7040,6 +7054,60 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libzstd1-in-pkg-oci-longhorn-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-manager"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libldb2-in-pkg-oci-longhorn-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-manager"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-samba-client-libs-in-pkg-oci-longhorn-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-manager"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:6029-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Advisory covers smbd/winbindd/AD DC code; image ships only SMB client libraries and runs no Samba server. This statement concerns SUSE-SU-2026:6029-1 in pkg:rpm/suse/libldb2 as a subcomponent of pkg:oci/longhorn-manager?repository_url=index.docker.io%2Flonghornio%2Flonghorn-manager. It does not assert the status of pkg:rpm/suse/libldb2 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Advisory covers smbd/winbindd/AD DC code; image ships only SMB client libraries and runs no Samba server. This statement concerns SUSE-SU-2026:6029-1 in pkg:rpm/suse/samba-client-libs as a subcomponent of pkg:oci/longhorn-manager?repository_url=index.docker.io%2Flonghornio%2Flonghorn-manager. It does not assert the status of pkg:rpm/suse/samba-client-libs when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libldb2-in-pkg-oci-longhorn-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-manager",
+          "pkg-rpm-suse-samba-client-libs-in-pkg-oci-longhorn-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-manager"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libldb2-in-pkg-oci-longhorn-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-manager"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-samba-client-libs-in-pkg-oci-longhorn-manager-repository-url-index-docker-io-2Flonghornio-2Flonghorn-manager"
           ]
         }
       ]

@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/harvester-vm-import-controller?repository_url=registry.suse.com%2Francher%2Fharvester-vm-import-controller",
     "tracking": {
-      "current_release_date": "2026-12-17T20:48:44Z",
+      "current_release_date": "2026-12-19T01:39:44Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -103,10 +103,15 @@
           "date": "2026-12-17T20:48:44Z",
           "number": "17",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-19T01:39:44Z",
+          "number": "18",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "17"
+      "version": "18"
     }
   },
   "product_tree": {
@@ -784,6 +789,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/shadow-pw-mgmt",
+        "product": {
+          "name": "pkg:rpm/suse/shadow-pw-mgmt",
+          "product_id": "pkg-rpm-suse-shadow-pw-mgmt",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/shadow-pw-mgmt"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/perl-base",
         "product": {
           "name": "pkg:rpm/suse/perl-base",
@@ -1434,6 +1450,33 @@
           "product_id": "pkg-rpm-suse-libzstd1-in-pkg-oci-harvester-vm-import-controller-repository-url-registry-suse-com-2Francher-2Fharvester-vm-import-controller"
         },
         "product_reference": "pkg-rpm-suse-libzstd1",
+        "relates_to_product_reference": "pkg-oci-harvester-vm-import-controller-repository-url-registry-suse-com-2Francher-2Fharvester-vm-import-controller"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/login_defs as a component of pkg:oci/harvester-vm-import-controller?repository_url=registry.suse.com%2Francher%2Fharvester-vm-import-controller",
+          "product_id": "pkg-rpm-suse-login-defs-in-pkg-oci-harvester-vm-import-controller-repository-url-registry-suse-com-2Francher-2Fharvester-vm-import-controller"
+        },
+        "product_reference": "pkg-rpm-suse-login-defs",
+        "relates_to_product_reference": "pkg-oci-harvester-vm-import-controller-repository-url-registry-suse-com-2Francher-2Fharvester-vm-import-controller"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/shadow as a component of pkg:oci/harvester-vm-import-controller?repository_url=registry.suse.com%2Francher%2Fharvester-vm-import-controller",
+          "product_id": "pkg-rpm-suse-shadow-in-pkg-oci-harvester-vm-import-controller-repository-url-registry-suse-com-2Francher-2Fharvester-vm-import-controller"
+        },
+        "product_reference": "pkg-rpm-suse-shadow",
+        "relates_to_product_reference": "pkg-oci-harvester-vm-import-controller-repository-url-registry-suse-com-2Francher-2Fharvester-vm-import-controller"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/shadow-pw-mgmt as a component of pkg:oci/harvester-vm-import-controller?repository_url=registry.suse.com%2Francher%2Fharvester-vm-import-controller",
+          "product_id": "pkg-rpm-suse-shadow-pw-mgmt-in-pkg-oci-harvester-vm-import-controller-repository-url-registry-suse-com-2Francher-2Fharvester-vm-import-controller"
+        },
+        "product_reference": "pkg-rpm-suse-shadow-pw-mgmt",
         "relates_to_product_reference": "pkg-oci-harvester-vm-import-controller-repository-url-registry-suse-com-2Francher-2Fharvester-vm-import-controller"
       },
       {
@@ -5512,6 +5555,78 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libzstd1-in-pkg-oci-harvester-vm-import-controller-repository-url-registry-suse-com-2Francher-2Fharvester-vm-import-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-login-defs-in-pkg-oci-harvester-vm-import-controller-repository-url-registry-suse-com-2Francher-2Fharvester-vm-import-controller"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-shadow-in-pkg-oci-harvester-vm-import-controller-repository-url-registry-suse-com-2Francher-2Fharvester-vm-import-controller"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-shadow-pw-mgmt-in-pkg-oci-harvester-vm-import-controller-repository-url-registry-suse-com-2Francher-2Fharvester-vm-import-controller"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25818-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "newuidmap/newgidmap are not setuid in this image and are never invoked by the entrypoint. This statement concerns SUSE-SU-2026:25818-1 in pkg:rpm/suse/login_defs as a subcomponent of pkg:oci/harvester-vm-import-controller?repository_url=registry.suse.com%2Francher%2Fharvester-vm-import-controller. It does not assert the status of pkg:rpm/suse/login_defs when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "newuidmap/newgidmap are not setuid in this image and are never invoked by the entrypoint. This statement concerns SUSE-SU-2026:25818-1 in pkg:rpm/suse/shadow as a subcomponent of pkg:oci/harvester-vm-import-controller?repository_url=registry.suse.com%2Francher%2Fharvester-vm-import-controller. It does not assert the status of pkg:rpm/suse/shadow when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "newuidmap/newgidmap are not setuid in this image and are never invoked by the entrypoint. This statement concerns SUSE-SU-2026:25818-1 in pkg:rpm/suse/shadow-pw-mgmt as a subcomponent of pkg:oci/harvester-vm-import-controller?repository_url=registry.suse.com%2Francher%2Fharvester-vm-import-controller. It does not assert the status of pkg:rpm/suse/shadow-pw-mgmt when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-login-defs-in-pkg-oci-harvester-vm-import-controller-repository-url-registry-suse-com-2Francher-2Fharvester-vm-import-controller",
+          "pkg-rpm-suse-shadow-in-pkg-oci-harvester-vm-import-controller-repository-url-registry-suse-com-2Francher-2Fharvester-vm-import-controller",
+          "pkg-rpm-suse-shadow-pw-mgmt-in-pkg-oci-harvester-vm-import-controller-repository-url-registry-suse-com-2Francher-2Fharvester-vm-import-controller"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-login-defs-in-pkg-oci-harvester-vm-import-controller-repository-url-registry-suse-com-2Francher-2Fharvester-vm-import-controller"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-shadow-in-pkg-oci-harvester-vm-import-controller-repository-url-registry-suse-com-2Francher-2Fharvester-vm-import-controller"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-shadow-pw-mgmt-in-pkg-oci-harvester-vm-import-controller-repository-url-registry-suse-com-2Francher-2Fharvester-vm-import-controller"
           ]
         }
       ]
