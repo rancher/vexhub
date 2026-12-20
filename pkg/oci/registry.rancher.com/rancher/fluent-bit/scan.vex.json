@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/fluent-bit?repository_url=registry.rancher.com%2Francher%2Ffluent-bit",
     "tracking": {
-      "current_release_date": "2026-12-19T01:39:44Z",
+      "current_release_date": "2026-12-20T01:47:58Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -68,10 +68,15 @@
           "date": "2026-12-19T01:39:44Z",
           "number": "10",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-20T01:47:58Z",
+          "number": "11",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "10"
+      "version": "11"
     }
   },
   "product_tree": {
@@ -738,6 +743,39 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/libopenssl-3-fips-provider",
+        "product": {
+          "name": "pkg:rpm/suse/libopenssl-3-fips-provider",
+          "product_id": "pkg-rpm-suse-libopenssl-3-fips-provider",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libopenssl-3-fips-provider"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libopenssl3",
+        "product": {
+          "name": "pkg:rpm/suse/libopenssl3",
+          "product_id": "pkg-rpm-suse-libopenssl3",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libopenssl3"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/openssl-3",
+        "product": {
+          "name": "pkg:rpm/suse/openssl-3",
+          "product_id": "pkg-rpm-suse-openssl-3",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/openssl-3"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/libzstd1",
         "product": {
           "name": "pkg:rpm/suse/libzstd1",
@@ -1278,6 +1316,33 @@
           "product_id": "pkg-rpm-suse-libopenssl-3-devel-in-pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit"
         },
         "product_reference": "pkg-rpm-suse-libopenssl-3-devel",
+        "relates_to_product_reference": "pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libopenssl-3-fips-provider as a component of pkg:oci/fluent-bit?repository_url=registry.rancher.com%2Francher%2Ffluent-bit",
+          "product_id": "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit"
+        },
+        "product_reference": "pkg-rpm-suse-libopenssl-3-fips-provider",
+        "relates_to_product_reference": "pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libopenssl3 as a component of pkg:oci/fluent-bit?repository_url=registry.rancher.com%2Francher%2Ffluent-bit",
+          "product_id": "pkg-rpm-suse-libopenssl3-in-pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit"
+        },
+        "product_reference": "pkg-rpm-suse-libopenssl3",
+        "relates_to_product_reference": "pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/openssl-3 as a component of pkg:oci/fluent-bit?repository_url=registry.rancher.com%2Francher%2Ffluent-bit",
+          "product_id": "pkg-rpm-suse-openssl-3-in-pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit"
+        },
+        "product_reference": "pkg-rpm-suse-openssl-3",
         "relates_to_product_reference": "pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit"
       },
       {
@@ -2667,6 +2732,24 @@
           "product_ids": [
             "pkg-rpm-suse-libopenssl-3-devel-in-pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit"
+          ]
         }
       ],
       "ids": [
@@ -2679,11 +2762,26 @@
         {
           "category": "description",
           "text": "Development headers only; the package ships no executable code run at container runtime. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl-3-devel as a subcomponent of pkg:oci/fluent-bit?repository_url=registry.rancher.com%2Francher%2Ffluent-bit. It does not assert the status of pkg:rpm/suse/libopenssl-3-devel when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "OpenSSL QUIC peer-detection leak and AES-GCM-SIV AAD flaw; image uses neither OpenSSL QUIC nor AES-GCM-SIV. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl-3-fips-provider as a subcomponent of pkg:oci/fluent-bit?repository_url=registry.rancher.com%2Francher%2Ffluent-bit. It does not assert the status of pkg:rpm/suse/libopenssl-3-fips-provider when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "OpenSSL QUIC peer-detection leak and AES-GCM-SIV AAD flaw; image uses neither OpenSSL QUIC nor AES-GCM-SIV. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/fluent-bit?repository_url=registry.rancher.com%2Francher%2Ffluent-bit. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "OpenSSL QUIC peer-detection leak and AES-GCM-SIV AAD flaw; image uses neither OpenSSL QUIC nor AES-GCM-SIV. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/fluent-bit?repository_url=registry.rancher.com%2Francher%2Ffluent-bit. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
-          "pkg-rpm-suse-libopenssl-3-devel-in-pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit"
+          "pkg-rpm-suse-libopenssl-3-devel-in-pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit",
+          "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit",
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit",
+          "pkg-rpm-suse-openssl-3-in-pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit"
         ]
       },
       "threats": [
@@ -2692,6 +2790,27 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libopenssl-3-devel-in-pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-fluent-bit-repository-url-registry-rancher-com-2Francher-2Ffluent-bit"
           ]
         }
       ]
