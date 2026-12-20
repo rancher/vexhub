@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/mirrored-cilium-hubble-ui?repository_url=registry.rancher.com%2Francher%2Fmirrored-cilium-hubble-ui",
     "tracking": {
-      "current_release_date": "2026-12-19T01:39:44Z",
+      "current_release_date": "2026-12-20T01:47:58Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -53,10 +53,15 @@
           "date": "2026-12-19T01:39:44Z",
           "number": "7",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-20T01:47:58Z",
+          "number": "8",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "7"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -96,17 +101,6 @@
       },
       {
         "category": "product_name",
-        "name": "pkg:apk/alpine/ssl_client",
-        "product": {
-          "name": "pkg:apk/alpine/ssl_client",
-          "product_id": "pkg-apk-alpine-ssl-client",
-          "product_identification_helper": {
-            "purl": "pkg:apk/alpine/ssl_client"
-          }
-        }
-      },
-      {
-        "category": "product_name",
         "name": "pkg:apk/alpine/busybox",
         "product": {
           "name": "pkg:apk/alpine/busybox",
@@ -124,6 +118,17 @@
           "product_id": "pkg-apk-alpine-busybox-binsh",
           "product_identification_helper": {
             "purl": "pkg:apk/alpine/busybox-binsh"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:apk/alpine/ssl_client",
+        "product": {
+          "name": "pkg:apk/alpine/ssl_client",
+          "product_id": "pkg-apk-alpine-ssl-client",
+          "product_identification_helper": {
+            "purl": "pkg:apk/alpine/ssl_client"
           }
         }
       },
@@ -172,15 +177,6 @@
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "pkg:apk/alpine/ssl_client as a component of pkg:oci/mirrored-cilium-hubble-ui?repository_url=registry.rancher.com%2Francher%2Fmirrored-cilium-hubble-ui",
-          "product_id": "pkg-apk-alpine-ssl-client-in-pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-rancher-com-2Francher-2Fmirrored-cilium-hubble-ui"
-        },
-        "product_reference": "pkg-apk-alpine-ssl-client",
-        "relates_to_product_reference": "pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-rancher-com-2Francher-2Fmirrored-cilium-hubble-ui"
-      },
-      {
-        "category": "default_component_of",
-        "full_product_name": {
           "name": "pkg:apk/alpine/busybox as a component of pkg:oci/mirrored-cilium-hubble-ui?repository_url=registry.rancher.com%2Francher%2Fmirrored-cilium-hubble-ui",
           "product_id": "pkg-apk-alpine-busybox-in-pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-rancher-com-2Francher-2Fmirrored-cilium-hubble-ui"
         },
@@ -194,6 +190,15 @@
           "product_id": "pkg-apk-alpine-busybox-binsh-in-pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-rancher-com-2Francher-2Fmirrored-cilium-hubble-ui"
         },
         "product_reference": "pkg-apk-alpine-busybox-binsh",
+        "relates_to_product_reference": "pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-rancher-com-2Francher-2Fmirrored-cilium-hubble-ui"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:apk/alpine/ssl_client as a component of pkg:oci/mirrored-cilium-hubble-ui?repository_url=registry.rancher.com%2Francher%2Fmirrored-cilium-hubble-ui",
+          "product_id": "pkg-apk-alpine-ssl-client-in-pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-rancher-com-2Francher-2Fmirrored-cilium-hubble-ui"
+        },
+        "product_reference": "pkg-apk-alpine-ssl-client",
         "relates_to_product_reference": "pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-rancher-com-2Francher-2Fmirrored-cilium-hubble-ui"
       },
       {
@@ -457,6 +462,18 @@
       "cve": "CVE-2026-124747",
       "flags": [
         {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-busybox-in-pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-rancher-com-2Francher-2Fmirrored-cilium-hubble-ui"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-busybox-binsh-in-pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-rancher-com-2Francher-2Fmirrored-cilium-hubble-ui"
+          ]
+        },
+        {
           "label": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-apk-alpine-ssl-client-in-pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-rancher-com-2Francher-2Fmirrored-cilium-hubble-ui"
@@ -466,15 +483,39 @@
       "notes": [
         {
           "category": "description",
+          "text": "Flaw is in busybox wget FTP download resume; the image entrypoint never fetches anything over FTP. This statement concerns CVE-2026-124747 in pkg:apk/alpine/busybox as a subcomponent of pkg:oci/mirrored-cilium-hubble-ui?repository_url=registry.rancher.com%2Francher%2Fmirrored-cilium-hubble-ui. It does not assert the status of pkg:apk/alpine/busybox when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Flaw is in busybox wget FTP download resume; the image entrypoint never fetches anything over FTP. This statement concerns CVE-2026-124747 in pkg:apk/alpine/busybox-binsh as a subcomponent of pkg:oci/mirrored-cilium-hubble-ui?repository_url=registry.rancher.com%2Francher%2Fmirrored-cilium-hubble-ui. It does not assert the status of pkg:apk/alpine/busybox-binsh when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "ssl_client binary ships no busybox wget/FTP or ash shell code; only the TLS helper is installed. This statement concerns CVE-2026-124747 in pkg:apk/alpine/ssl_client as a subcomponent of pkg:oci/mirrored-cilium-hubble-ui?repository_url=registry.rancher.com%2Francher%2Fmirrored-cilium-hubble-ui. It does not assert the status of pkg:apk/alpine/ssl_client when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
+          "pkg-apk-alpine-busybox-in-pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-rancher-com-2Francher-2Fmirrored-cilium-hubble-ui",
+          "pkg-apk-alpine-busybox-binsh-in-pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-rancher-com-2Francher-2Fmirrored-cilium-hubble-ui",
           "pkg-apk-alpine-ssl-client-in-pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-rancher-com-2Francher-2Fmirrored-cilium-hubble-ui"
         ]
       },
       "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-busybox-in-pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-rancher-com-2Francher-2Fmirrored-cilium-hubble-ui"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-apk-alpine-busybox-binsh-in-pkg-oci-mirrored-cilium-hubble-ui-repository-url-registry-rancher-com-2Francher-2Fmirrored-cilium-hubble-ui"
+          ]
+        },
         {
           "category": "impact",
           "details": "vulnerable_code_not_present",

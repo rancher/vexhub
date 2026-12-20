@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/rancher-ai-mcp?repository_url=registry.rancher.com%2Francher%2Francher-ai-mcp",
     "tracking": {
-      "current_release_date": "2026-12-15T19:33:54Z",
+      "current_release_date": "2026-12-20T01:47:58Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -23,10 +23,15 @@
           "date": "2026-12-15T19:33:54Z",
           "number": "1",
           "summary": "CSAF-VEX report made by SUSE Rancher for pkg:oci/rancher-ai-mcp?repository_url=registry.rancher.com%2Francher%2Francher-ai-mcp"
+        },
+        {
+          "date": "2026-12-20T01:47:58Z",
+          "number": "2",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "1"
+      "version": "2"
     }
   },
   "product_tree": {
@@ -63,6 +68,17 @@
             "purl": "pkg:rpm/suse/libstdc++6"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/glibc",
+        "product": {
+          "name": "pkg:rpm/suse/glibc",
+          "product_id": "pkg-rpm-suse-glibc",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/glibc"
+          }
+        }
       }
     ],
     "relationships": [
@@ -82,6 +98,15 @@
           "product_id": "pkg-rpm-suse-libstdc--6-in-pkg-oci-rancher-ai-mcp-repository-url-registry-rancher-com-2Francher-2Francher-ai-mcp"
         },
         "product_reference": "pkg-rpm-suse-libstdc--6",
+        "relates_to_product_reference": "pkg-oci-rancher-ai-mcp-repository-url-registry-rancher-com-2Francher-2Francher-ai-mcp"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/glibc as a component of pkg:oci/rancher-ai-mcp?repository_url=registry.rancher.com%2Francher%2Francher-ai-mcp",
+          "product_id": "pkg-rpm-suse-glibc-in-pkg-oci-rancher-ai-mcp-repository-url-registry-rancher-com-2Francher-2Francher-ai-mcp"
+        },
+        "product_reference": "pkg-rpm-suse-glibc",
         "relates_to_product_reference": "pkg-oci-rancher-ai-mcp-repository-url-registry-rancher-com-2Francher-2Francher-ai-mcp"
       }
     ]
@@ -137,6 +162,42 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libstdc--6-in-pkg-oci-rancher-ai-mcp-repository-url-registry-rancher-com-2Francher-2Francher-ai-mcp"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-rancher-ai-mcp-repository-url-registry-rancher-com-2Francher-2Francher-ai-mcp"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5830-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "gettext LANGUAGE path traversal needs attacker-set env vars; env is fixed by the pod spec. This statement concerns SUSE-SU-2026:5830-1 in pkg:rpm/suse/glibc as a subcomponent of pkg:oci/rancher-ai-mcp?repository_url=registry.rancher.com%2Francher%2Francher-ai-mcp. It does not assert the status of pkg:rpm/suse/glibc when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-glibc-in-pkg-oci-rancher-ai-mcp-repository-url-registry-rancher-com-2Francher-2Francher-ai-mcp"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-rancher-ai-mcp-repository-url-registry-rancher-com-2Francher-2Francher-ai-mcp"
           ]
         }
       ]

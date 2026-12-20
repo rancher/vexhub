@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/shell?repository_url=registry.suse.com%2Francher%2Fshell",
     "tracking": {
-      "current_release_date": "2026-12-18T00:08:02Z",
+      "current_release_date": "2026-12-20T01:47:58Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -48,10 +48,15 @@
           "date": "2026-12-18T00:08:02Z",
           "number": "6",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-20T01:47:58Z",
+          "number": "7",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -278,6 +283,28 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/libopenssl3",
+        "product": {
+          "name": "pkg:rpm/suse/libopenssl3",
+          "product_id": "pkg-rpm-suse-libopenssl3",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libopenssl3"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libzstd1",
+        "product": {
+          "name": "pkg:rpm/suse/libzstd1",
+          "product_id": "pkg-rpm-suse-libzstd1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libzstd1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/libbz2-1",
         "product": {
           "name": "pkg:rpm/suse/libbz2-1",
@@ -306,6 +333,17 @@
           "product_id": "pkg-rpm-suse-libstdc--6",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/libstdc++6"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/glibc",
+        "product": {
+          "name": "pkg:rpm/suse/glibc",
+          "product_id": "pkg-rpm-suse-glibc",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/glibc"
           }
         }
       }
@@ -494,6 +532,24 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:rpm/suse/libopenssl3 as a component of pkg:oci/shell?repository_url=registry.suse.com%2Francher%2Fshell",
+          "product_id": "pkg-rpm-suse-libopenssl3-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+        },
+        "product_reference": "pkg-rpm-suse-libopenssl3",
+        "relates_to_product_reference": "pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libzstd1 as a component of pkg:oci/shell?repository_url=registry.suse.com%2Francher%2Fshell",
+          "product_id": "pkg-rpm-suse-libzstd1-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+        },
+        "product_reference": "pkg-rpm-suse-libzstd1",
+        "relates_to_product_reference": "pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:rpm/suse/libbz2-1 as a component of pkg:oci/shell?repository_url=registry.suse.com%2Francher%2Fshell",
           "product_id": "pkg-rpm-suse-libbz2-1-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
         },
@@ -516,6 +572,15 @@
           "product_id": "pkg-rpm-suse-libstdc--6-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
         },
         "product_reference": "pkg-rpm-suse-libstdc--6",
+        "relates_to_product_reference": "pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/glibc as a component of pkg:oci/shell?repository_url=registry.suse.com%2Francher%2Fshell",
+          "product_id": "pkg-rpm-suse-glibc-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+        },
+        "product_reference": "pkg-rpm-suse-glibc",
         "relates_to_product_reference": "pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
       }
     ]
@@ -2110,6 +2175,78 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25443-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "OpenSSL QUIC stream/peer flaws. This statement concerns SUSE-SU-2026:25443-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/shell?repository_url=registry.suse.com%2Francher%2Fshell. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25450-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "zstd decompression buffer leak; the image never decompresses attacker-supplied zstd streams. This statement concerns SUSE-SU-2026:25450-1 in pkg:rpm/suse/libzstd1 as a subcomponent of pkg:oci/shell?repository_url=registry.suse.com%2Francher%2Fshell. It does not assert the status of pkg:rpm/suse/libzstd1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libzstd1-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-curl-in-pkg-oci-shell-repository-url-registry-suse-com-rancher-shell"
           ]
         }
@@ -2497,6 +2634,114 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libstdc--6-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5830-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "gettext LANGUAGE path traversal needs attacker-set env vars; env is fixed by the pod spec. This statement concerns SUSE-SU-2026:5830-1 in pkg:rpm/suse/glibc as a subcomponent of pkg:oci/shell?repository_url=registry.suse.com%2Francher%2Fshell. It does not assert the status of pkg:rpm/suse/glibc when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-glibc-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5946-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "OpenSSL QUIC peer-detection leak and AES-GCM-SIV AAD flaw; image uses neither OpenSSL QUIC nor AES-GCM-SIV. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/shell?repository_url=registry.suse.com%2Francher%2Fshell. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5956-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "zstd decompression buffer leak; the image never decompresses attacker-supplied zstd streams. This statement concerns SUSE-SU-2026:5956-1 in pkg:rpm/suse/libzstd1 as a subcomponent of pkg:oci/shell?repository_url=registry.suse.com%2Francher%2Fshell. It does not assert the status of pkg:rpm/suse/libzstd1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libzstd1-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-shell-repository-url-registry-suse-com-2Francher-2Fshell"
           ]
         }
       ]
