@@ -1,0 +1,102 @@
+{
+  "document": {
+    "category": "csaf_vex",
+    "csaf_version": "2.0",
+    "lang": "en",
+    "publisher": {
+      "category": "vendor",
+      "name": "Rancher Security team",
+      "namespace": "https://github.com/rancher"
+    },
+    "title": "Rancher VEX report for pkg:oci/pytorch?repository_url=stgregistry.suse.com%2Fai%2Fcontainers%2Fpytorch%2Fpytorch",
+    "tracking": {
+      "current_release_date": "2026-12-21T14:31:05Z",
+      "generator": {
+        "engine": {
+          "name": "rancher/image-scanning"
+        }
+      },
+      "id": "pkg:oci/pytorch?repository_url=stgregistry.suse.com%2Fai%2Fcontainers%2Fpytorch%2Fpytorch",
+      "initial_release_date": "2026-12-21T14:31:05Z",
+      "revision_history": [
+        {
+          "date": "2026-12-21T14:31:05Z",
+          "number": "1",
+          "summary": "CSAF-VEX report made by SUSE Rancher for pkg:oci/pytorch?repository_url=stgregistry.suse.com%2Fai%2Fcontainers%2Fpytorch%2Fpytorch"
+        }
+      ],
+      "status": "final",
+      "version": "1"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "category": "product_name",
+        "name": "pkg:oci/pytorch?repository_url=stgregistry.suse.com%2Fai%2Fcontainers%2Fpytorch%2Fpytorch",
+        "product": {
+          "name": "pkg:oci/pytorch?repository_url=stgregistry.suse.com%2Fai%2Fcontainers%2Fpytorch%2Fpytorch",
+          "product_id": "pkg-oci-pytorch-repository-url-stgregistry-suse-com-2Fai-2Fcontainers-2Fpytorch-2Fpytorch",
+          "product_identification_helper": {
+            "purl": "pkg:oci/pytorch?repository_url=stgregistry.suse.com%2Fai%2Fcontainers%2Fpytorch%2Fpytorch"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:deb/ubuntu/linux-libc-dev",
+        "product": {
+          "name": "pkg:deb/ubuntu/linux-libc-dev",
+          "product_id": "pkg-deb-ubuntu-linux-libc-dev",
+          "product_identification_helper": {
+            "purl": "pkg:deb/ubuntu/linux-libc-dev"
+          }
+        }
+      }
+    ],
+    "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:deb/ubuntu/linux-libc-dev as a component of pkg:oci/pytorch?repository_url=stgregistry.suse.com%2Fai%2Fcontainers%2Fpytorch%2Fpytorch",
+          "product_id": "pkg-deb-ubuntu-linux-libc-dev-in-pkg-oci-pytorch-repository-url-stgregistry-suse-com-2Fai-2Fcontainers-2Fpytorch-2Fpytorch"
+        },
+        "product_reference": "pkg-deb-ubuntu-linux-libc-dev",
+        "relates_to_product_reference": "pkg-oci-pytorch-repository-url-stgregistry-suse-com-2Fai-2Fcontainers-2Fpytorch-2Fpytorch"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-52910",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-linux-libc-dev-in-pkg-oci-pytorch-repository-url-stgregistry-suse-com-2Fai-2Fcontainers-2Fpytorch-2Fpytorch"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "linux-libc-dev only ships kernel headers; containers do not run this kernel code.. This statement concerns CVE-2026-52910 in pkg:deb/ubuntu/linux-libc-dev as a subcomponent of pkg:oci/pytorch?repository_url=stgregistry.suse.com%2Fai%2Fcontainers%2Fpytorch%2Fpytorch. It does not assert the status of pkg:deb/ubuntu/linux-libc-dev when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-deb-ubuntu-linux-libc-dev-in-pkg-oci-pytorch-repository-url-stgregistry-suse-com-2Fai-2Fcontainers-2Fpytorch-2Fpytorch"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-deb-ubuntu-linux-libc-dev-in-pkg-oci-pytorch-repository-url-stgregistry-suse-com-2Fai-2Fcontainers-2Fpytorch-2Fpytorch"
+          ]
+        }
+      ]
+    }
+  ]
+}
