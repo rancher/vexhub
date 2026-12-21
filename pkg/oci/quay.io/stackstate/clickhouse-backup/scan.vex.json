@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/clickhouse-backup?repository_url=quay.io%2Fstackstate%2Fclickhouse-backup",
     "tracking": {
-      "current_release_date": "2026-12-01T23:45:37Z",
+      "current_release_date": "2026-12-21T22:13:14Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -53,10 +53,15 @@
           "date": "2026-12-01T23:45:37Z",
           "number": "7",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-21T22:13:14Z",
+          "number": "8",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "7"
+      "version": "8"
     }
   },
   "product_tree": {
@@ -532,6 +537,24 @@
           "product_id": "pkg-rpm-suse-libtirpc3-in-pkg-oci-clickhouse-backup-repository-url-quay-io-2Fstackstate-2Fclickhouse-backup"
         },
         "product_reference": "pkg-rpm-suse-libtirpc3",
+        "relates_to_product_reference": "pkg-oci-clickhouse-backup-repository-url-quay-io-2Fstackstate-2Fclickhouse-backup"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libssh-config as a component of pkg:oci/clickhouse-backup?repository_url=quay.io%2Fstackstate%2Fclickhouse-backup",
+          "product_id": "pkg-rpm-suse-libssh-config-in-pkg-oci-clickhouse-backup-repository-url-quay-io-2Fstackstate-2Fclickhouse-backup"
+        },
+        "product_reference": "pkg-rpm-suse-libssh-config",
+        "relates_to_product_reference": "pkg-oci-clickhouse-backup-repository-url-quay-io-2Fstackstate-2Fclickhouse-backup"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libssh4 as a component of pkg:oci/clickhouse-backup?repository_url=quay.io%2Fstackstate%2Fclickhouse-backup",
+          "product_id": "pkg-rpm-suse-libssh4-in-pkg-oci-clickhouse-backup-repository-url-quay-io-2Fstackstate-2Fclickhouse-backup"
+        },
+        "product_reference": "pkg-rpm-suse-libssh4",
         "relates_to_product_reference": "pkg-oci-clickhouse-backup-repository-url-quay-io-2Fstackstate-2Fclickhouse-backup"
       }
     ]
@@ -1235,6 +1258,60 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libtirpc3-in-pkg-oci-clickhouse-backup-repository-url-quay-io-2Fstackstate-2Fclickhouse-backup"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libssh-config-in-pkg-oci-clickhouse-backup-repository-url-quay-io-2Fstackstate-2Fclickhouse-backup"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libssh4-in-pkg-oci-clickhouse-backup-repository-url-quay-io-2Fstackstate-2Fclickhouse-backup"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:6123-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libssh present only as a transitive libcurl dependency; no SSH client or ProxyCommand use at runtime. This statement concerns SUSE-SU-2026:6123-1 in pkg:rpm/suse/libssh-config as a subcomponent of pkg:oci/clickhouse-backup?repository_url=quay.io%2Fstackstate%2Fclickhouse-backup. It does not assert the status of pkg:rpm/suse/libssh-config when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "libssh present only as a transitive libcurl dependency; no SSH client or ProxyCommand use at runtime. This statement concerns SUSE-SU-2026:6123-1 in pkg:rpm/suse/libssh4 as a subcomponent of pkg:oci/clickhouse-backup?repository_url=quay.io%2Fstackstate%2Fclickhouse-backup. It does not assert the status of pkg:rpm/suse/libssh4 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libssh-config-in-pkg-oci-clickhouse-backup-repository-url-quay-io-2Fstackstate-2Fclickhouse-backup",
+          "pkg-rpm-suse-libssh4-in-pkg-oci-clickhouse-backup-repository-url-quay-io-2Fstackstate-2Fclickhouse-backup"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libssh-config-in-pkg-oci-clickhouse-backup-repository-url-quay-io-2Fstackstate-2Fclickhouse-backup"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libssh4-in-pkg-oci-clickhouse-backup-repository-url-quay-io-2Fstackstate-2Fclickhouse-backup"
           ]
         }
       ]

@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/longhorn-ui?repository_url=index.docker.io%2Flonghornio%2Flonghorn-ui",
     "tracking": {
-      "current_release_date": "2026-12-16T20:16:02Z",
+      "current_release_date": "2026-12-21T22:13:14Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -98,10 +98,15 @@
           "date": "2026-12-16T20:16:02Z",
           "number": "16",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-21T22:13:14Z",
+          "number": "17",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "16"
+      "version": "17"
     }
   },
   "product_tree": {
@@ -1405,6 +1410,24 @@
           "product_id": "pkg-rpm-suse-libzstd1-in-pkg-oci-longhorn-ui-repository-url-index-docker-io-2Flonghornio-2Flonghorn-ui"
         },
         "product_reference": "pkg-rpm-suse-libzstd1",
+        "relates_to_product_reference": "pkg-oci-longhorn-ui-repository-url-index-docker-io-2Flonghornio-2Flonghorn-ui"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libssh-config as a component of pkg:oci/longhorn-ui?repository_url=index.docker.io%2Flonghornio%2Flonghorn-ui",
+          "product_id": "pkg-rpm-suse-libssh-config-in-pkg-oci-longhorn-ui-repository-url-index-docker-io-2Flonghornio-2Flonghorn-ui"
+        },
+        "product_reference": "pkg-rpm-suse-libssh-config",
+        "relates_to_product_reference": "pkg-oci-longhorn-ui-repository-url-index-docker-io-2Flonghornio-2Flonghorn-ui"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libssh4 as a component of pkg:oci/longhorn-ui?repository_url=index.docker.io%2Flonghornio%2Flonghorn-ui",
+          "product_id": "pkg-rpm-suse-libssh4-in-pkg-oci-longhorn-ui-repository-url-index-docker-io-2Flonghornio-2Flonghorn-ui"
+        },
+        "product_reference": "pkg-rpm-suse-libssh4",
         "relates_to_product_reference": "pkg-oci-longhorn-ui-repository-url-index-docker-io-2Flonghornio-2Flonghorn-ui"
       }
     ]
@@ -5384,6 +5407,60 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libzstd1-in-pkg-oci-longhorn-ui-repository-url-index-docker-io-2Flonghornio-2Flonghorn-ui"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libssh-config-in-pkg-oci-longhorn-ui-repository-url-index-docker-io-2Flonghornio-2Flonghorn-ui"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libssh4-in-pkg-oci-longhorn-ui-repository-url-index-docker-io-2Flonghornio-2Flonghorn-ui"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:6123-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libssh present only as a transitive libcurl dependency; no SSH client or ProxyCommand use at runtime. This statement concerns SUSE-SU-2026:6123-1 in pkg:rpm/suse/libssh-config as a subcomponent of pkg:oci/longhorn-ui?repository_url=index.docker.io%2Flonghornio%2Flonghorn-ui. It does not assert the status of pkg:rpm/suse/libssh-config when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "libssh present only as a transitive libcurl dependency; no SSH client or ProxyCommand use at runtime. This statement concerns SUSE-SU-2026:6123-1 in pkg:rpm/suse/libssh4 as a subcomponent of pkg:oci/longhorn-ui?repository_url=index.docker.io%2Flonghornio%2Flonghorn-ui. It does not assert the status of pkg:rpm/suse/libssh4 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libssh-config-in-pkg-oci-longhorn-ui-repository-url-index-docker-io-2Flonghornio-2Flonghorn-ui",
+          "pkg-rpm-suse-libssh4-in-pkg-oci-longhorn-ui-repository-url-index-docker-io-2Flonghornio-2Flonghorn-ui"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libssh-config-in-pkg-oci-longhorn-ui-repository-url-index-docker-io-2Flonghornio-2Flonghorn-ui"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libssh4-in-pkg-oci-longhorn-ui-repository-url-index-docker-io-2Flonghornio-2Flonghorn-ui"
           ]
         }
       ]

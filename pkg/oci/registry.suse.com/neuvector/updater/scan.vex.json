@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/updater?repository_url=registry.suse.com%2Fneuvector%2Fupdater",
     "tracking": {
-      "current_release_date": "2026-12-17T20:48:44Z",
+      "current_release_date": "2026-12-21T22:13:14Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -63,10 +63,15 @@
           "date": "2026-12-17T20:48:44Z",
           "number": "9",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-21T22:13:14Z",
+          "number": "10",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "9"
+      "version": "10"
     }
   },
   "product_tree": {
@@ -362,6 +367,24 @@
           "product_id": "pkg-rpm-suse-libzstd1-in-pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
         },
         "product_reference": "pkg-rpm-suse-libzstd1",
+        "relates_to_product_reference": "pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libssh-config as a component of pkg:oci/updater?repository_url=registry.suse.com%2Fneuvector%2Fupdater",
+          "product_id": "pkg-rpm-suse-libssh-config-in-pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
+        },
+        "product_reference": "pkg-rpm-suse-libssh-config",
+        "relates_to_product_reference": "pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libssh4 as a component of pkg:oci/updater?repository_url=registry.suse.com%2Fneuvector%2Fupdater",
+          "product_id": "pkg-rpm-suse-libssh4-in-pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
+        },
+        "product_reference": "pkg-rpm-suse-libssh4",
         "relates_to_product_reference": "pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
       }
     ]
@@ -795,6 +818,60 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libzstd1-in-pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libssh-config-in-pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libssh4-in-pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:6123-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libssh present only as a transitive libcurl dependency; no SSH client or ProxyCommand use at runtime. This statement concerns SUSE-SU-2026:6123-1 in pkg:rpm/suse/libssh-config as a subcomponent of pkg:oci/updater?repository_url=registry.suse.com%2Fneuvector%2Fupdater. It does not assert the status of pkg:rpm/suse/libssh-config when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "libssh present only as a transitive libcurl dependency; no SSH client or ProxyCommand use at runtime. This statement concerns SUSE-SU-2026:6123-1 in pkg:rpm/suse/libssh4 as a subcomponent of pkg:oci/updater?repository_url=registry.suse.com%2Fneuvector%2Fupdater. It does not assert the status of pkg:rpm/suse/libssh4 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libssh-config-in-pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater",
+          "pkg-rpm-suse-libssh4-in-pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libssh-config-in-pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libssh4-in-pkg-oci-updater-repository-url-registry-suse-com-2Fneuvector-2Fupdater"
           ]
         }
       ]
