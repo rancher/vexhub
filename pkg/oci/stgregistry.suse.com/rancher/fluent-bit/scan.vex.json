@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/fluent-bit?repository_url=stgregistry.suse.com%2Francher%2Ffluent-bit",
     "tracking": {
-      "current_release_date": "2026-12-20T01:47:58Z",
+      "current_release_date": "2026-12-21T00:48:37Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -73,10 +73,15 @@
           "date": "2026-12-20T01:47:58Z",
           "number": "11",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-21T00:48:37Z",
+          "number": "12",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "11"
+      "version": "12"
     }
   },
   "product_tree": {
@@ -529,6 +534,17 @@
           "product_id": "pkg-rpm-suse-liblsan0",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/liblsan0"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libstdc++6",
+        "product": {
+          "name": "pkg:rpm/suse/libstdc++6",
+          "product_id": "pkg-rpm-suse-libstdc--6",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libstdc++6"
           }
         }
       },
@@ -1145,6 +1161,15 @@
           "product_id": "pkg-rpm-suse-liblsan0-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
         },
         "product_reference": "pkg-rpm-suse-liblsan0",
+        "relates_to_product_reference": "pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libstdc++6 as a component of pkg:oci/fluent-bit?repository_url=stgregistry.suse.com%2Francher%2Ffluent-bit",
+          "product_id": "pkg-rpm-suse-libstdc--6-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+        },
+        "product_reference": "pkg-rpm-suse-libstdc--6",
         "relates_to_product_reference": "pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
       },
       {
@@ -2198,6 +2223,12 @@
           "product_ids": [
             "pkg-rpm-suse-liblsan0-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libstdc--6-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+          ]
         }
       ],
       "ids": [
@@ -2226,6 +2257,10 @@
         {
           "category": "description",
           "text": "All CVEs in this gcc update are in libstdc++ only; this runtime library ships no vulnerable code. This statement concerns SUSE-SU-2026:5694-1 in pkg:rpm/suse/liblsan0 as a subcomponent of pkg:oci/fluent-bit?repository_url=stgregistry.suse.com%2Francher%2Ffluent-bit. It does not assert the status of pkg:rpm/suse/liblsan0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Flawed libstdc++ parallel mode. This statement concerns SUSE-SU-2026:5694-1 in pkg:rpm/suse/libstdc++6 as a subcomponent of pkg:oci/fluent-bit?repository_url=stgregistry.suse.com%2Francher%2Ffluent-bit. It does not assert the status of pkg:rpm/suse/libstdc++6 when used independently or in other products."
         }
       ],
       "product_status": {
@@ -2234,7 +2269,8 @@
           "pkg-rpm-suse-libgcc-s1-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit",
           "pkg-rpm-suse-libgomp1-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit",
           "pkg-rpm-suse-libitm1-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit",
-          "pkg-rpm-suse-liblsan0-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+          "pkg-rpm-suse-liblsan0-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit",
+          "pkg-rpm-suse-libstdc--6-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
         ]
       },
       "threats": [
@@ -2271,6 +2307,13 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-liblsan0-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libstdc--6-in-pkg-oci-fluent-bit-repository-url-stgregistry-suse-com-2Francher-2Ffluent-bit"
           ]
         }
       ]

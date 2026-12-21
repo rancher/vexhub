@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/shell?repository_url=stgregistry.suse.com%2Francher%2Fshell",
     "tracking": {
-      "current_release_date": "2026-12-20T01:47:58Z",
+      "current_release_date": "2026-12-21T00:48:37Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -48,10 +48,15 @@
           "date": "2026-12-20T01:47:58Z",
           "number": "6",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-21T00:48:37Z",
+          "number": "7",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -473,6 +478,15 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:rpm/suse/xxd as a component of pkg:oci/shell?repository_url=stgregistry.suse.com%2Francher%2Fshell",
+          "product_id": "pkg-rpm-suse-xxd-in-pkg-oci-shell-repository-url-stgregistry-suse-com-2Francher-2Fshell"
+        },
+        "product_reference": "pkg-rpm-suse-xxd",
+        "relates_to_product_reference": "pkg-oci-shell-repository-url-stgregistry-suse-com-2Francher-2Fshell"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:rpm/suse/vim as a component of pkg:oci/shell?repository_url=stgregistry.suse.com%2Francher%2Fshell",
           "product_id": "pkg-rpm-suse-vim-in-pkg-oci-shell-repository-url-stgregistry-suse-com-2Francher-2Fshell"
         },
@@ -486,15 +500,6 @@
           "product_id": "pkg-rpm-suse-vim-data-common-in-pkg-oci-shell-repository-url-stgregistry-suse-com-2Francher-2Fshell"
         },
         "product_reference": "pkg-rpm-suse-vim-data-common",
-        "relates_to_product_reference": "pkg-oci-shell-repository-url-stgregistry-suse-com-2Francher-2Fshell"
-      },
-      {
-        "category": "default_component_of",
-        "full_product_name": {
-          "name": "pkg:rpm/suse/xxd as a component of pkg:oci/shell?repository_url=stgregistry.suse.com%2Francher%2Fshell",
-          "product_id": "pkg-rpm-suse-xxd-in-pkg-oci-shell-repository-url-stgregistry-suse-com-2Francher-2Fshell"
-        },
-        "product_reference": "pkg-rpm-suse-xxd",
         "relates_to_product_reference": "pkg-oci-shell-repository-url-stgregistry-suse-com-2Francher-2Fshell"
       },
       {
@@ -1628,6 +1633,12 @@
     {
       "flags": [
         {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-xxd-in-pkg-oci-shell-repository-url-stgregistry-suse-com-2Francher-2Fshell"
+          ]
+        },
+        {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-vim-in-pkg-oci-shell-repository-url-stgregistry-suse-com-rancher-shell"
@@ -1649,6 +1660,10 @@
       "notes": [
         {
           "category": "description",
+          "text": "Advisory covers vim editor flaws; the xxd package ships only the hex dump tool. This statement concerns SUSE-SU-2026:22821-1 in pkg:rpm/suse/xxd as a subcomponent of pkg:oci/shell?repository_url=stgregistry.suse.com%2Francher%2Fshell. It does not assert the status of pkg:rpm/suse/xxd when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "vim/vi is not executed at runtime; it is an incidental SLES base-image dependency. This statement concerns SUSE-SU-2026:22821-1 in pkg:rpm/suse/vim as a subcomponent of pkg:oci/shell?repository_url=stgregistry.suse.com/rancher/shell. It does not assert the status of pkg:rpm/suse/vim when used independently or in other products."
         },
         {
@@ -1658,11 +1673,19 @@
       ],
       "product_status": {
         "known_not_affected": [
+          "pkg-rpm-suse-xxd-in-pkg-oci-shell-repository-url-stgregistry-suse-com-2Francher-2Fshell",
           "pkg-rpm-suse-vim-in-pkg-oci-shell-repository-url-stgregistry-suse-com-rancher-shell",
           "pkg-rpm-suse-vim-data-common-in-pkg-oci-shell-repository-url-stgregistry-suse-com-rancher-shell"
         ]
       },
       "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-xxd-in-pkg-oci-shell-repository-url-stgregistry-suse-com-2Francher-2Fshell"
+          ]
+        },
         {
           "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",

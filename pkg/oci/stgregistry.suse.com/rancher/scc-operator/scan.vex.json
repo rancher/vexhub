@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/scc-operator?repository_url=stgregistry.suse.com%2Francher%2Fscc-operator",
     "tracking": {
-      "current_release_date": "2026-12-20T01:47:58Z",
+      "current_release_date": "2026-12-21T00:48:37Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -38,14 +38,41 @@
           "date": "2026-12-20T01:47:58Z",
           "number": "4",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-21T00:48:37Z",
+          "number": "5",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "4"
+      "version": "5"
     }
   },
   "product_tree": {
     "branches": [
+      {
+        "category": "product_name",
+        "name": "pkg:oci/scc-operator?repository_url=stgregistry.suse.com%2Francher%2Fscc-operator",
+        "product": {
+          "name": "pkg:oci/scc-operator?repository_url=stgregistry.suse.com%2Francher%2Fscc-operator",
+          "product_id": "pkg-oci-scc-operator-repository-url-stgregistry-suse-com-2Francher-2Fscc-operator",
+          "product_identification_helper": {
+            "purl": "pkg:oci/scc-operator?repository_url=stgregistry.suse.com%2Francher%2Fscc-operator"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libcap2",
+        "product": {
+          "name": "pkg:rpm/suse/libcap2",
+          "product_id": "pkg-rpm-suse-libcap2",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libcap2"
+          }
+        }
+      },
       {
         "category": "product_name",
         "name": "pkg:oci/scc-operator?repository_url=stgregistry.suse.com/rancher/scc-operator",
@@ -76,17 +103,6 @@
           "product_id": "pkg-rpm-suse-terminfo-base",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/terminfo-base"
-          }
-        }
-      },
-      {
-        "category": "product_name",
-        "name": "pkg:oci/scc-operator?repository_url=stgregistry.suse.com%2Francher%2Fscc-operator",
-        "product": {
-          "name": "pkg:oci/scc-operator?repository_url=stgregistry.suse.com%2Francher%2Fscc-operator",
-          "product_id": "pkg-oci-scc-operator-repository-url-stgregistry-suse-com-2Francher-2Fscc-operator",
-          "product_identification_helper": {
-            "purl": "pkg:oci/scc-operator?repository_url=stgregistry.suse.com%2Francher%2Fscc-operator"
           }
         }
       },
@@ -158,6 +174,15 @@
       }
     ],
     "relationships": [
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libcap2 as a component of pkg:oci/scc-operator?repository_url=stgregistry.suse.com%2Francher%2Fscc-operator",
+          "product_id": "pkg-rpm-suse-libcap2-in-pkg-oci-scc-operator-repository-url-stgregistry-suse-com-2Francher-2Fscc-operator"
+        },
+        "product_reference": "pkg-rpm-suse-libcap2",
+        "relates_to_product_reference": "pkg-oci-scc-operator-repository-url-stgregistry-suse-com-2Francher-2Fscc-operator"
+      },
       {
         "category": "default_component_of",
         "full_product_name": {
@@ -233,6 +258,42 @@
     ]
   },
   "vulnerabilities": [
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libcap2-in-pkg-oci-scc-operator-repository-url-stgregistry-suse-com-2Francher-2Fscc-operator"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:1432-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Go operator never calls cap_set_file; the vulnerable libcap helper path is not executed. This statement concerns SUSE-SU-2026:1432-1 in pkg:rpm/suse/libcap2 as a subcomponent of pkg:oci/scc-operator?repository_url=stgregistry.suse.com%2Francher%2Fscc-operator. It does not assert the status of pkg:rpm/suse/libcap2 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libcap2-in-pkg-oci-scc-operator-repository-url-stgregistry-suse-com-2Francher-2Fscc-operator"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libcap2-in-pkg-oci-scc-operator-repository-url-stgregistry-suse-com-2Francher-2Fscc-operator"
+          ]
+        }
+      ]
+    },
     {
       "flags": [
         {
