@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/harvester-network-controller?repository_url=stgregistry.suse.com%2Francher%2Fharvester-network-controller",
     "tracking": {
-      "current_release_date": "2026-12-19T01:39:44Z",
+      "current_release_date": "2026-12-21T22:13:14Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -83,10 +83,15 @@
           "date": "2026-12-19T01:39:44Z",
           "number": "13",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-21T22:13:14Z",
+          "number": "14",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "13"
+      "version": "14"
     }
   },
   "product_tree": {
@@ -761,6 +766,17 @@
             "purl": "pkg:rpm/suse/libzstd1"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/update-alternatives",
+        "product": {
+          "name": "pkg:rpm/suse/update-alternatives",
+          "product_id": "pkg-rpm-suse-update-alternatives",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/update-alternatives"
+          }
+        }
       }
     ],
     "relationships": [
@@ -1410,6 +1426,33 @@
           "product_id": "pkg-rpm-suse-libzstd1-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
         },
         "product_reference": "pkg-rpm-suse-libzstd1",
+        "relates_to_product_reference": "pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/update-alternatives as a component of pkg:oci/harvester-network-controller?repository_url=stgregistry.suse.com%2Francher%2Fharvester-network-controller",
+          "product_id": "pkg-rpm-suse-update-alternatives-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+        },
+        "product_reference": "pkg-rpm-suse-update-alternatives",
+        "relates_to_product_reference": "pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libssh-config as a component of pkg:oci/harvester-network-controller?repository_url=stgregistry.suse.com%2Francher%2Fharvester-network-controller",
+          "product_id": "pkg-rpm-suse-libssh-config-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+        },
+        "product_reference": "pkg-rpm-suse-libssh-config",
+        "relates_to_product_reference": "pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libssh4 as a component of pkg:oci/harvester-network-controller?repository_url=stgregistry.suse.com%2Francher%2Fharvester-network-controller",
+          "product_id": "pkg-rpm-suse-libssh4-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+        },
+        "product_reference": "pkg-rpm-suse-libssh4",
         "relates_to_product_reference": "pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
       }
     ]
@@ -5083,6 +5126,96 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libzstd1-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-update-alternatives-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:6096-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "SUSE update-alternatives subpackage ships only the alternatives tool; vulnerable dpkg-source code absent. This statement concerns SUSE-SU-2026:6096-1 in pkg:rpm/suse/update-alternatives as a subcomponent of pkg:oci/harvester-network-controller?repository_url=stgregistry.suse.com%2Francher%2Fharvester-network-controller. It does not assert the status of pkg:rpm/suse/update-alternatives when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-update-alternatives-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-update-alternatives-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libssh-config-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libssh4-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:6123-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libssh present only as a transitive libcurl dependency; no SSH client or ProxyCommand use at runtime. This statement concerns SUSE-SU-2026:6123-1 in pkg:rpm/suse/libssh-config as a subcomponent of pkg:oci/harvester-network-controller?repository_url=stgregistry.suse.com%2Francher%2Fharvester-network-controller. It does not assert the status of pkg:rpm/suse/libssh-config when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "libssh present only as a transitive libcurl dependency; no SSH client or ProxyCommand use at runtime. This statement concerns SUSE-SU-2026:6123-1 in pkg:rpm/suse/libssh4 as a subcomponent of pkg:oci/harvester-network-controller?repository_url=stgregistry.suse.com%2Francher%2Fharvester-network-controller. It does not assert the status of pkg:rpm/suse/libssh4 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libssh-config-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller",
+          "pkg-rpm-suse-libssh4-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libssh-config-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libssh4-in-pkg-oci-harvester-network-controller-repository-url-stgregistry-suse-com-2Francher-2Fharvester-network-controller"
           ]
         }
       ]
