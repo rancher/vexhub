@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/rancher-server?repository_url=registry.suse.com%2Francher%2Francher-server",
     "tracking": {
-      "current_release_date": "2026-12-20T01:47:58Z",
+      "current_release_date": "2026-12-22T15:51:09Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -23,10 +23,15 @@
           "date": "2026-12-20T01:47:58Z",
           "number": "1",
           "summary": "CSAF-VEX report made by SUSE Rancher for pkg:oci/rancher-server?repository_url=registry.suse.com%2Francher%2Francher-server"
+        },
+        {
+          "date": "2026-12-22T15:51:09Z",
+          "number": "2",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "1"
+      "version": "2"
     }
   },
   "product_tree": {
@@ -39,6 +44,17 @@
           "product_id": "pkg-oci-rancher-server-repository-url-registry-suse-com-2Francher-2Francher-server",
           "product_identification_helper": {
             "purl": "pkg:oci/rancher-server?repository_url=registry.suse.com%2Francher%2Francher-server"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/krb5",
+        "product": {
+          "name": "pkg:rpm/suse/krb5",
+          "product_id": "pkg-rpm-suse-krb5",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/krb5"
           }
         }
       },
@@ -69,6 +85,15 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:rpm/suse/krb5 as a component of pkg:oci/rancher-server?repository_url=registry.suse.com%2Francher%2Francher-server",
+          "product_id": "pkg-rpm-suse-krb5-in-pkg-oci-rancher-server-repository-url-registry-suse-com-2Francher-2Francher-server"
+        },
+        "product_reference": "pkg-rpm-suse-krb5",
+        "relates_to_product_reference": "pkg-oci-rancher-server-repository-url-registry-suse-com-2Francher-2Francher-server"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:rpm/suse/libopenssl3 as a component of pkg:oci/rancher-server?repository_url=registry.suse.com%2Francher%2Francher-server",
           "product_id": "pkg-rpm-suse-libopenssl3-in-pkg-oci-rancher-server-repository-url-registry-suse-com-2Francher-2Francher-server"
         },
@@ -87,6 +112,42 @@
     ]
   },
   "vulnerabilities": [
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-rancher-server-repository-url-registry-suse-com-2Francher-2Francher-server"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25416-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Flaws are in the KDC/kadmind/GSS-RPC server paths; image runs no Kerberos server or acceptor. This statement concerns SUSE-SU-2026:25416-1 in pkg:rpm/suse/krb5 as a subcomponent of pkg:oci/rancher-server?repository_url=registry.suse.com%2Francher%2Francher-server. It does not assert the status of pkg:rpm/suse/krb5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-krb5-in-pkg-oci-rancher-server-repository-url-registry-suse-com-2Francher-2Francher-server"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-rancher-server-repository-url-registry-suse-com-2Francher-2Francher-server"
+          ]
+        }
+      ]
+    },
     {
       "flags": [
         {

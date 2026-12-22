@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/shell?repository_url=index.docker.io%2Francher%2Fshell",
     "tracking": {
-      "current_release_date": "2026-12-22T11:36:21Z",
+      "current_release_date": "2026-12-22T15:51:09Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -68,10 +68,15 @@
           "date": "2026-12-22T11:36:21Z",
           "number": "10",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-22T15:51:09Z",
+          "number": "11",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "10"
+      "version": "11"
     }
   },
   "product_tree": {
@@ -265,12 +270,34 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/krb5",
+        "product": {
+          "name": "pkg:rpm/suse/krb5",
+          "product_id": "pkg-rpm-suse-krb5",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/krb5"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/libjq1",
         "product": {
           "name": "pkg:rpm/suse/libjq1",
           "product_id": "pkg-rpm-suse-libjq1",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/libjq1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libnghttp2-14",
+        "product": {
+          "name": "pkg:rpm/suse/libnghttp2-14",
+          "product_id": "pkg-rpm-suse-libnghttp2-14",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libnghttp2-14"
           }
         }
       },
@@ -511,11 +538,29 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:rpm/suse/krb5 as a component of pkg:oci/shell?repository_url=index.docker.io%2Francher%2Fshell",
+          "product_id": "pkg-rpm-suse-krb5-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+        },
+        "product_reference": "pkg-rpm-suse-krb5",
+        "relates_to_product_reference": "pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:rpm/suse/libjq1 as a component of pkg:oci/shell?repository_url=index.docker.io/rancher/shell",
           "product_id": "pkg-rpm-suse-libjq1-in-pkg-oci-shell-repository-url-index-docker-io-rancher-shell"
         },
         "product_reference": "pkg-rpm-suse-libjq1",
         "relates_to_product_reference": "pkg-oci-shell-repository-url-index-docker-io-rancher-shell"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libnghttp2-14 as a component of pkg:oci/shell?repository_url=index.docker.io%2Francher%2Fshell",
+          "product_id": "pkg-rpm-suse-libnghttp2-14-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+        },
+        "product_reference": "pkg-rpm-suse-libnghttp2-14",
+        "relates_to_product_reference": "pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
       },
       {
         "category": "default_component_of",
@@ -1857,6 +1902,42 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:22322-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Flaws are in the KDC/kadmind/GSS-RPC server paths; image runs no Kerberos server or acceptor. This statement concerns SUSE-SU-2026:22322-1 in pkg:rpm/suse/krb5 as a subcomponent of pkg:oci/shell?repository_url=index.docker.io%2Francher%2Fshell. It does not assert the status of pkg:rpm/suse/krb5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-krb5-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-vim-in-pkg-oci-shell-repository-url-index-docker-io-rancher-shell"
           ]
         },
@@ -1974,6 +2055,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-curl-in-pkg-oci-shell-repository-url-index-docker-io-rancher-shell"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libnghttp2-14-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:22630-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "CVE affects the nghttpx proxy application. This statement concerns SUSE-SU-2026:22630-1 in pkg:rpm/suse/libnghttp2-14 as a subcomponent of pkg:oci/shell?repository_url=index.docker.io%2Francher%2Fshell. It does not assert the status of pkg:rpm/suse/libnghttp2-14 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libnghttp2-14-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libnghttp2-14-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
           ]
         }
       ]
@@ -2865,6 +2982,78 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25281-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Flaws are in the KDC/kadmind/GSS-RPC server paths; image runs no Kerberos server or acceptor. This statement concerns SUSE-SU-2026:25281-1 in pkg:rpm/suse/krb5 as a subcomponent of pkg:oci/shell?repository_url=index.docker.io%2Francher%2Fshell. It does not assert the status of pkg:rpm/suse/krb5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-krb5-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25416-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Flaws are in the KDC/kadmind/GSS-RPC server paths; image runs no Kerberos server or acceptor. This statement concerns SUSE-SU-2026:25416-1 in pkg:rpm/suse/krb5 as a subcomponent of pkg:oci/shell?repository_url=index.docker.io%2Francher%2Fshell. It does not assert the status of pkg:rpm/suse/krb5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-krb5-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
           ]
         }
@@ -2964,6 +3153,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:2848-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Flaws are in the KDC/kadmind/GSS-RPC server paths; image runs no Kerberos server or acceptor. This statement concerns SUSE-SU-2026:2848-1 in pkg:rpm/suse/krb5 as a subcomponent of pkg:oci/shell?repository_url=index.docker.io%2Francher%2Fshell. It does not assert the status of pkg:rpm/suse/krb5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-krb5-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
           ]
         }
       ]
@@ -3306,6 +3531,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libnghttp2-14-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:4029-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "CVE affects the nghttpx proxy application. This statement concerns SUSE-SU-2026:4029-1 in pkg:rpm/suse/libnghttp2-14 as a subcomponent of pkg:oci/shell?repository_url=index.docker.io%2Francher%2Fshell. It does not assert the status of pkg:rpm/suse/libnghttp2-14 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libnghttp2-14-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libnghttp2-14-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
           ]
         }
       ]
@@ -3702,6 +3963,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5570-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Flaws are in the KDC/kadmind/GSS-RPC server paths; image runs no Kerberos server or acceptor. This statement concerns SUSE-SU-2026:5570-1 in pkg:rpm/suse/krb5 as a subcomponent of pkg:oci/shell?repository_url=index.docker.io%2Francher%2Fshell. It does not assert the status of pkg:rpm/suse/krb5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-krb5-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-shell-repository-url-index-docker-io-2Francher-2Fshell"
           ]
         }
       ]
