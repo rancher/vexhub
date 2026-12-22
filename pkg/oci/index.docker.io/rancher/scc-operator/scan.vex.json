@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/scc-operator?repository_url=index.docker.io%2Francher%2Fscc-operator",
     "tracking": {
-      "current_release_date": "2026-12-21T00:48:37Z",
+      "current_release_date": "2026-12-22T11:36:21Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -43,10 +43,15 @@
           "date": "2026-12-21T00:48:37Z",
           "number": "5",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-22T11:36:21Z",
+          "number": "6",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -59,6 +64,17 @@
           "product_id": "pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator",
           "product_identification_helper": {
             "purl": "pkg:oci/scc-operator?repository_url=index.docker.io%2Francher%2Fscc-operator"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/glibc",
+        "product": {
+          "name": "pkg:rpm/suse/glibc",
+          "product_id": "pkg-rpm-suse-glibc",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/glibc"
           }
         }
       },
@@ -103,17 +119,6 @@
           "product_id": "pkg-rpm-suse-terminfo-base",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/terminfo-base"
-          }
-        }
-      },
-      {
-        "category": "product_name",
-        "name": "pkg:rpm/suse/glibc",
-        "product": {
-          "name": "pkg:rpm/suse/glibc",
-          "product_id": "pkg-rpm-suse-glibc",
-          "product_identification_helper": {
-            "purl": "pkg:rpm/suse/glibc"
           }
         }
       },
@@ -177,6 +182,15 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:rpm/suse/glibc as a component of pkg:oci/scc-operator?repository_url=index.docker.io%2Francher%2Fscc-operator",
+          "product_id": "pkg-rpm-suse-glibc-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
+        },
+        "product_reference": "pkg-rpm-suse-glibc",
+        "relates_to_product_reference": "pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:rpm/suse/libcap2 as a component of pkg:oci/scc-operator?repository_url=index.docker.io%2Francher%2Fscc-operator",
           "product_id": "pkg-rpm-suse-libcap2-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
         },
@@ -200,15 +214,6 @@
         },
         "product_reference": "pkg-rpm-suse-terminfo-base",
         "relates_to_product_reference": "pkg-oci-scc-operator-repository-url-index-docker-io-rancher-scc-operator"
-      },
-      {
-        "category": "default_component_of",
-        "full_product_name": {
-          "name": "pkg:rpm/suse/glibc as a component of pkg:oci/scc-operator?repository_url=index.docker.io%2Francher%2Fscc-operator",
-          "product_id": "pkg-rpm-suse-glibc-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
-        },
-        "product_reference": "pkg-rpm-suse-glibc",
-        "relates_to_product_reference": "pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
       },
       {
         "category": "default_component_of",
@@ -258,6 +263,78 @@
     ]
   },
   "vulnerabilities": [
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:0371-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Only reachable from an interactive admin shell; not exposed to untrusted input. This statement concerns SUSE-SU-2026:0371-1 in pkg:rpm/suse/glibc as a subcomponent of pkg:oci/scc-operator?repository_url=index.docker.io%2Francher%2Fscc-operator. It does not assert the status of pkg:rpm/suse/glibc when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-glibc-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:1369-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Only reachable from an interactive admin shell; not exposed to untrusted input. This statement concerns SUSE-SU-2026:1369-1 in pkg:rpm/suse/glibc as a subcomponent of pkg:oci/scc-operator?repository_url=index.docker.io%2Francher%2Fscc-operator. It does not assert the status of pkg:rpm/suse/glibc when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-glibc-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
+          ]
+        }
+      ]
+    },
     {
       "flags": [
         {
@@ -344,6 +421,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-terminfo-base-in-pkg-oci-scc-operator-repository-url-index-docker-io-rancher-scc-operator"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:2231-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Only reachable from an interactive admin shell; not exposed to untrusted input. This statement concerns SUSE-SU-2026:2231-1 in pkg:rpm/suse/glibc as a subcomponent of pkg:oci/scc-operator?repository_url=index.docker.io%2Francher%2Fscc-operator. It does not assert the status of pkg:rpm/suse/glibc when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-glibc-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
           ]
         }
       ]
@@ -470,6 +583,78 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libpcre2-8-0-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:4250-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Only reachable from an interactive admin shell; not exposed to untrusted input. This statement concerns SUSE-SU-2026:4250-1 in pkg:rpm/suse/glibc as a subcomponent of pkg:oci/scc-operator?repository_url=index.docker.io%2Francher%2Fscc-operator. It does not assert the status of pkg:rpm/suse/glibc when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-glibc-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:4656-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Only reachable from an interactive admin shell; not exposed to untrusted input. This statement concerns SUSE-SU-2026:4656-1 in pkg:rpm/suse/glibc as a subcomponent of pkg:oci/scc-operator?repository_url=index.docker.io%2Francher%2Fscc-operator. It does not assert the status of pkg:rpm/suse/glibc when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-glibc-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-scc-operator-repository-url-index-docker-io-2Francher-2Fscc-operator"
           ]
         }
       ]

@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/rancher?repository_url=index.docker.io%2Francher%2Francher",
     "tracking": {
-      "current_release_date": "2026-12-21T22:13:14Z",
+      "current_release_date": "2026-12-22T11:36:21Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -83,10 +83,15 @@
           "date": "2026-12-21T22:13:14Z",
           "number": "13",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-22T11:36:21Z",
+          "number": "14",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "13"
+      "version": "14"
     }
   },
   "product_tree": {
@@ -154,6 +159,17 @@
           "product_id": "pkg-rpm-suse-libopenssl3",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/libopenssl3"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/openssl-3",
+        "product": {
+          "name": "pkg:rpm/suse/openssl-3",
+          "product_id": "pkg-rpm-suse-openssl-3",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/openssl-3"
           }
         }
       },
@@ -643,17 +659,6 @@
       },
       {
         "category": "product_name",
-        "name": "pkg:rpm/suse/openssl-3",
-        "product": {
-          "name": "pkg:rpm/suse/openssl-3",
-          "product_id": "pkg-rpm-suse-openssl-3",
-          "product_identification_helper": {
-            "purl": "pkg:rpm/suse/openssl-3"
-          }
-        }
-      },
-      {
-        "category": "product_name",
         "name": "pkg:rpm/suse/libzstd1",
         "product": {
           "name": "pkg:rpm/suse/libzstd1",
@@ -699,6 +704,15 @@
           "product_id": "pkg-rpm-suse-libopenssl3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
         },
         "product_reference": "pkg-rpm-suse-libopenssl3",
+        "relates_to_product_reference": "pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/openssl-3 as a component of pkg:oci/rancher?repository_url=index.docker.io%2Francher%2Francher",
+          "product_id": "pkg-rpm-suse-openssl-3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+        },
+        "product_reference": "pkg-rpm-suse-openssl-3",
         "relates_to_product_reference": "pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
       },
       {
@@ -974,6 +988,15 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:rpm/suse/curl as a component of pkg:oci/rancher?repository_url=index.docker.io%2Francher%2Francher",
+          "product_id": "pkg-rpm-suse-curl-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+        },
+        "product_reference": "pkg-rpm-suse-curl",
+        "relates_to_product_reference": "pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:rpm/suse/libbz2-1 as a component of pkg:oci/rancher?repository_url=index.docker.io%2Francher%2Francher",
           "product_id": "pkg-rpm-suse-libbz2-1-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
         },
@@ -1163,15 +1186,6 @@
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "pkg:rpm/suse/openssl-3 as a component of pkg:oci/rancher?repository_url=index.docker.io%2Francher%2Francher",
-          "product_id": "pkg-rpm-suse-openssl-3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
-        },
-        "product_reference": "pkg-rpm-suse-openssl-3",
-        "relates_to_product_reference": "pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
-      },
-      {
-        "category": "default_component_of",
-        "full_product_name": {
           "name": "pkg:rpm/suse/libzstd1 as a component of pkg:oci/rancher?repository_url=index.docker.io%2Francher%2Francher",
           "product_id": "pkg-rpm-suse-libzstd1-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
         },
@@ -1275,6 +1289,12 @@
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+          ]
         }
       ],
       "ids": [
@@ -1291,12 +1311,17 @@
         {
           "category": "description",
           "text": "Entrypoint is a Go binary using crypto/tls; libopenssl is only pulled in by incidental CLI tools. This statement concerns SUSE-RU-2026:5149-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/rancher?repository_url=index.docker.io%2Francher%2Francher. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "openssl CLI is an incidental tool and is never executed by the entrypoint. This statement concerns SUSE-RU-2026:5149-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/rancher?repository_url=index.docker.io%2Francher%2Francher. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher",
-          "pkg-rpm-suse-libopenssl3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher",
+          "pkg-rpm-suse-openssl-3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
         ]
       },
       "threats": [
@@ -1312,6 +1337,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
           ]
         }
       ]
@@ -4317,6 +4349,12 @@
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+          ]
         }
       ],
       "ids": [
@@ -4333,12 +4371,17 @@
         {
           "category": "description",
           "text": "Entrypoint is a Go binary using crypto/tls; libopenssl is only pulled in by incidental CLI tools. This statement concerns SUSE-SU-2026:3835-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/rancher?repository_url=index.docker.io%2Francher%2Francher. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "openssl CLI is an incidental tool and is never executed by the entrypoint. This statement concerns SUSE-SU-2026:3835-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/rancher?repository_url=index.docker.io%2Francher%2Francher. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher",
-          "pkg-rpm-suse-libopenssl3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher",
+          "pkg-rpm-suse-openssl-3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
         ]
       },
       "threats": [
@@ -4354,6 +4397,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
           ]
         }
       ]
@@ -4407,6 +4457,12 @@
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+          ]
         }
       ],
       "ids": [
@@ -4423,12 +4479,17 @@
         {
           "category": "description",
           "text": "Entrypoint is a Go binary using crypto/tls; libopenssl is only pulled in by incidental CLI tools. This statement concerns SUSE-SU-2026:4039-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/rancher?repository_url=index.docker.io%2Francher%2Francher. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "openssl CLI is an incidental tool and is never executed by the entrypoint. This statement concerns SUSE-SU-2026:4039-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/rancher?repository_url=index.docker.io%2Francher%2Francher. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher",
-          "pkg-rpm-suse-libopenssl3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher",
+          "pkg-rpm-suse-openssl-3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
         ]
       },
       "threats": [
@@ -4445,11 +4506,24 @@
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
           ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+          ]
         }
       ]
     },
     {
       "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-curl-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+          ]
+        },
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
@@ -4466,15 +4540,27 @@
       "notes": [
         {
           "category": "description",
+          "text": "curl CLI is an incidental tool and is never invoked by the container entrypoint. This statement concerns SUSE-SU-2026:4048-1 in pkg:rpm/suse/curl as a subcomponent of pkg:oci/rancher?repository_url=index.docker.io%2Francher%2Francher. It does not assert the status of pkg:rpm/suse/curl when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "curl is only used for optional driver and metadata fetches against trusted endpoints. This statement concerns SUSE-SU-2026:4048-1 in pkg:rpm/suse/libcurl4 as a subcomponent of pkg:oci/rancher?repository_url=index.docker.io%2Francher%2Francher. It does not assert the status of pkg:rpm/suse/libcurl4 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
+          "pkg-rpm-suse-curl-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher",
           "pkg-rpm-suse-libcurl4-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
         ]
       },
       "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-curl-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+          ]
+        },
         {
           "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",
@@ -4659,6 +4745,12 @@
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+          ]
         }
       ],
       "ids": [
@@ -4675,12 +4767,17 @@
         {
           "category": "description",
           "text": "Entrypoint is a Go binary using crypto/tls; libopenssl is only pulled in by incidental CLI tools. This statement concerns SUSE-SU-2026:4414-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/rancher?repository_url=index.docker.io%2Francher%2Francher. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "openssl CLI is an incidental tool and is never executed by the entrypoint. This statement concerns SUSE-SU-2026:4414-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/rancher?repository_url=index.docker.io%2Francher%2Francher. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher",
-          "pkg-rpm-suse-libopenssl3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher",
+          "pkg-rpm-suse-openssl-3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
         ]
       },
       "threats": [
@@ -4696,6 +4793,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
           ]
         }
       ]
@@ -4867,6 +4971,12 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-curl-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-libcurl4-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
           ]
         }
@@ -4880,15 +4990,27 @@
       "notes": [
         {
           "category": "description",
+          "text": "curl CLI is an incidental tool and is never invoked by the container entrypoint. This statement concerns SUSE-SU-2026:5068-1 in pkg:rpm/suse/curl as a subcomponent of pkg:oci/rancher?repository_url=index.docker.io%2Francher%2Francher. It does not assert the status of pkg:rpm/suse/curl when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "curl is only used for optional driver and metadata fetches against trusted endpoints. This statement concerns SUSE-SU-2026:5068-1 in pkg:rpm/suse/libcurl4 as a subcomponent of pkg:oci/rancher?repository_url=index.docker.io%2Francher%2Francher. It does not assert the status of pkg:rpm/suse/libcurl4 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
+          "pkg-rpm-suse-curl-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher",
           "pkg-rpm-suse-libcurl4-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
         ]
       },
       "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-curl-in-pkg-oci-rancher-repository-url-index-docker-io-2Francher-2Francher"
+          ]
+        },
         {
           "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",

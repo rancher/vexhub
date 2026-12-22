@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Francher%2Fsupport-bundle-kit",
     "tracking": {
-      "current_release_date": "2026-12-21T22:13:14Z",
+      "current_release_date": "2026-12-22T11:36:21Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -63,10 +63,15 @@
           "date": "2026-12-21T22:13:14Z",
           "number": "9",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-22T11:36:21Z",
+          "number": "10",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "9"
+      "version": "10"
     }
   },
   "product_tree": {
@@ -836,10 +841,46 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:rpm/suse/libxml2-2 as a component of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Francher%2Fsupport-bundle-kit",
+          "product_id": "pkg-rpm-suse-libxml2-2-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+        },
+        "product_reference": "pkg-rpm-suse-libxml2-2",
+        "relates_to_product_reference": "pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:rpm/suse/libudev1 as a component of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Francher%2Fsupport-bundle-kit",
           "product_id": "pkg-rpm-suse-libudev1-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
         },
         "product_reference": "pkg-rpm-suse-libudev1",
+        "relates_to_product_reference": "pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libsolv-tools-base as a component of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Francher%2Fsupport-bundle-kit",
+          "product_id": "pkg-rpm-suse-libsolv-tools-base-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+        },
+        "product_reference": "pkg-rpm-suse-libsolv-tools-base",
+        "relates_to_product_reference": "pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libzypp as a component of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Francher%2Fsupport-bundle-kit",
+          "product_id": "pkg-rpm-suse-libzypp-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+        },
+        "product_reference": "pkg-rpm-suse-libzypp",
+        "relates_to_product_reference": "pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/zypper as a component of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Francher%2Fsupport-bundle-kit",
+          "product_id": "pkg-rpm-suse-zypper-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+        },
+        "product_reference": "pkg-rpm-suse-zypper",
         "relates_to_product_reference": "pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
       },
       {
@@ -2954,6 +2995,42 @@
     {
       "flags": [
         {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libxml2-2-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5679-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libxml2 is an incidental zypper dependency and is not loaded by the entrypoint. This statement concerns SUSE-SU-2026:5679-1 in pkg:rpm/suse/libxml2-2 as a subcomponent of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Francher%2Fsupport-bundle-kit. It does not assert the status of pkg:rpm/suse/libxml2-2 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libxml2-2-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libxml2-2-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
           "label": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libudev1-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
@@ -2983,6 +3060,132 @@
           "details": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libudev1-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsolv-tools-base-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzypp-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-zypper-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5827-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libsolv is only used by zypper. This statement concerns SUSE-SU-2026:5827-1 in pkg:rpm/suse/libsolv-tools-base as a subcomponent of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Francher%2Fsupport-bundle-kit. It does not assert the status of pkg:rpm/suse/libsolv-tools-base when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "libzypp is only used by zypper. This statement concerns SUSE-SU-2026:5827-1 in pkg:rpm/suse/libzypp as a subcomponent of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Francher%2Fsupport-bundle-kit. It does not assert the status of pkg:rpm/suse/libzypp when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "zypper is a build-time package manager and is never executed at runtime. This statement concerns SUSE-SU-2026:5827-1 in pkg:rpm/suse/zypper as a subcomponent of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Francher%2Fsupport-bundle-kit. It does not assert the status of pkg:rpm/suse/zypper when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libsolv-tools-base-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit",
+          "pkg-rpm-suse-libzypp-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit",
+          "pkg-rpm-suse-zypper-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsolv-tools-base-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzypp-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-zypper-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5946-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "FIPS provider module is not configured nor loaded by the container entrypoint. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl-3-fips-provider as a subcomponent of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Francher%2Fsupport-bundle-kit. It does not assert the status of pkg:rpm/suse/libopenssl-3-fips-provider when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Statically linked Go entrypoint; OpenSSL shared libraries are never loaded at runtime. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/support-bundle-kit?repository_url=registry.rancher.com%2Francher%2Fsupport-bundle-kit. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit",
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-support-bundle-kit-repository-url-registry-rancher-com-2Francher-2Fsupport-bundle-kit"
           ]
         }
       ]
