@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/zookeeper?repository_url=registry.rancher.com%2Fsuse-observability%2Fzookeeper",
     "tracking": {
-      "current_release_date": "2026-12-21T22:13:14Z",
+      "current_release_date": "2026-12-22T15:51:09Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -63,10 +63,15 @@
           "date": "2026-12-21T22:13:14Z",
           "number": "9",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-22T15:51:09Z",
+          "number": "10",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "9"
+      "version": "10"
     }
   },
   "product_tree": {
@@ -348,6 +353,39 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/libsystemd0",
+        "product": {
+          "name": "pkg:rpm/suse/libsystemd0",
+          "product_id": "pkg-rpm-suse-libsystemd0",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libsystemd0"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libudev1",
+        "product": {
+          "name": "pkg:rpm/suse/libudev1",
+          "product_id": "pkg-rpm-suse-libudev1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libudev1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libgpgme11",
+        "product": {
+          "name": "pkg:rpm/suse/libgpgme11",
+          "product_id": "pkg-rpm-suse-libgpgme11",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libgpgme11"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/update-alternatives",
         "product": {
           "name": "pkg:rpm/suse/update-alternatives",
@@ -591,6 +629,33 @@
           "product_id": "pkg-rpm-suse-libtirpc3-in-pkg-oci-zookeeper-repository-url-registry-rancher-com-2Fsuse-observability-2Fzookeeper"
         },
         "product_reference": "pkg-rpm-suse-libtirpc3",
+        "relates_to_product_reference": "pkg-oci-zookeeper-repository-url-registry-rancher-com-2Fsuse-observability-2Fzookeeper"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libsystemd0 as a component of pkg:oci/zookeeper?repository_url=registry.rancher.com%2Fsuse-observability%2Fzookeeper",
+          "product_id": "pkg-rpm-suse-libsystemd0-in-pkg-oci-zookeeper-repository-url-registry-rancher-com-2Fsuse-observability-2Fzookeeper"
+        },
+        "product_reference": "pkg-rpm-suse-libsystemd0",
+        "relates_to_product_reference": "pkg-oci-zookeeper-repository-url-registry-rancher-com-2Fsuse-observability-2Fzookeeper"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libudev1 as a component of pkg:oci/zookeeper?repository_url=registry.rancher.com%2Fsuse-observability%2Fzookeeper",
+          "product_id": "pkg-rpm-suse-libudev1-in-pkg-oci-zookeeper-repository-url-registry-rancher-com-2Fsuse-observability-2Fzookeeper"
+        },
+        "product_reference": "pkg-rpm-suse-libudev1",
+        "relates_to_product_reference": "pkg-oci-zookeeper-repository-url-registry-rancher-com-2Fsuse-observability-2Fzookeeper"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libgpgme11 as a component of pkg:oci/zookeeper?repository_url=registry.rancher.com%2Fsuse-observability%2Fzookeeper",
+          "product_id": "pkg-rpm-suse-libgpgme11-in-pkg-oci-zookeeper-repository-url-registry-rancher-com-2Fsuse-observability-2Fzookeeper"
+        },
+        "product_reference": "pkg-rpm-suse-libgpgme11",
         "relates_to_product_reference": "pkg-oci-zookeeper-repository-url-registry-rancher-com-2Fsuse-observability-2Fzookeeper"
       },
       {
@@ -1388,6 +1453,96 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libtirpc3-in-pkg-oci-zookeeper-repository-url-registry-rancher-com-2Fsuse-observability-2Fzookeeper"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libsystemd0-in-pkg-oci-zookeeper-repository-url-registry-rancher-com-2Fsuse-observability-2Fzookeeper"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libudev1-in-pkg-oci-zookeeper-repository-url-registry-rancher-com-2Fsuse-observability-2Fzookeeper"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5690-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "CVE affects the systemd-oomd daemon. This statement concerns SUSE-SU-2026:5690-1 in pkg:rpm/suse/libsystemd0 as a subcomponent of pkg:oci/zookeeper?repository_url=registry.rancher.com%2Fsuse-observability%2Fzookeeper. It does not assert the status of pkg:rpm/suse/libsystemd0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "CVE affects the systemd-oomd daemon. This statement concerns SUSE-SU-2026:5690-1 in pkg:rpm/suse/libudev1 as a subcomponent of pkg:oci/zookeeper?repository_url=registry.rancher.com%2Fsuse-observability%2Fzookeeper. It does not assert the status of pkg:rpm/suse/libudev1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libsystemd0-in-pkg-oci-zookeeper-repository-url-registry-rancher-com-2Fsuse-observability-2Fzookeeper",
+          "pkg-rpm-suse-libudev1-in-pkg-oci-zookeeper-repository-url-registry-rancher-com-2Fsuse-observability-2Fzookeeper"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libsystemd0-in-pkg-oci-zookeeper-repository-url-registry-rancher-com-2Fsuse-observability-2Fzookeeper"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-libudev1-in-pkg-oci-zookeeper-repository-url-registry-rancher-com-2Fsuse-observability-2Fzookeeper"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libgpgme11-in-pkg-oci-zookeeper-repository-url-registry-rancher-com-2Fsuse-observability-2Fzookeeper"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5840-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "gpgme is only used by zypper for package signature checks at build time. This statement concerns SUSE-SU-2026:5840-1 in pkg:rpm/suse/libgpgme11 as a subcomponent of pkg:oci/zookeeper?repository_url=registry.rancher.com%2Fsuse-observability%2Fzookeeper. It does not assert the status of pkg:rpm/suse/libgpgme11 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libgpgme11-in-pkg-oci-zookeeper-repository-url-registry-rancher-com-2Fsuse-observability-2Fzookeeper"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libgpgme11-in-pkg-oci-zookeeper-repository-url-registry-rancher-com-2Fsuse-observability-2Fzookeeper"
           ]
         }
       ]
