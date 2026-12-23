@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/cdi-operator?repository_url=stgregistry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-operator",
     "tracking": {
-      "current_release_date": "2026-12-22T15:51:09Z",
+      "current_release_date": "2026-12-23T01:27:29Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -48,10 +48,15 @@
           "date": "2026-12-22T15:51:09Z",
           "number": "6",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-23T01:27:29Z",
+          "number": "7",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -674,12 +679,34 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/glibc",
+        "product": {
+          "name": "pkg:rpm/suse/glibc",
+          "product_id": "pkg-rpm-suse-glibc",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/glibc"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/libgpgme11",
         "product": {
           "name": "pkg:rpm/suse/libgpgme11",
           "product_id": "pkg-rpm-suse-libgpgme11",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/libgpgme11"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libzstd1",
+        "product": {
+          "name": "pkg:rpm/suse/libzstd1",
+          "product_id": "pkg-rpm-suse-libzstd1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libzstd1"
           }
         }
       }
@@ -1282,10 +1309,28 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:rpm/suse/glibc as a component of pkg:oci/cdi-operator?repository_url=stgregistry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-operator",
+          "product_id": "pkg-rpm-suse-glibc-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+        },
+        "product_reference": "pkg-rpm-suse-glibc",
+        "relates_to_product_reference": "pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:rpm/suse/libgpgme11 as a component of pkg:oci/cdi-operator?repository_url=stgregistry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-operator",
           "product_id": "pkg-rpm-suse-libgpgme11-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
         },
         "product_reference": "pkg-rpm-suse-libgpgme11",
+        "relates_to_product_reference": "pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libzstd1 as a component of pkg:oci/cdi-operator?repository_url=stgregistry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-operator",
+          "product_id": "pkg-rpm-suse-libzstd1-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+        },
+        "product_reference": "pkg-rpm-suse-libzstd1",
         "relates_to_product_reference": "pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
       },
       {
@@ -4696,6 +4741,42 @@
     {
       "flags": [
         {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libxml2-2-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5679-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libxml2 is only linked by zypper/libsolv/libzypp tooling. This statement concerns SUSE-SU-2026:5679-1 in pkg:rpm/suse/libxml2-2 as a subcomponent of pkg:oci/cdi-operator?repository_url=stgregistry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-operator. It does not assert the status of pkg:rpm/suse/libxml2-2 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libxml2-2-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libxml2-2-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
           "label": "vulnerable_code_not_present",
           "product_ids": [
             "pkg-rpm-suse-libudev1-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
@@ -4788,6 +4869,42 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5728-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libsqlite3 is only linked by gpg2; the Go service binary does not link or load it. This statement concerns SUSE-SU-2026:5728-1 in pkg:rpm/suse/libsqlite3-0 as a subcomponent of pkg:oci/cdi-operator?repository_url=stgregistry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-operator. It does not assert the status of pkg:rpm/suse/libsqlite3-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-libsolv-tools-base-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
           ]
         },
@@ -4860,6 +4977,42 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5830-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Go binary does not use glibc gettext; LANGUAGE env is not attacker controlled in this container. This statement concerns SUSE-SU-2026:5830-1 in pkg:rpm/suse/glibc as a subcomponent of pkg:oci/cdi-operator?repository_url=stgregistry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-operator. It does not assert the status of pkg:rpm/suse/glibc when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-glibc-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-libgpgme11-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
           ]
         }
@@ -4887,6 +5040,114 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libgpgme11-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5946-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "The service is a Go binary using Go crypto/tls; the OpenSSL FIPS provider is never loaded. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl-3-fips-provider as a subcomponent of pkg:oci/cdi-operator?repository_url=stgregistry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-operator. It does not assert the status of pkg:rpm/suse/libopenssl-3-fips-provider when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "The service is a Go binary using Go crypto/tls; libopenssl is not loaded at runtime. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/cdi-operator?repository_url=stgregistry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-operator. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "The service is a Go binary using Go crypto; openssl is only an unused base-image CLI. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/cdi-operator?repository_url=stgregistry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-operator. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator",
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator",
+          "pkg-rpm-suse-openssl-3-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libopenssl3-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5956-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libzstd is only linked by rpm/zypper tooling; not reachable from the Go service entrypoint. This statement concerns SUSE-SU-2026:5956-1 in pkg:rpm/suse/libzstd1 as a subcomponent of pkg:oci/cdi-operator?repository_url=stgregistry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-operator. It does not assert the status of pkg:rpm/suse/libzstd1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libzstd1-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-cdi-operator-repository-url-stgregistry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-operator"
           ]
         }
       ]
