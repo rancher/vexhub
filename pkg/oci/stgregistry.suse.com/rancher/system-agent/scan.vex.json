@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/system-agent?repository_url=stgregistry.suse.com%2Francher%2Fsystem-agent",
     "tracking": {
-      "current_release_date": "2026-12-22T11:36:21Z",
+      "current_release_date": "2026-12-23T01:27:29Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -48,10 +48,15 @@
           "date": "2026-12-22T11:36:21Z",
           "number": "6",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-23T01:27:29Z",
+          "number": "7",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -152,6 +157,17 @@
           "product_id": "pkg-rpm-suse-terminfo-base",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/terminfo-base"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/liblzma5",
+        "product": {
+          "name": "pkg:rpm/suse/liblzma5",
+          "product_id": "pkg-rpm-suse-liblzma5",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/liblzma5"
           }
         }
       },
@@ -303,6 +319,15 @@
         },
         "product_reference": "pkg-rpm-suse-terminfo-base",
         "relates_to_product_reference": "pkg-oci-system-agent-repository-url-stgregistry-suse-com-rancher-system-agent"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/liblzma5 as a component of pkg:oci/system-agent?repository_url=stgregistry.suse.com%2Francher%2Fsystem-agent",
+          "product_id": "pkg-rpm-suse-liblzma5-in-pkg-oci-system-agent-repository-url-stgregistry-suse-com-2Francher-2Fsystem-agent"
+        },
+        "product_reference": "pkg-rpm-suse-liblzma5",
+        "relates_to_product_reference": "pkg-oci-system-agent-repository-url-stgregistry-suse-com-2Francher-2Fsystem-agent"
       },
       {
         "category": "default_component_of",
@@ -1122,6 +1147,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-stgregistry-suse-com-rancher-system-agent"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-liblzma5-in-pkg-oci-system-agent-repository-url-stgregistry-suse-com-2Francher-2Fsystem-agent"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:2051-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No executable in the image links liblzma; xz decompression is never performed at runtime. This statement concerns SUSE-SU-2026:2051-1 in pkg:rpm/suse/liblzma5 as a subcomponent of pkg:oci/system-agent?repository_url=stgregistry.suse.com%2Francher%2Fsystem-agent. It does not assert the status of pkg:rpm/suse/liblzma5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-liblzma5-in-pkg-oci-system-agent-repository-url-stgregistry-suse-com-2Francher-2Fsystem-agent"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-liblzma5-in-pkg-oci-system-agent-repository-url-stgregistry-suse-com-2Francher-2Fsystem-agent"
           ]
         }
       ]
