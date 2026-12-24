@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:golang/github.com/StackVista/stackstate-process-agent",
     "tracking": {
-      "current_release_date": "2026-10-28T05:26:50Z",
+      "current_release_date": "2026-12-24T17:31:07Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -28,10 +28,15 @@
           "date": "2026-10-28T05:26:50Z",
           "number": "2",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-24T17:31:07Z",
+          "number": "3",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "3"
     }
   },
   "product_tree": {
@@ -110,6 +115,17 @@
           "product_id": "pkg-golang-stdlib-v1-24-13",
           "product_identification_helper": {
             "purl": "pkg:golang/stdlib@v1.24.13"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:golang/github.com/grpc-ecosystem/grpc-gateway@v1.16.0",
+        "product": {
+          "name": "pkg:golang/github.com/grpc-ecosystem/grpc-gateway@v1.16.0",
+          "product_id": "pkg-golang-github-com-grpc-ecosystem-grpc-gateway-v1-16-0",
+          "product_identification_helper": {
+            "purl": "pkg:golang/github.com/grpc-ecosystem/grpc-gateway@v1.16.0"
           }
         }
       },
@@ -255,6 +271,15 @@
           "product_id": "pkg-golang-stdlib-v1-24-13-in-pkg-golang-github-com-StackVista-stackstate-process-agent"
         },
         "product_reference": "pkg-golang-stdlib-v1-24-13",
+        "relates_to_product_reference": "pkg-golang-github-com-StackVista-stackstate-process-agent"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:golang/github.com/grpc-ecosystem/grpc-gateway@v1.16.0 as a component of pkg:golang/github.com/StackVista/stackstate-process-agent",
+          "product_id": "pkg-golang-github-com-grpc-ecosystem-grpc-gateway-v1-16-0-in-pkg-golang-github-com-StackVista-stackstate-process-agent"
+        },
+        "product_reference": "pkg-golang-github-com-grpc-ecosystem-grpc-gateway-v1-16-0",
         "relates_to_product_reference": "pkg-golang-github-com-StackVista-stackstate-process-agent"
       },
       {
@@ -792,6 +817,43 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-golang-stdlib-v1-24-5-in-pkg-golang-github-com-StackVista-stackstate-process-agent"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-37236",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-github-com-grpc-ecosystem-grpc-gateway-v1-16-0-in-pkg-golang-github-com-StackVista-stackstate-process-agent"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "GHSA",
+          "text": "GHSA-6gx8-r37x-4vw8"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Only generated pattern/conversion helpers of grpc-gateway v1 runtime are linked; runtime.ServeMux (X-HTTP-Method-Override handling) is absent from the binary symbol table. The agent serves no grpc-gateway HTTP endpoint.. This statement concerns CVE-2026-37236 in pkg:golang/github.com/grpc-ecosystem/grpc-gateway@v1.16.0 as a subcomponent of pkg:golang/github.com/StackVista/stackstate-process-agent. It does not assert the status of pkg:golang/github.com/grpc-ecosystem/grpc-gateway@v1.16.0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-golang-github-com-grpc-ecosystem-grpc-gateway-v1-16-0-in-pkg-golang-github-com-StackVista-stackstate-process-agent"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-golang-github-com-grpc-ecosystem-grpc-gateway-v1-16-0-in-pkg-golang-github-com-StackVista-stackstate-process-agent"
           ]
         }
       ]

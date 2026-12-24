@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/longhorn-engine?repository_url=index.docker.io%2Flonghornio%2Flonghorn-engine",
     "tracking": {
-      "current_release_date": "2026-12-21T22:13:14Z",
+      "current_release_date": "2026-12-24T17:08:00Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -113,10 +113,15 @@
           "date": "2026-12-21T22:13:14Z",
           "number": "19",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-24T17:08:00Z",
+          "number": "20",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "19"
+      "version": "20"
     }
   },
   "product_tree": {
@@ -1086,6 +1091,17 @@
           "product_id": "pkg-rpm-suse-libzstd1",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/libzstd1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libsubid5",
+        "product": {
+          "name": "pkg:rpm/suse/libsubid5",
+          "product_id": "pkg-rpm-suse-libsubid5",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libsubid5"
           }
         }
       }
@@ -2061,6 +2077,33 @@
           "product_id": "pkg-rpm-suse-libssh4-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
         },
         "product_reference": "pkg-rpm-suse-libssh4",
+        "relates_to_product_reference": "pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libsubid5 as a component of pkg:oci/longhorn-engine?repository_url=index.docker.io%2Flonghornio%2Flonghorn-engine",
+          "product_id": "pkg-rpm-suse-libsubid5-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
+        },
+        "product_reference": "pkg-rpm-suse-libsubid5",
+        "relates_to_product_reference": "pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/login_defs as a component of pkg:oci/longhorn-engine?repository_url=index.docker.io%2Flonghornio%2Flonghorn-engine",
+          "product_id": "pkg-rpm-suse-login-defs-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
+        },
+        "product_reference": "pkg-rpm-suse-login-defs",
+        "relates_to_product_reference": "pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/shadow as a component of pkg:oci/longhorn-engine?repository_url=index.docker.io%2Flonghornio%2Flonghorn-engine",
+          "product_id": "pkg-rpm-suse-shadow-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
+        },
+        "product_reference": "pkg-rpm-suse-shadow",
         "relates_to_product_reference": "pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
       }
     ]
@@ -8722,6 +8765,132 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libssh4-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsubid5-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-login-defs-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-shadow-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:6153-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No AccountsService in image; usermod is never executed at runtime so the prefix race is unreachable. This statement concerns SUSE-SU-2026:6153-1 in pkg:rpm/suse/libsubid5 as a subcomponent of pkg:oci/longhorn-engine?repository_url=index.docker.io%2Flonghornio%2Flonghorn-engine. It does not assert the status of pkg:rpm/suse/libsubid5 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No AccountsService in image; usermod is never executed at runtime so the prefix race is unreachable. This statement concerns SUSE-SU-2026:6153-1 in pkg:rpm/suse/login_defs as a subcomponent of pkg:oci/longhorn-engine?repository_url=index.docker.io%2Flonghornio%2Flonghorn-engine. It does not assert the status of pkg:rpm/suse/login_defs when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "No AccountsService in image; usermod is never executed at runtime so the prefix race is unreachable. This statement concerns SUSE-SU-2026:6153-1 in pkg:rpm/suse/shadow as a subcomponent of pkg:oci/longhorn-engine?repository_url=index.docker.io%2Flonghornio%2Flonghorn-engine. It does not assert the status of pkg:rpm/suse/shadow when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libsubid5-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine",
+          "pkg-rpm-suse-login-defs-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine",
+          "pkg-rpm-suse-shadow-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsubid5-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-login-defs-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-shadow-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libpython3-6m1-0-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-python3-base-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:6217-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Python 3.6 is an incidental dependency; the entrypoint runs Go and C binaries and never invokes it. This statement concerns SUSE-SU-2026:6217-1 in pkg:rpm/suse/libpython3_6m1_0 as a subcomponent of pkg:oci/longhorn-engine?repository_url=index.docker.io%2Flonghornio%2Flonghorn-engine. It does not assert the status of pkg:rpm/suse/libpython3_6m1_0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Python 3.6 is an incidental dependency; the entrypoint runs Go and C binaries and never invokes it. This statement concerns SUSE-SU-2026:6217-1 in pkg:rpm/suse/python3-base as a subcomponent of pkg:oci/longhorn-engine?repository_url=index.docker.io%2Flonghornio%2Flonghorn-engine. It does not assert the status of pkg:rpm/suse/python3-base when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libpython3-6m1-0-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine",
+          "pkg-rpm-suse-python3-base-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libpython3-6m1-0-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-python3-base-in-pkg-oci-longhorn-engine-repository-url-index-docker-io-2Flonghornio-2Flonghorn-engine"
           ]
         }
       ]
