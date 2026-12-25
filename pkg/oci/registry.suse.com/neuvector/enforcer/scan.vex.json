@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/enforcer?repository_url=registry.suse.com%2Fneuvector%2Fenforcer",
     "tracking": {
-      "current_release_date": "2026-12-24T17:08:00Z",
+      "current_release_date": "2026-12-25T14:28:59Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -98,10 +98,15 @@
           "date": "2026-12-24T17:08:00Z",
           "number": "16",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-25T14:28:59Z",
+          "number": "17",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "16"
+      "version": "17"
     }
   },
   "product_tree": {
@@ -600,6 +605,39 @@
             "purl": "pkg:rpm/suse/update-alternatives"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libsubid5",
+        "product": {
+          "name": "pkg:rpm/suse/libsubid5",
+          "product_id": "pkg-rpm-suse-libsubid5",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libsubid5"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/login_defs",
+        "product": {
+          "name": "pkg:rpm/suse/login_defs",
+          "product_id": "pkg-rpm-suse-login-defs",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/login_defs"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/shadow",
+        "product": {
+          "name": "pkg:rpm/suse/shadow",
+          "product_id": "pkg-rpm-suse-shadow",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/shadow"
+          }
+        }
       }
     ],
     "relationships": [
@@ -1033,6 +1071,33 @@
           "product_id": "pkg-rpm-suse-libssh4-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
         },
         "product_reference": "pkg-rpm-suse-libssh4",
+        "relates_to_product_reference": "pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libsubid5 as a component of pkg:oci/enforcer?repository_url=registry.suse.com%2Fneuvector%2Fenforcer",
+          "product_id": "pkg-rpm-suse-libsubid5-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+        },
+        "product_reference": "pkg-rpm-suse-libsubid5",
+        "relates_to_product_reference": "pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/login_defs as a component of pkg:oci/enforcer?repository_url=registry.suse.com%2Fneuvector%2Fenforcer",
+          "product_id": "pkg-rpm-suse-login-defs-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+        },
+        "product_reference": "pkg-rpm-suse-login-defs",
+        "relates_to_product_reference": "pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/shadow as a component of pkg:oci/enforcer?repository_url=registry.suse.com%2Fneuvector%2Fenforcer",
+          "product_id": "pkg-rpm-suse-shadow-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+        },
+        "product_reference": "pkg-rpm-suse-shadow",
         "relates_to_product_reference": "pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
       }
     ]
@@ -2771,6 +2836,84 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-libsubid5-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-login-defs-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-shadow-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:6153-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "CVE-2026-150246 needs the AccountsService daemon and a local user; neither is present in this image. This statement concerns SUSE-SU-2026:6153-1 in pkg:rpm/suse/libsubid5 as a subcomponent of pkg:oci/enforcer?repository_url=registry.suse.com%2Fneuvector%2Fenforcer. It does not assert the status of pkg:rpm/suse/libsubid5 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "CVE-2026-150246 needs the AccountsService daemon and a local user; neither is present in this image. This statement concerns SUSE-SU-2026:6153-1 in pkg:rpm/suse/login_defs as a subcomponent of pkg:oci/enforcer?repository_url=registry.suse.com%2Fneuvector%2Fenforcer. It does not assert the status of pkg:rpm/suse/login_defs when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "CVE-2026-150246 needs the AccountsService daemon and a local user; neither is present in this image. This statement concerns SUSE-SU-2026:6153-1 in pkg:rpm/suse/shadow as a subcomponent of pkg:oci/enforcer?repository_url=registry.suse.com%2Fneuvector%2Fenforcer. It does not assert the status of pkg:rpm/suse/shadow when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libsubid5-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer",
+          "pkg-rpm-suse-login-defs-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer",
+          "pkg-rpm-suse-shadow-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsubid5-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-login-defs-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-shadow-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-glibc-devel-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
           ]
         }
@@ -2784,15 +2927,27 @@
       "notes": [
         {
           "category": "description",
+          "text": "Affected inputs are fixed by the image entrypoint and cannot be influenced by an external adversary. This statement concerns SUSE-SU-2026:6190-1 in pkg:rpm/suse/glibc as a subcomponent of pkg:oci/enforcer?repository_url=registry.suse.com%2Fneuvector%2Fenforcer. It does not assert the status of pkg:rpm/suse/glibc when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "glibc-devel ships only headers and linker scripts; no executable code is loaded or run at runtime. This statement concerns SUSE-SU-2026:6190-1 in pkg:rpm/suse/glibc-devel as a subcomponent of pkg:oci/enforcer?repository_url=registry.suse.com%2Fneuvector%2Fenforcer. It does not assert the status of pkg:rpm/suse/glibc-devel when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
+          "pkg-rpm-suse-glibc-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer",
           "pkg-rpm-suse-glibc-devel-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
         ]
       },
       "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_cannot_be_controlled_by_adversary",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-enforcer-repository-url-registry-suse-com-2Fneuvector-2Fenforcer"
+          ]
+        },
         {
           "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",
