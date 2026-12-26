@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/system-agent?repository_url=registry.suse.com%2Francher%2Fsystem-agent",
     "tracking": {
-      "current_release_date": "2026-12-25T14:28:59Z",
+      "current_release_date": "2026-12-26T16:10:51Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -58,10 +58,15 @@
           "date": "2026-12-25T14:28:59Z",
           "number": "8",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-26T16:10:51Z",
+          "number": "9",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "8"
+      "version": "9"
     }
   },
   "product_tree": {
@@ -96,6 +101,17 @@
           "product_id": "pkg-rpm-suse-libopenssl3",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/libopenssl3"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/openssl-3",
+        "product": {
+          "name": "pkg:rpm/suse/openssl-3",
+          "product_id": "pkg-rpm-suse-openssl-3",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/openssl-3"
           }
         }
       },
@@ -189,6 +205,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/openssl",
+        "product": {
+          "name": "pkg:rpm/suse/openssl",
+          "product_id": "pkg-rpm-suse-openssl",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/openssl"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/libbz2-1",
         "product": {
           "name": "pkg:rpm/suse/libbz2-1",
@@ -260,6 +287,15 @@
           "product_id": "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
         },
         "product_reference": "pkg-rpm-suse-libopenssl3",
+        "relates_to_product_reference": "pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/openssl-3 as a component of pkg:oci/system-agent?repository_url=registry.suse.com%2Francher%2Fsystem-agent",
+          "product_id": "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+        },
+        "product_reference": "pkg-rpm-suse-openssl-3",
         "relates_to_product_reference": "pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
       },
       {
@@ -355,6 +391,15 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:rpm/suse/openssl as a component of pkg:oci/system-agent?repository_url=registry.suse.com%2Francher%2Fsystem-agent",
+          "product_id": "pkg-rpm-suse-openssl-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+        },
+        "product_reference": "pkg-rpm-suse-openssl",
+        "relates_to_product_reference": "pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:rpm/suse/libbz2-1 as a component of pkg:oci/system-agent?repository_url=registry.suse.com%2Francher%2Fsystem-agent",
           "product_id": "pkg-rpm-suse-libbz2-1-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
         },
@@ -413,6 +458,12 @@
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          ]
         }
       ],
       "ids": [
@@ -429,12 +480,17 @@
         {
           "category": "description",
           "text": "Statically linked Go entrypoint; OpenSSL shared libraries are never loaded at runtime. This statement concerns SUSE-RU-2026:5149-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/system-agent?repository_url=registry.suse.com%2Francher%2Fsystem-agent. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Go application uses crypto/tls; affected QUIC. This statement concerns SUSE-RU-2026:5149-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/system-agent?repository_url=registry.suse.com%2Francher%2Fsystem-agent. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent",
-          "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent",
+          "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
         ]
       },
       "threats": [
@@ -450,6 +506,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
           ]
         }
       ]
@@ -1439,6 +1502,12 @@
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          ]
         }
       ],
       "ids": [
@@ -1455,12 +1524,17 @@
         {
           "category": "description",
           "text": "Statically linked Go entrypoint; OpenSSL shared libraries are never loaded at runtime. This statement concerns SUSE-SU-2026:2648-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/system-agent?repository_url=registry.suse.com%2Francher%2Fsystem-agent. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Go application uses crypto/tls; affected QUIC. This statement concerns SUSE-SU-2026:2648-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/system-agent?repository_url=registry.suse.com%2Francher%2Fsystem-agent. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent",
-          "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent",
+          "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
         ]
       },
       "threats": [
@@ -1476,6 +1550,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
           ]
         }
       ]
@@ -1583,6 +1664,18 @@
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          ]
         }
       ],
       "ids": [
@@ -1599,12 +1692,22 @@
         {
           "category": "description",
           "text": "Statically linked Go entrypoint; OpenSSL shared libraries are never loaded at runtime. This statement concerns SUSE-SU-2026:3835-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/system-agent?repository_url=registry.suse.com%2Francher%2Fsystem-agent. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Go application uses crypto/tls; affected QUIC. This statement concerns SUSE-SU-2026:3835-1 in pkg:rpm/suse/openssl as a subcomponent of pkg:oci/system-agent?repository_url=registry.suse.com%2Francher%2Fsystem-agent. It does not assert the status of pkg:rpm/suse/openssl when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Go application uses crypto/tls; affected QUIC. This statement concerns SUSE-SU-2026:3835-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/system-agent?repository_url=registry.suse.com%2Francher%2Fsystem-agent. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent",
-          "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent",
+          "pkg-rpm-suse-openssl-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent",
+          "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
         ]
       },
       "threats": [
@@ -1620,6 +1723,20 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
           ]
         }
       ]
@@ -1691,6 +1808,12 @@
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          ]
         }
       ],
       "ids": [
@@ -1707,12 +1830,17 @@
         {
           "category": "description",
           "text": "Statically linked Go entrypoint; OpenSSL shared libraries are never loaded at runtime. This statement concerns SUSE-SU-2026:4039-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/system-agent?repository_url=registry.suse.com%2Francher%2Fsystem-agent. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Go application uses crypto/tls; affected QUIC. This statement concerns SUSE-SU-2026:4039-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/system-agent?repository_url=registry.suse.com%2Francher%2Fsystem-agent. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent",
-          "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent",
+          "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
         ]
       },
       "threats": [
@@ -1728,6 +1856,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
           ]
         }
       ]
@@ -1907,6 +2042,12 @@
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          ]
         }
       ],
       "ids": [
@@ -1923,12 +2064,17 @@
         {
           "category": "description",
           "text": "Statically linked Go entrypoint; OpenSSL shared libraries are never loaded at runtime. This statement concerns SUSE-SU-2026:4414-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/system-agent?repository_url=registry.suse.com%2Francher%2Fsystem-agent. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Go application uses crypto/tls; affected QUIC. This statement concerns SUSE-SU-2026:4414-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/system-agent?repository_url=registry.suse.com%2Francher%2Fsystem-agent. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent",
-          "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent",
+          "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
         ]
       },
       "threats": [
@@ -1944,6 +2090,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
           ]
         }
       ]
@@ -2177,6 +2330,12 @@
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
           ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          ]
         }
       ],
       "ids": [
@@ -2193,12 +2352,17 @@
         {
           "category": "description",
           "text": "Statically linked Go entrypoint; OpenSSL shared libraries are never loaded at runtime. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/libopenssl3 as a subcomponent of pkg:oci/system-agent?repository_url=registry.suse.com%2Francher%2Fsystem-agent. It does not assert the status of pkg:rpm/suse/libopenssl3 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Go application uses crypto/tls; affected QUIC. This statement concerns SUSE-SU-2026:5946-1 in pkg:rpm/suse/openssl-3 as a subcomponent of pkg:oci/system-agent?repository_url=registry.suse.com%2Francher%2Fsystem-agent. It does not assert the status of pkg:rpm/suse/openssl-3 when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
           "pkg-rpm-suse-libopenssl-3-fips-provider-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent",
-          "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent",
+          "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
         ]
       },
       "threats": [
@@ -2214,6 +2378,13 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libopenssl3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-openssl-3-in-pkg-oci-system-agent-repository-url-registry-suse-com-2Francher-2Fsystem-agent"
           ]
         }
       ]

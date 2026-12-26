@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/nginx-ingress-controller?repository_url=registry.suse.com%2Francher%2Fnginx-ingress-controller",
     "tracking": {
-      "current_release_date": "2026-12-20T01:47:58Z",
+      "current_release_date": "2026-12-26T16:10:51Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -63,10 +63,15 @@
           "date": "2026-12-20T01:47:58Z",
           "number": "9",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-26T16:10:51Z",
+          "number": "10",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "9"
+      "version": "10"
     }
   },
   "product_tree": {
@@ -1478,6 +1483,15 @@
           "product_id": "pkg-rpm-suse-libexpat1-in-pkg-oci-nginx-ingress-controller-repository-url-registry-suse-com-2Francher-2Fnginx-ingress-controller"
         },
         "product_reference": "pkg-rpm-suse-libexpat1",
+        "relates_to_product_reference": "pkg-oci-nginx-ingress-controller-repository-url-registry-suse-com-2Francher-2Fnginx-ingress-controller"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/glibc as a component of pkg:oci/nginx-ingress-controller?repository_url=registry.suse.com%2Francher%2Fnginx-ingress-controller",
+          "product_id": "pkg-rpm-suse-glibc-in-pkg-oci-nginx-ingress-controller-repository-url-registry-suse-com-2Francher-2Fnginx-ingress-controller"
+        },
+        "product_reference": "pkg-rpm-suse-glibc",
         "relates_to_product_reference": "pkg-oci-nginx-ingress-controller-repository-url-registry-suse-com-2Francher-2Fnginx-ingress-controller"
       },
       {
@@ -4674,6 +4688,12 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-nginx-ingress-controller-repository-url-registry-suse-com-2Francher-2Fnginx-ingress-controller"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-glibc-devel-in-pkg-oci-nginx-ingress-controller-repository-url-registry-suse-com-2Francher-2Fnginx-ingress-controller"
           ]
         },
@@ -4693,6 +4713,10 @@
       "notes": [
         {
           "category": "description",
+          "text": "Affected wordexp. This statement concerns SUSE-SU-2026:23934-1 in pkg:rpm/suse/glibc as a subcomponent of pkg:oci/nginx-ingress-controller?repository_url=registry.suse.com%2Francher%2Fnginx-ingress-controller. It does not assert the status of pkg:rpm/suse/glibc when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Development/header subpackage; ships no runtime executable code used by the container entrypoint. This statement concerns SUSE-SU-2026:23934-1 in pkg:rpm/suse/glibc-devel as a subcomponent of pkg:oci/nginx-ingress-controller?repository_url=registry.suse.com%2Francher%2Fnginx-ingress-controller. It does not assert the status of pkg:rpm/suse/glibc-devel when used independently or in other products."
         },
         {
@@ -4702,11 +4726,19 @@
       ],
       "product_status": {
         "known_not_affected": [
+          "pkg-rpm-suse-glibc-in-pkg-oci-nginx-ingress-controller-repository-url-registry-suse-com-2Francher-2Fnginx-ingress-controller",
           "pkg-rpm-suse-glibc-devel-in-pkg-oci-nginx-ingress-controller-repository-url-registry-suse-com-2Francher-2Fnginx-ingress-controller",
           "pkg-rpm-suse-glibc-locale-base-in-pkg-oci-nginx-ingress-controller-repository-url-registry-suse-com-2Francher-2Fnginx-ingress-controller"
         ]
       },
       "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-glibc-in-pkg-oci-nginx-ingress-controller-repository-url-registry-suse-com-2Francher-2Fnginx-ingress-controller"
+          ]
+        },
         {
           "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",
