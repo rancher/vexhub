@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/longhorn-ui?repository_url=registry.suse.com%2Flonghornio%2Flonghorn-ui",
     "tracking": {
-      "current_release_date": "2026-12-25T14:28:59Z",
+      "current_release_date": "2026-12-26T16:10:51Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -108,10 +108,15 @@
           "date": "2026-12-25T14:28:59Z",
           "number": "18",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-26T16:10:51Z",
+          "number": "19",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "18"
+      "version": "19"
     }
   },
   "product_tree": {
@@ -1471,6 +1476,24 @@
           "product_id": "pkg-rpm-suse-shadow-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
         },
         "product_reference": "pkg-rpm-suse-shadow",
+        "relates_to_product_reference": "pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/perl as a component of pkg:oci/longhorn-ui?repository_url=registry.suse.com%2Flonghornio%2Flonghorn-ui",
+          "product_id": "pkg-rpm-suse-perl-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+        },
+        "product_reference": "pkg-rpm-suse-perl",
+        "relates_to_product_reference": "pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/perl-base as a component of pkg:oci/longhorn-ui?repository_url=registry.suse.com%2Flonghornio%2Flonghorn-ui",
+          "product_id": "pkg-rpm-suse-perl-base-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+        },
+        "product_reference": "pkg-rpm-suse-perl-base",
         "relates_to_product_reference": "pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
       }
     ]
@@ -5612,6 +5635,96 @@
           "details": "vulnerable_code_cannot_be_controlled_by_adversary",
           "product_ids": [
             "pkg-rpm-suse-glibc-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-perl-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-perl-base-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:6227-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Perl is an incidental RPM dependency; the image entrypoint never executes any perl script. This statement concerns SUSE-SU-2026:6227-1 in pkg:rpm/suse/perl as a subcomponent of pkg:oci/longhorn-ui?repository_url=registry.suse.com%2Flonghornio%2Flonghorn-ui. It does not assert the status of pkg:rpm/suse/perl when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Perl is an incidental RPM dependency; the image entrypoint never executes any perl script. This statement concerns SUSE-SU-2026:6227-1 in pkg:rpm/suse/perl-base as a subcomponent of pkg:oci/longhorn-ui?repository_url=registry.suse.com%2Flonghornio%2Flonghorn-ui. It does not assert the status of pkg:rpm/suse/perl-base when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-perl-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui",
+          "pkg-rpm-suse-perl-base-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-perl-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-perl-base-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:6254-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "KDC/kadmind/kpropd server binaries are not shipped; only krb5 client libraries are present. This statement concerns SUSE-SU-2026:6254-1 in pkg:rpm/suse/krb5 as a subcomponent of pkg:oci/longhorn-ui?repository_url=registry.suse.com%2Flonghornio%2Flonghorn-ui. It does not assert the status of pkg:rpm/suse/krb5 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-krb5-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-krb5-in-pkg-oci-longhorn-ui-repository-url-registry-suse-com-2Flonghornio-2Flonghorn-ui"
           ]
         }
       ]

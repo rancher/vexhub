@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/mirrored-bci-init?repository_url=registry.suse.com%2Francher%2Fmirrored-bci-init",
     "tracking": {
-      "current_release_date": "2026-12-21T00:48:37Z",
+      "current_release_date": "2026-12-26T16:10:51Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -23,10 +23,15 @@
           "date": "2026-12-21T00:48:37Z",
           "number": "1",
           "summary": "CSAF-VEX report made by SUSE Rancher for pkg:oci/mirrored-bci-init?repository_url=registry.suse.com%2Francher%2Fmirrored-bci-init"
+        },
+        {
+          "date": "2026-12-26T16:10:51Z",
+          "number": "2",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "1"
+      "version": "2"
     }
   },
   "product_tree": {
@@ -39,6 +44,17 @@
           "product_id": "pkg-oci-mirrored-bci-init-repository-url-registry-suse-com-2Francher-2Fmirrored-bci-init",
           "product_identification_helper": {
             "purl": "pkg:oci/mirrored-bci-init?repository_url=registry.suse.com%2Francher%2Fmirrored-bci-init"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libexpat1",
+        "product": {
+          "name": "pkg:rpm/suse/libexpat1",
+          "product_id": "pkg-rpm-suse-libexpat1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libexpat1"
           }
         }
       },
@@ -80,6 +96,15 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:rpm/suse/libexpat1 as a component of pkg:oci/mirrored-bci-init?repository_url=registry.suse.com%2Francher%2Fmirrored-bci-init",
+          "product_id": "pkg-rpm-suse-libexpat1-in-pkg-oci-mirrored-bci-init-repository-url-registry-suse-com-2Francher-2Fmirrored-bci-init"
+        },
+        "product_reference": "pkg-rpm-suse-libexpat1",
+        "relates_to_product_reference": "pkg-oci-mirrored-bci-init-repository-url-registry-suse-com-2Francher-2Fmirrored-bci-init"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:rpm/suse/login_defs as a component of pkg:oci/mirrored-bci-init?repository_url=registry.suse.com%2Francher%2Fmirrored-bci-init",
           "product_id": "pkg-rpm-suse-login-defs-in-pkg-oci-mirrored-bci-init-repository-url-registry-suse-com-2Francher-2Fmirrored-bci-init"
         },
@@ -107,6 +132,42 @@
     ]
   },
   "vulnerabilities": [
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libexpat1-in-pkg-oci-mirrored-bci-init-repository-url-registry-suse-com-2Francher-2Fmirrored-bci-init"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25727-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No untrusted XML is parsed at runtime; expat is an incidental transitive dependency. This statement concerns SUSE-SU-2026:25727-1 in pkg:rpm/suse/libexpat1 as a subcomponent of pkg:oci/mirrored-bci-init?repository_url=registry.suse.com%2Francher%2Fmirrored-bci-init. It does not assert the status of pkg:rpm/suse/libexpat1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libexpat1-in-pkg-oci-mirrored-bci-init-repository-url-registry-suse-com-2Francher-2Fmirrored-bci-init"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libexpat1-in-pkg-oci-mirrored-bci-init-repository-url-registry-suse-com-2Francher-2Fmirrored-bci-init"
+          ]
+        }
+      ]
+    },
     {
       "flags": [
         {
@@ -175,6 +236,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-shadow-pw-mgmt-in-pkg-oci-mirrored-bci-init-repository-url-registry-suse-com-2Francher-2Fmirrored-bci-init"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libexpat1-in-pkg-oci-mirrored-bci-init-repository-url-registry-suse-com-2Francher-2Fmirrored-bci-init"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25824-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No untrusted XML is parsed at runtime; expat is an incidental transitive dependency. This statement concerns SUSE-SU-2026:25824-1 in pkg:rpm/suse/libexpat1 as a subcomponent of pkg:oci/mirrored-bci-init?repository_url=registry.suse.com%2Francher%2Fmirrored-bci-init. It does not assert the status of pkg:rpm/suse/libexpat1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libexpat1-in-pkg-oci-mirrored-bci-init-repository-url-registry-suse-com-2Francher-2Fmirrored-bci-init"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libexpat1-in-pkg-oci-mirrored-bci-init-repository-url-registry-suse-com-2Francher-2Fmirrored-bci-init"
           ]
         }
       ]

@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/supportability-review-internal?repository_url=registry.rancher.com%2Francher%2Fsupportability-review-internal",
     "tracking": {
-      "current_release_date": "2026-12-22T15:51:09Z",
+      "current_release_date": "2026-12-26T16:10:51Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -48,10 +48,15 @@
           "date": "2026-12-22T15:51:09Z",
           "number": "6",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-26T16:10:51Z",
+          "number": "7",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "6"
+      "version": "7"
     }
   },
   "product_tree": {
@@ -234,12 +239,34 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/libsqlite3-0",
+        "product": {
+          "name": "pkg:rpm/suse/libsqlite3-0",
+          "product_id": "pkg-rpm-suse-libsqlite3-0",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libsqlite3-0"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/krb5",
         "product": {
           "name": "pkg:rpm/suse/krb5",
           "product_id": "pkg-rpm-suse-krb5",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/krb5"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libexpat1",
+        "product": {
+          "name": "pkg:rpm/suse/libexpat1",
+          "product_id": "pkg-rpm-suse-libexpat1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libexpat1"
           }
         }
       },
@@ -517,10 +544,28 @@
       {
         "category": "default_component_of",
         "full_product_name": {
+          "name": "pkg:rpm/suse/libsqlite3-0 as a component of pkg:oci/supportability-review-internal?repository_url=registry.rancher.com%2Francher%2Fsupportability-review-internal",
+          "product_id": "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-supportability-review-internal-repository-url-registry-rancher-com-2Francher-2Fsupportability-review-internal"
+        },
+        "product_reference": "pkg-rpm-suse-libsqlite3-0",
+        "relates_to_product_reference": "pkg-oci-supportability-review-internal-repository-url-registry-rancher-com-2Francher-2Fsupportability-review-internal"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
           "name": "pkg:rpm/suse/krb5 as a component of pkg:oci/supportability-review-internal?repository_url=registry.rancher.com%2Francher%2Fsupportability-review-internal",
           "product_id": "pkg-rpm-suse-krb5-in-pkg-oci-supportability-review-internal-repository-url-registry-rancher-com-2Francher-2Fsupportability-review-internal"
         },
         "product_reference": "pkg-rpm-suse-krb5",
+        "relates_to_product_reference": "pkg-oci-supportability-review-internal-repository-url-registry-rancher-com-2Francher-2Fsupportability-review-internal"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libexpat1 as a component of pkg:oci/supportability-review-internal?repository_url=registry.rancher.com%2Francher%2Fsupportability-review-internal",
+          "product_id": "pkg-rpm-suse-libexpat1-in-pkg-oci-supportability-review-internal-repository-url-registry-rancher-com-2Francher-2Fsupportability-review-internal"
+        },
+        "product_reference": "pkg-rpm-suse-libexpat1",
         "relates_to_product_reference": "pkg-oci-supportability-review-internal-repository-url-registry-rancher-com-2Francher-2Fsupportability-review-internal"
       },
       {
@@ -1080,6 +1125,42 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-supportability-review-internal-repository-url-registry-rancher-com-2Francher-2Fsupportability-review-internal"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25275-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "FTS3/FTS5 extensions and attacker-supplied SQL are never used by the container workload. This statement concerns SUSE-SU-2026:25275-1 in pkg:rpm/suse/libsqlite3-0 as a subcomponent of pkg:oci/supportability-review-internal?repository_url=registry.rancher.com%2Francher%2Fsupportability-review-internal. It does not assert the status of pkg:rpm/suse/libsqlite3-0 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-supportability-review-internal-repository-url-registry-rancher-com-2Francher-2Fsupportability-review-internal"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsqlite3-0-in-pkg-oci-supportability-review-internal-repository-url-registry-rancher-com-2Francher-2Fsupportability-review-internal"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-krb5-in-pkg-oci-supportability-review-internal-repository-url-registry-rancher-com-2Francher-2Fsupportability-review-internal"
           ]
         }
@@ -1107,6 +1188,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-krb5-in-pkg-oci-supportability-review-internal-repository-url-registry-rancher-com-2Francher-2Fsupportability-review-internal"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libexpat1-in-pkg-oci-supportability-review-internal-repository-url-registry-rancher-com-2Francher-2Fsupportability-review-internal"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25727-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No untrusted XML is parsed at runtime; expat is an incidental transitive dependency. This statement concerns SUSE-SU-2026:25727-1 in pkg:rpm/suse/libexpat1 as a subcomponent of pkg:oci/supportability-review-internal?repository_url=registry.rancher.com%2Francher%2Fsupportability-review-internal. It does not assert the status of pkg:rpm/suse/libexpat1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libexpat1-in-pkg-oci-supportability-review-internal-repository-url-registry-rancher-com-2Francher-2Fsupportability-review-internal"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libexpat1-in-pkg-oci-supportability-review-internal-repository-url-registry-rancher-com-2Francher-2Fsupportability-review-internal"
           ]
         }
       ]
@@ -1269,6 +1386,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-shadow-pw-mgmt-in-pkg-oci-supportability-review-internal-repository-url-registry-rancher-com-2Francher-2Fsupportability-review-internal"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libexpat1-in-pkg-oci-supportability-review-internal-repository-url-registry-rancher-com-2Francher-2Fsupportability-review-internal"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25824-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "No untrusted XML is parsed at runtime; expat is an incidental transitive dependency. This statement concerns SUSE-SU-2026:25824-1 in pkg:rpm/suse/libexpat1 as a subcomponent of pkg:oci/supportability-review-internal?repository_url=registry.rancher.com%2Francher%2Fsupportability-review-internal. It does not assert the status of pkg:rpm/suse/libexpat1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libexpat1-in-pkg-oci-supportability-review-internal-repository-url-registry-rancher-com-2Francher-2Fsupportability-review-internal"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libexpat1-in-pkg-oci-supportability-review-internal-repository-url-registry-rancher-com-2Francher-2Fsupportability-review-internal"
           ]
         }
       ]
