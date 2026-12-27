@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/suse-stackpacks?repository_url=registry.suse.com%2Fsuse-observability%2Fsuse-stackpacks",
     "tracking": {
-      "current_release_date": "2026-12-16T20:16:02Z",
+      "current_release_date": "2026-12-27T01:51:27Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -43,10 +43,15 @@
           "date": "2026-12-16T20:16:02Z",
           "number": "5",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-27T01:51:27Z",
+          "number": "6",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "5"
+      "version": "6"
     }
   },
   "product_tree": {
@@ -193,6 +198,15 @@
           "product_id": "pkg-rpm-suse-glibc-in-pkg-oci-suse-stackpacks-repository-url-registry-suse-com-2Fsuse-observability-2Fsuse-stackpacks"
         },
         "product_reference": "pkg-rpm-suse-glibc",
+        "relates_to_product_reference": "pkg-oci-suse-stackpacks-repository-url-registry-suse-com-2Fsuse-observability-2Fsuse-stackpacks"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/perl-base as a component of pkg:oci/suse-stackpacks?repository_url=registry.suse.com%2Fsuse-observability%2Fsuse-stackpacks",
+          "product_id": "pkg-rpm-suse-perl-base-in-pkg-oci-suse-stackpacks-repository-url-registry-suse-com-2Fsuse-observability-2Fsuse-stackpacks"
+        },
+        "product_reference": "pkg-rpm-suse-perl-base",
         "relates_to_product_reference": "pkg-oci-suse-stackpacks-repository-url-registry-suse-com-2Fsuse-observability-2Fsuse-stackpacks"
       }
     ]
@@ -392,6 +406,42 @@
           "details": "vulnerable_code_cannot_be_controlled_by_adversary",
           "product_ids": [
             "pkg-rpm-suse-glibc-in-pkg-oci-suse-stackpacks-repository-url-registry-suse-com-2Fsuse-observability-2Fsuse-stackpacks"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-perl-base-in-pkg-oci-suse-stackpacks-repository-url-registry-suse-com-2Fsuse-observability-2Fsuse-stackpacks"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:6227-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Flaws are in the perl regex engine; the perl interpreter is not invoked by this image entrypoint. This statement concerns SUSE-SU-2026:6227-1 in pkg:rpm/suse/perl-base as a subcomponent of pkg:oci/suse-stackpacks?repository_url=registry.suse.com%2Fsuse-observability%2Fsuse-stackpacks. It does not assert the status of pkg:rpm/suse/perl-base when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-perl-base-in-pkg-oci-suse-stackpacks-repository-url-registry-suse-com-2Fsuse-observability-2Fsuse-stackpacks"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-perl-base-in-pkg-oci-suse-stackpacks-repository-url-registry-suse-com-2Fsuse-observability-2Fsuse-stackpacks"
           ]
         }
       ]
