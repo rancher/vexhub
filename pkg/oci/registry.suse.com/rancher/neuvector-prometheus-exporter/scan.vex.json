@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/neuvector-prometheus-exporter?repository_url=registry.suse.com%2Francher%2Fneuvector-prometheus-exporter",
     "tracking": {
-      "current_release_date": "2026-12-21T00:48:37Z",
+      "current_release_date": "2026-12-27T01:51:27Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -63,10 +63,15 @@
           "date": "2026-12-21T00:48:37Z",
           "number": "9",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-27T01:51:27Z",
+          "number": "10",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "9"
+      "version": "10"
     }
   },
   "product_tree": {
@@ -255,6 +260,39 @@
           "product_id": "pkg-rpm-suse-zypper",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/zypper"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libp11-kit0",
+        "product": {
+          "name": "pkg:rpm/suse/libp11-kit0",
+          "product_id": "pkg-rpm-suse-libp11-kit0",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libp11-kit0"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/p11-kit",
+        "product": {
+          "name": "pkg:rpm/suse/p11-kit",
+          "product_id": "pkg-rpm-suse-p11-kit",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/p11-kit"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/p11-kit-tools",
+        "product": {
+          "name": "pkg:rpm/suse/p11-kit-tools",
+          "product_id": "pkg-rpm-suse-p11-kit-tools",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/p11-kit-tools"
           }
         }
       },
@@ -493,6 +531,33 @@
         },
         "product_reference": "pkg-rpm-suse-zypper",
         "relates_to_product_reference": "pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-rancher-neuvector-prometheus-exporter"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libp11-kit0 as a component of pkg:oci/neuvector-prometheus-exporter?repository_url=registry.suse.com%2Francher%2Fneuvector-prometheus-exporter",
+          "product_id": "pkg-rpm-suse-libp11-kit0-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+        },
+        "product_reference": "pkg-rpm-suse-libp11-kit0",
+        "relates_to_product_reference": "pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/p11-kit as a component of pkg:oci/neuvector-prometheus-exporter?repository_url=registry.suse.com%2Francher%2Fneuvector-prometheus-exporter",
+          "product_id": "pkg-rpm-suse-p11-kit-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+        },
+        "product_reference": "pkg-rpm-suse-p11-kit",
+        "relates_to_product_reference": "pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/p11-kit-tools as a component of pkg:oci/neuvector-prometheus-exporter?repository_url=registry.suse.com%2Francher%2Fneuvector-prometheus-exporter",
+          "product_id": "pkg-rpm-suse-p11-kit-tools-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+        },
+        "product_reference": "pkg-rpm-suse-p11-kit-tools",
+        "relates_to_product_reference": "pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
       },
       {
         "category": "default_component_of",
@@ -1114,6 +1179,78 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-libp11-kit0-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-p11-kit-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-p11-kit-tools-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25701-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Flaws are in the p11-kit RPC server/client path. This statement concerns SUSE-SU-2026:25701-1 in pkg:rpm/suse/libp11-kit0 as a subcomponent of pkg:oci/neuvector-prometheus-exporter?repository_url=registry.suse.com%2Francher%2Fneuvector-prometheus-exporter. It does not assert the status of pkg:rpm/suse/libp11-kit0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Flaws are in the p11-kit RPC server/client path. This statement concerns SUSE-SU-2026:25701-1 in pkg:rpm/suse/p11-kit as a subcomponent of pkg:oci/neuvector-prometheus-exporter?repository_url=registry.suse.com%2Francher%2Fneuvector-prometheus-exporter. It does not assert the status of pkg:rpm/suse/p11-kit when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Flaws are in the p11-kit RPC server/client path. This statement concerns SUSE-SU-2026:25701-1 in pkg:rpm/suse/p11-kit-tools as a subcomponent of pkg:oci/neuvector-prometheus-exporter?repository_url=registry.suse.com%2Francher%2Fneuvector-prometheus-exporter. It does not assert the status of pkg:rpm/suse/p11-kit-tools when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libp11-kit0-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter",
+          "pkg-rpm-suse-p11-kit-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter",
+          "pkg-rpm-suse-p11-kit-tools-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libp11-kit0-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-p11-kit-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-p11-kit-tools-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-libexpat1-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
           ]
         }
@@ -1141,6 +1278,78 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libexpat1-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libp11-kit0-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-p11-kit-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-p11-kit-tools-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25799-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Flaws are in the p11-kit RPC server/client path. This statement concerns SUSE-SU-2026:25799-1 in pkg:rpm/suse/libp11-kit0 as a subcomponent of pkg:oci/neuvector-prometheus-exporter?repository_url=registry.suse.com%2Francher%2Fneuvector-prometheus-exporter. It does not assert the status of pkg:rpm/suse/libp11-kit0 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Flaws are in the p11-kit RPC server/client path. This statement concerns SUSE-SU-2026:25799-1 in pkg:rpm/suse/p11-kit as a subcomponent of pkg:oci/neuvector-prometheus-exporter?repository_url=registry.suse.com%2Francher%2Fneuvector-prometheus-exporter. It does not assert the status of pkg:rpm/suse/p11-kit when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Flaws are in the p11-kit RPC server/client path. This statement concerns SUSE-SU-2026:25799-1 in pkg:rpm/suse/p11-kit-tools as a subcomponent of pkg:oci/neuvector-prometheus-exporter?repository_url=registry.suse.com%2Francher%2Fneuvector-prometheus-exporter. It does not assert the status of pkg:rpm/suse/p11-kit-tools when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libp11-kit0-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter",
+          "pkg-rpm-suse-p11-kit-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter",
+          "pkg-rpm-suse-p11-kit-tools-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libp11-kit0-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-p11-kit-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-p11-kit-tools-in-pkg-oci-neuvector-prometheus-exporter-repository-url-registry-suse-com-2Francher-2Fneuvector-prometheus-exporter"
           ]
         }
       ]
