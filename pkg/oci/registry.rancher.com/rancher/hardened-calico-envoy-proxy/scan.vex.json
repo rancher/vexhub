@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/hardened-calico-envoy-proxy?repository_url=registry.rancher.com%2Francher%2Fhardened-calico-envoy-proxy",
     "tracking": {
-      "current_release_date": "2026-12-27T01:51:27Z",
+      "current_release_date": "2026-12-28T18:17:36Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -23,10 +23,15 @@
           "date": "2026-12-27T01:51:27Z",
           "number": "1",
           "summary": "CSAF-VEX report made by SUSE Rancher for pkg:oci/hardened-calico-envoy-proxy?repository_url=registry.rancher.com%2Francher%2Fhardened-calico-envoy-proxy"
+        },
+        {
+          "date": "2026-12-28T18:17:36Z",
+          "number": "2",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "1"
+      "version": "2"
     }
   },
   "product_tree": {
@@ -52,6 +57,17 @@
             "purl": "pkg:rpm/suse/rpm"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libzstd1",
+        "product": {
+          "name": "pkg:rpm/suse/libzstd1",
+          "product_id": "pkg-rpm-suse-libzstd1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libzstd1"
+          }
+        }
       }
     ],
     "relationships": [
@@ -62,6 +78,15 @@
           "product_id": "pkg-rpm-suse-rpm-in-pkg-oci-hardened-calico-envoy-proxy-repository-url-registry-rancher-com-2Francher-2Fhardened-calico-envoy-proxy"
         },
         "product_reference": "pkg-rpm-suse-rpm",
+        "relates_to_product_reference": "pkg-oci-hardened-calico-envoy-proxy-repository-url-registry-rancher-com-2Francher-2Fhardened-calico-envoy-proxy"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libzstd1 as a component of pkg:oci/hardened-calico-envoy-proxy?repository_url=registry.rancher.com%2Francher%2Fhardened-calico-envoy-proxy",
+          "product_id": "pkg-rpm-suse-libzstd1-in-pkg-oci-hardened-calico-envoy-proxy-repository-url-registry-rancher-com-2Francher-2Fhardened-calico-envoy-proxy"
+        },
+        "product_reference": "pkg-rpm-suse-libzstd1",
         "relates_to_product_reference": "pkg-oci-hardened-calico-envoy-proxy-repository-url-registry-rancher-com-2Francher-2Fhardened-calico-envoy-proxy"
       }
     ]
@@ -108,6 +133,42 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-hardened-calico-envoy-proxy-repository-url-registry-rancher-com-2Francher-2Fhardened-calico-envoy-proxy"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25716-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "zstd decompression of untrusted data is not performed at runtime by the container entrypoint. This statement concerns SUSE-SU-2026:25716-1 in pkg:rpm/suse/libzstd1 as a subcomponent of pkg:oci/hardened-calico-envoy-proxy?repository_url=registry.rancher.com%2Francher%2Fhardened-calico-envoy-proxy. It does not assert the status of pkg:rpm/suse/libzstd1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libzstd1-in-pkg-oci-hardened-calico-envoy-proxy-repository-url-registry-rancher-com-2Francher-2Fhardened-calico-envoy-proxy"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-hardened-calico-envoy-proxy-repository-url-registry-rancher-com-2Francher-2Fhardened-calico-envoy-proxy"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-rpm-in-pkg-oci-hardened-calico-envoy-proxy-repository-url-registry-rancher-com-2Francher-2Fhardened-calico-envoy-proxy"
           ]
         }
@@ -135,6 +196,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-rpm-in-pkg-oci-hardened-calico-envoy-proxy-repository-url-registry-rancher-com-2Francher-2Fhardened-calico-envoy-proxy"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-hardened-calico-envoy-proxy-repository-url-registry-rancher-com-2Francher-2Fhardened-calico-envoy-proxy"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25813-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "zstd decompression of untrusted data is not performed at runtime by the container entrypoint. This statement concerns SUSE-SU-2026:25813-1 in pkg:rpm/suse/libzstd1 as a subcomponent of pkg:oci/hardened-calico-envoy-proxy?repository_url=registry.rancher.com%2Francher%2Fhardened-calico-envoy-proxy. It does not assert the status of pkg:rpm/suse/libzstd1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libzstd1-in-pkg-oci-hardened-calico-envoy-proxy-repository-url-registry-rancher-com-2Francher-2Fhardened-calico-envoy-proxy"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-hardened-calico-envoy-proxy-repository-url-registry-rancher-com-2Francher-2Fhardened-calico-envoy-proxy"
           ]
         }
       ]

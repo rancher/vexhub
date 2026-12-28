@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/stackgraph-hbase?repository_url=registry.suse.com%2Fsuse-observability%2Fstackgraph-hbase",
     "tracking": {
-      "current_release_date": "2026-12-27T01:51:27Z",
+      "current_release_date": "2026-12-28T18:17:36Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -103,10 +103,15 @@
           "date": "2026-12-27T01:51:27Z",
           "number": "17",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-28T18:17:36Z",
+          "number": "18",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "17"
+      "version": "18"
     }
   },
   "product_tree": {
@@ -1056,6 +1061,15 @@
           "product_id": "pkg-rpm-suse-shadow-in-pkg-oci-stackgraph-hbase-repository-url-registry-suse-com-2Fsuse-observability-2Fstackgraph-hbase"
         },
         "product_reference": "pkg-rpm-suse-shadow",
+        "relates_to_product_reference": "pkg-oci-stackgraph-hbase-repository-url-registry-suse-com-2Fsuse-observability-2Fstackgraph-hbase"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/perl as a component of pkg:oci/stackgraph-hbase?repository_url=registry.suse.com%2Fsuse-observability%2Fstackgraph-hbase",
+          "product_id": "pkg-rpm-suse-perl-in-pkg-oci-stackgraph-hbase-repository-url-registry-suse-com-2Fsuse-observability-2Fstackgraph-hbase"
+        },
+        "product_reference": "pkg-rpm-suse-perl",
         "relates_to_product_reference": "pkg-oci-stackgraph-hbase-repository-url-registry-suse-com-2Fsuse-observability-2Fstackgraph-hbase"
       },
       {
@@ -2523,6 +2537,12 @@
         {
           "label": "vulnerable_code_not_in_execute_path",
           "product_ids": [
+            "pkg-rpm-suse-perl-in-pkg-oci-stackgraph-hbase-repository-url-registry-suse-com-2Fsuse-observability-2Fstackgraph-hbase"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
             "pkg-rpm-suse-perl-base-in-pkg-oci-stackgraph-hbase-repository-url-registry-suse-com-2Fsuse-observability-2Fstackgraph-hbase"
           ]
         }
@@ -2536,15 +2556,27 @@
       "notes": [
         {
           "category": "description",
+          "text": "perl is not executed at runtime; the container entrypoint never runs any perl code. This statement concerns SUSE-SU-2026:6227-1 in pkg:rpm/suse/perl as a subcomponent of pkg:oci/stackgraph-hbase?repository_url=registry.suse.com%2Fsuse-observability%2Fstackgraph-hbase. It does not assert the status of pkg:rpm/suse/perl when used independently or in other products."
+        },
+        {
+          "category": "description",
           "text": "Flaws are in the perl regex engine; the perl interpreter is not invoked by this image entrypoint. This statement concerns SUSE-SU-2026:6227-1 in pkg:rpm/suse/perl-base as a subcomponent of pkg:oci/stackgraph-hbase?repository_url=registry.suse.com%2Fsuse-observability%2Fstackgraph-hbase. It does not assert the status of pkg:rpm/suse/perl-base when used independently or in other products."
         }
       ],
       "product_status": {
         "known_not_affected": [
+          "pkg-rpm-suse-perl-in-pkg-oci-stackgraph-hbase-repository-url-registry-suse-com-2Fsuse-observability-2Fstackgraph-hbase",
           "pkg-rpm-suse-perl-base-in-pkg-oci-stackgraph-hbase-repository-url-registry-suse-com-2Fsuse-observability-2Fstackgraph-hbase"
         ]
       },
       "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-perl-in-pkg-oci-stackgraph-hbase-repository-url-registry-suse-com-2Fsuse-observability-2Fstackgraph-hbase"
+          ]
+        },
         {
           "category": "impact",
           "details": "vulnerable_code_not_in_execute_path",
