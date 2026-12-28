@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/cdi-importer?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-importer",
     "tracking": {
-      "current_release_date": "2026-12-27T01:51:27Z",
+      "current_release_date": "2026-12-28T01:40:35Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -63,10 +63,15 @@
           "date": "2026-12-27T01:51:27Z",
           "number": "9",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-28T01:40:35Z",
+          "number": "10",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "9"
+      "version": "10"
     }
   },
   "product_tree": {
@@ -557,6 +562,17 @@
       },
       {
         "category": "product_name",
+        "name": "pkg:rpm/suse/libzstd1",
+        "product": {
+          "name": "pkg:rpm/suse/libzstd1",
+          "product_id": "pkg-rpm-suse-libzstd1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libzstd1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
         "name": "pkg:rpm/suse/libsubid5",
         "product": {
           "name": "pkg:rpm/suse/libsubid5",
@@ -1000,6 +1016,15 @@
           "product_id": "pkg-rpm-suse-openssl-3-in-pkg-oci-cdi-importer-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-importer"
         },
         "product_reference": "pkg-rpm-suse-openssl-3",
+        "relates_to_product_reference": "pkg-oci-cdi-importer-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-importer"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libzstd1 as a component of pkg:oci/cdi-importer?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-importer",
+          "product_id": "pkg-rpm-suse-libzstd1-in-pkg-oci-cdi-importer-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-importer"
+        },
+        "product_reference": "pkg-rpm-suse-libzstd1",
         "relates_to_product_reference": "pkg-oci-cdi-importer-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-importer"
       },
       {
@@ -3305,6 +3330,42 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-openssl-3-in-pkg-oci-cdi-importer-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-importer"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-cdi-importer-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-importer"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:5956-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libzstd is not linked or invoked by the Go binary entrypoint; no zstd decompression at runtime. This statement concerns SUSE-SU-2026:5956-1 in pkg:rpm/suse/libzstd1 as a subcomponent of pkg:oci/cdi-importer?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fcdi-importer. It does not assert the status of pkg:rpm/suse/libzstd1 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libzstd1-in-pkg-oci-cdi-importer-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-importer"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libzstd1-in-pkg-oci-cdi-importer-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fcdi-importer"
           ]
         }
       ]
