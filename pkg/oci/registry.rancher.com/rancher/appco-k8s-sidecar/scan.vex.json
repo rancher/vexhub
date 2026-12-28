@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/appco-k8s-sidecar?repository_url=registry.rancher.com%2Francher%2Fappco-k8s-sidecar",
     "tracking": {
-      "current_release_date": "2026-12-26T16:10:51Z",
+      "current_release_date": "2026-12-28T20:17:51Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -73,10 +73,15 @@
           "date": "2026-12-26T16:10:51Z",
           "number": "11",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-28T20:17:51Z",
+          "number": "12",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "11"
+      "version": "12"
     }
   },
   "product_tree": {
@@ -100,6 +105,17 @@
           "product_id": "pkg-pypi-oauthlib-3-3-1",
           "product_identification_helper": {
             "purl": "pkg:pypi/oauthlib@3.3.1"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:pypi/starlette@0.49.3",
+        "product": {
+          "name": "pkg:pypi/starlette@0.49.3",
+          "product_id": "pkg-pypi-starlette-0-49-3",
+          "product_identification_helper": {
+            "purl": "pkg:pypi/starlette@0.49.3"
           }
         }
       },
@@ -299,6 +315,15 @@
           "product_id": "pkg-pypi-oauthlib-3-3-1-in-pkg-oci-appco-k8s-sidecar-repository-url-registry-rancher-com-2Francher-2Fappco-k8s-sidecar"
         },
         "product_reference": "pkg-pypi-oauthlib-3-3-1",
+        "relates_to_product_reference": "pkg-oci-appco-k8s-sidecar-repository-url-registry-rancher-com-2Francher-2Fappco-k8s-sidecar"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:pypi/starlette@0.49.3 as a component of pkg:oci/appco-k8s-sidecar?repository_url=registry.rancher.com%2Francher%2Fappco-k8s-sidecar",
+          "product_id": "pkg-pypi-starlette-0-49-3-in-pkg-oci-appco-k8s-sidecar-repository-url-registry-rancher-com-2Francher-2Fappco-k8s-sidecar"
+        },
+        "product_reference": "pkg-pypi-starlette-0-49-3",
         "relates_to_product_reference": "pkg-oci-appco-k8s-sidecar-repository-url-registry-rancher-com-2Francher-2Fappco-k8s-sidecar"
       },
       {
@@ -511,6 +536,37 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-pypi-oauthlib-3-3-1-in-pkg-oci-appco-k8s-sidecar-repository-url-registry-rancher-com-2Francher-2Fappco-k8s-sidecar"
+          ]
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-48710",
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-pypi-starlette-0-49-3-in-pkg-oci-appco-k8s-sidecar-repository-url-registry-rancher-com-2Francher-2Fappco-k8s-sidecar"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Starlette is only used (via FastAPI/uvicorn) to serve an unauthenticated /healthz endpoint; request.url and path-based security checks are not used. See GHSA-86qp-5c8j-p5mr.. This statement concerns CVE-2026-48710 in pkg:pypi/starlette@0.49.3 as a subcomponent of pkg:oci/appco-k8s-sidecar?repository_url=registry.rancher.com%2Francher%2Fappco-k8s-sidecar. It does not assert the status of pkg:pypi/starlette@0.49.3 when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-pypi-starlette-0-49-3-in-pkg-oci-appco-k8s-sidecar-repository-url-registry-rancher-com-2Francher-2Fappco-k8s-sidecar"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-pypi-starlette-0-49-3-in-pkg-oci-appco-k8s-sidecar-repository-url-registry-rancher-com-2Francher-2Fappco-k8s-sidecar"
           ]
         }
       ]
