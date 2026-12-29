@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/mirrored-bci-init?repository_url=registry.rancher.com%2Francher%2Fmirrored-bci-init",
     "tracking": {
-      "current_release_date": "2026-12-26T16:10:51Z",
+      "current_release_date": "2026-12-29T01:14:43Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -28,10 +28,15 @@
           "date": "2026-12-26T16:10:51Z",
           "number": "2",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-29T01:14:43Z",
+          "number": "3",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "2"
+      "version": "3"
     }
   },
   "product_tree": {
@@ -49,23 +54,23 @@
       },
       {
         "category": "product_name",
-        "name": "pkg:rpm/suse/libexpat1",
-        "product": {
-          "name": "pkg:rpm/suse/libexpat1",
-          "product_id": "pkg-rpm-suse-libexpat1",
-          "product_identification_helper": {
-            "purl": "pkg:rpm/suse/libexpat1"
-          }
-        }
-      },
-      {
-        "category": "product_name",
         "name": "pkg:rpm/suse/login_defs",
         "product": {
           "name": "pkg:rpm/suse/login_defs",
           "product_id": "pkg-rpm-suse-login-defs",
           "product_identification_helper": {
             "purl": "pkg:rpm/suse/login_defs"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libexpat1",
+        "product": {
+          "name": "pkg:rpm/suse/libexpat1",
+          "product_id": "pkg-rpm-suse-libexpat1",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libexpat1"
           }
         }
       },
@@ -96,19 +101,19 @@
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "pkg:rpm/suse/libexpat1 as a component of pkg:oci/mirrored-bci-init?repository_url=registry.rancher.com%2Francher%2Fmirrored-bci-init",
-          "product_id": "pkg-rpm-suse-libexpat1-in-pkg-oci-mirrored-bci-init-repository-url-registry-rancher-com-2Francher-2Fmirrored-bci-init"
+          "name": "pkg:rpm/suse/login_defs as a component of pkg:oci/mirrored-bci-init?repository_url=registry.rancher.com%2Francher%2Fmirrored-bci-init",
+          "product_id": "pkg-rpm-suse-login-defs-in-pkg-oci-mirrored-bci-init-repository-url-registry-rancher-com-2Francher-2Fmirrored-bci-init"
         },
-        "product_reference": "pkg-rpm-suse-libexpat1",
+        "product_reference": "pkg-rpm-suse-login-defs",
         "relates_to_product_reference": "pkg-oci-mirrored-bci-init-repository-url-registry-rancher-com-2Francher-2Fmirrored-bci-init"
       },
       {
         "category": "default_component_of",
         "full_product_name": {
-          "name": "pkg:rpm/suse/login_defs as a component of pkg:oci/mirrored-bci-init?repository_url=registry.rancher.com%2Francher%2Fmirrored-bci-init",
-          "product_id": "pkg-rpm-suse-login-defs-in-pkg-oci-mirrored-bci-init-repository-url-registry-rancher-com-2Francher-2Fmirrored-bci-init"
+          "name": "pkg:rpm/suse/libexpat1 as a component of pkg:oci/mirrored-bci-init?repository_url=registry.rancher.com%2Francher%2Fmirrored-bci-init",
+          "product_id": "pkg-rpm-suse-libexpat1-in-pkg-oci-mirrored-bci-init-repository-url-registry-rancher-com-2Francher-2Fmirrored-bci-init"
         },
-        "product_reference": "pkg-rpm-suse-login-defs",
+        "product_reference": "pkg-rpm-suse-libexpat1",
         "relates_to_product_reference": "pkg-oci-mirrored-bci-init-repository-url-registry-rancher-com-2Francher-2Fmirrored-bci-init"
       },
       {
@@ -132,6 +137,42 @@
     ]
   },
   "vulnerabilities": [
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-login-defs-in-pkg-oci-mirrored-bci-init-repository-url-registry-rancher-com-2Francher-2Fmirrored-bci-init"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:25721-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "login_defs ships only /etc/login.defs config; the symlink flaw is in the new[ug]idmap binaries. This statement concerns SUSE-SU-2026:25721-1 in pkg:rpm/suse/login_defs as a subcomponent of pkg:oci/mirrored-bci-init?repository_url=registry.rancher.com%2Francher%2Fmirrored-bci-init. It does not assert the status of pkg:rpm/suse/login_defs when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-login-defs-in-pkg-oci-mirrored-bci-init-repository-url-registry-rancher-com-2Francher-2Fmirrored-bci-init"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-login-defs-in-pkg-oci-mirrored-bci-init-repository-url-registry-rancher-com-2Francher-2Fmirrored-bci-init"
+          ]
+        }
+      ]
+    },
     {
       "flags": [
         {
