@@ -10,7 +10,7 @@
     },
     "title": "Rancher VEX report for pkg:oci/virt-operator?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fvirt-operator",
     "tracking": {
-      "current_release_date": "2026-12-23T01:27:29Z",
+      "current_release_date": "2026-12-29T01:14:43Z",
       "generator": {
         "engine": {
           "name": "rancher/image-scanning"
@@ -68,10 +68,15 @@
           "date": "2026-12-23T01:27:29Z",
           "number": "10",
           "summary": "Updated from the VEX database"
+        },
+        {
+          "date": "2026-12-29T01:14:43Z",
+          "number": "11",
+          "summary": "Updated from the VEX database"
         }
       ],
       "status": "final",
-      "version": "10"
+      "version": "11"
     }
   },
   "product_tree": {
@@ -746,6 +751,28 @@
             "purl": "pkg:rpm/suse/libzstd1"
           }
         }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/libsubid5",
+        "product": {
+          "name": "pkg:rpm/suse/libsubid5",
+          "product_id": "pkg-rpm-suse-libsubid5",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/libsubid5"
+          }
+        }
+      },
+      {
+        "category": "product_name",
+        "name": "pkg:rpm/suse/shadow",
+        "product": {
+          "name": "pkg:rpm/suse/shadow",
+          "product_id": "pkg-rpm-suse-shadow",
+          "product_identification_helper": {
+            "purl": "pkg:rpm/suse/shadow"
+          }
+        }
       }
     ],
     "relationships": [
@@ -1404,6 +1431,33 @@
           "product_id": "pkg-rpm-suse-libssh4-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
         },
         "product_reference": "pkg-rpm-suse-libssh4",
+        "relates_to_product_reference": "pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/libsubid5 as a component of pkg:oci/virt-operator?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fvirt-operator",
+          "product_id": "pkg-rpm-suse-libsubid5-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+        },
+        "product_reference": "pkg-rpm-suse-libsubid5",
+        "relates_to_product_reference": "pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/login_defs as a component of pkg:oci/virt-operator?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fvirt-operator",
+          "product_id": "pkg-rpm-suse-login-defs-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+        },
+        "product_reference": "pkg-rpm-suse-login-defs",
+        "relates_to_product_reference": "pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+      },
+      {
+        "category": "default_component_of",
+        "full_product_name": {
+          "name": "pkg:rpm/suse/shadow as a component of pkg:oci/virt-operator?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fvirt-operator",
+          "product_id": "pkg-rpm-suse-shadow-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+        },
+        "product_reference": "pkg-rpm-suse-shadow",
         "relates_to_product_reference": "pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
       }
     ]
@@ -5077,6 +5131,114 @@
           "details": "vulnerable_code_not_in_execute_path",
           "product_ids": [
             "pkg-rpm-suse-libssh4-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsubid5-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-login-defs-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+          ]
+        },
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-shadow-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:6153-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "libsubid5 is only linked by shadow-utils binaries. This statement concerns SUSE-SU-2026:6153-1 in pkg:rpm/suse/libsubid5 as a subcomponent of pkg:oci/virt-operator?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fvirt-operator. It does not assert the status of pkg:rpm/suse/libsubid5 when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "login_defs ships only /etc/login.defs config; the shadow flaw is in shadow-utils executables. This statement concerns SUSE-SU-2026:6153-1 in pkg:rpm/suse/login_defs as a subcomponent of pkg:oci/virt-operator?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fvirt-operator. It does not assert the status of pkg:rpm/suse/login_defs when used independently or in other products."
+        },
+        {
+          "category": "description",
+          "text": "Go entrypoint /usr/bin/virt-operator never runs shadow-utils or AccountsService. This statement concerns SUSE-SU-2026:6153-1 in pkg:rpm/suse/shadow as a subcomponent of pkg:oci/virt-operator?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fvirt-operator. It does not assert the status of pkg:rpm/suse/shadow when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-libsubid5-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator",
+          "pkg-rpm-suse-login-defs-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator",
+          "pkg-rpm-suse-shadow-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-libsubid5-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_present",
+          "product_ids": [
+            "pkg-rpm-suse-login-defs-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+          ]
+        },
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-shadow-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+          ]
+        }
+      ]
+    },
+    {
+      "flags": [
+        {
+          "label": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-perl-base-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+          ]
+        }
+      ],
+      "ids": [
+        {
+          "system_name": "SUSE",
+          "text": "SUSE-SU-2026:6227-1"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "Go entrypoint /usr/bin/virt-operator never invokes the perl interpreter regex engine. This statement concerns SUSE-SU-2026:6227-1 in pkg:rpm/suse/perl-base as a subcomponent of pkg:oci/virt-operator?repository_url=registry.suse.com%2Fsuse%2Fsles%2F15.7%2Fvirt-operator. It does not assert the status of pkg:rpm/suse/perl-base when used independently or in other products."
+        }
+      ],
+      "product_status": {
+        "known_not_affected": [
+          "pkg-rpm-suse-perl-base-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "vulnerable_code_not_in_execute_path",
+          "product_ids": [
+            "pkg-rpm-suse-perl-base-in-pkg-oci-virt-operator-repository-url-registry-suse-com-2Fsuse-2Fsles-2F15-7-2Fvirt-operator"
           ]
         }
       ]
